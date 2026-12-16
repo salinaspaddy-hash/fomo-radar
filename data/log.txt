@@ -1,2 +1,5 @@
 2026-12-16 22:56 radar avisos: rpc getTransaction: rate limited | rpc getTransaction: rate limited | pair lookup: skipped latest/dex/tokens (time budget) | time budget hit before rugcheck of all candidates
 2026-12-16 22:56 ciclo ok: 0 nuevas, 0 abiertas evaluadas, 0 total
+2026-12-16 23:04 radar avisos: rpc getSignaturesForAddress: rate limited | rpc getSignaturesForAddress: rate limited | rpc getSignaturesForAddress: rate limited | https://api.dexscreener.com/latest/dex/tokens/5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/ARBzQTYDCW2KnVEjs1Mc81LekB1ibVFZKbSVmorkoT9d: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2V1VcRwbu9qpdfAp
+2026-12-16 23:04 error GET https://api.dexscreener.com/latest/dex/pairs/solana/BbfFjMzrwTDLMTjZJRjisgZ2DxkQ1SwCFFVaRV: HTTP Error 429: Too Many Requests
+2026-12-16 23:04 ciclo ok: 5 nuevas, 5 abiertas evaluadas, 5 total
