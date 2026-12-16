@@ -22,7 +22,7 @@ try:
 except Exception:
     CET = timezone(timedelta(hours=1))
 T0 = time.time()
-BUDGET_S = 55
+BUDGET_S = int(os.environ.get("RADAR_BUDGET_S", "55"))
 
 # ---------------- thresholds (tuned, see README) ----------------
 CFG = dict(
@@ -264,7 +264,7 @@ def collect_candidates(extra_mints):
 
 CURVE_DEXES = {"pumpfun", "meteoradbc", "launchlab", "raydium-launchlab", "moonshot", "boop", "bags", "believe",
               "heaven", "virtuals", "daosfun", "timefun", "wenfun"}
-PAIR_WORKERS = 16
+PAIR_WORKERS = int(os.environ.get("RADAR_PAIR_WORKERS", "16"))
 SM_ILLIQUID_USD = 1_000   # smart-money safeguard: below this (or curve only / no pair) -> datos_incompletos_verificar_manual
 
 def _pliq(p):

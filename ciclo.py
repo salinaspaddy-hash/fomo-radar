@@ -52,15 +52,15 @@ def log(msg):
 
 
 def get_json(url, timeout=12):
-    for i in range(3):
+    for i in range(4):
         try:
             req = urllib.request.Request(url, headers=UA)
             return json.load(urllib.request.urlopen(req, timeout=timeout))
         except Exception as e:
-            if i == 2:
+            if i == 3:
                 log("error GET %s: %s" % (url[:90], str(e)[:80]))
                 return None
-            time.sleep(1.5 * (i + 1))
+            time.sleep((8 if "429" in str(e) else 2) * (i + 1))
 
 
 def fnum(x, d=0.0):
@@ -85,7 +85,7 @@ def guardar(trials):
 # ---------------- 1. radar ----------------
 def lanzar_radar():
     try:
-        r = subprocess.run([sys.executable, "radar.py"], cwd=HERE, capture_output=True, text=True, timeout=120)
+        r = subprocess.run([sys.executable, "radar.py"], cwd=HERE, capture_output=True, text=True, timeout=170)
         lines = [l for l in r.stdout.strip().splitlines() if l.strip().startswith("{")]
         if not lines:
             log("radar sin salida JSON: %s" % (r.stderr.strip()[-200:]))
@@ -131,7 +131,7 @@ def registrar(trials, out):
                 "tx5m_alerta": a.get("tx5m") or (a.get("buys_sells") or {}).get("m5"),
                 "flags": flags, "lp_locked_pct": ((a.get("rug") or {}).get("info") or {}).get("lp_locked_pct"),
                 "entrar_ya": None,
-                "estado": "abierta", "precio_entrada": None, "ts_entrada": None,
+                "estado": "abierta", "precio_entrada": fnum(a.get("price")) or None, "ts_entrada": t if fnum(a.get("price")) else None,
                 "precio_ultimo": None, "ts_ultimo": None, "max_precio": None, "min_precio": None,
                 "fraccion_viva": 1.0, "ventas": [], "fallos": 0,
                 "pct_1h": None, "pct_24h": None, "motivo_cierre": None,
@@ -202,17 +202,25 @@ def cerrar(tr, t, motivo):
     calcular_resultado(tr)
 
 
+def comision(valor):
+    for tope, tipo, x in CFG["comisiones"]["tramos"]:
+        if valor < tope or (tope == 47.5 and valor <= tope):
+            return x if tipo == "fijo" else valor * x / 100
+    return 0.0
+
+
 def calcular_resultado(tr):
+    """Optimista: tramos de Fomo en compra y en cada venta. Pesimista: lo mismo + 1,25 % en tokens de pump.fun."""
     size = CFG["prueba"]["tamano_usd"]
-    com = CFG["comisiones"]
     e = tr["precio_entrada"]
-    bruto = sum(size * v["fraccion"] * (v["precio"] / e) for v in tr["ventas"]) if e else 0.0
-    n_ventas = len([v for v in tr["ventas"] if v["precio"] > 0])
-    pump = tr["mint"].endswith("pump")
-    opt = bruto - size - com["entrada_fija_usd"] - n_ventas * com["optimista"]["salida_fija_usd"]
-    pct = (com["pesimista"]["salida_pct"] + (com["pesimista"]["extra_pumpfun_pct"] if pump else 0)) / 100
-    pes = bruto * (1 - pct) - size - com["entrada_fija_usd"]
+    ventas = [size * v["fraccion"] * (v["precio"] / e) for v in tr["ventas"] if v["precio"] > 0] if e else []
+    bruto = sum(ventas)
+    com = comision(size) + sum(comision(v) for v in ventas)
+    extra = CFG["comisiones"]["pesimista_extra_pumpfun_pct"] / 100 if tr["mint"].endswith("pump") else 0
+    opt = bruto - size - com
+    pes = opt - (bruto + size) * extra
     tr["bruto_usd"] = round(bruto, 4)
+    tr["comisiones_usd"] = round(com, 4)
     tr["resultado_opt_usd"] = round(opt, 4)
     tr["resultado_pes_usd"] = round(pes, 4)
 
@@ -243,11 +251,12 @@ def evaluar(trials):
         tr["fallos"] = 0
         px = fnum(p.get("priceUsd"))
         liq = fnum((p.get("liquidity") or {}).get("usd"))
+        if tr["entrar_ya"] is None:
+            tr["entrar_ya"] = entrar_ya(tr, p)
         if tr["precio_entrada"] is None:
             tr["precio_entrada"] = px
             tr["ts_entrada"] = t
             tr["max_precio"] = tr["min_precio"] = px
-            tr["entrar_ya"] = entrar_ya(tr, p)
             tr["precio_ultimo"], tr["ts_ultimo"] = px, t
             continue
         e = tr["precio_entrada"]
@@ -324,7 +333,7 @@ def informe(trials):
          "", "Plan simulado: stop −%d %%, vender %d %% a %.0fx, resto cerrado a las %d h (stop −%d %% también para el resto)." % (
              CFG["plan_loteria"]["stop_pct"], CFG["plan_loteria"]["tp_fraccion_venta"] * 100, CFG["plan_loteria"]["tp_multiplicador"],
              CFG["plan_loteria"]["cierre_horas"], CFG["plan_loteria"]["stop_resto_pct"]),
-         "Comisiones: entrada 0,10 $; salida optimista 0,10 $ por venta; pesimista 2 % (+1,25 % en pump.fun).", "",
+         "Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.", "",
          "Operaciones cerradas: **%d** · abiertas: **%d**" % (len(c), len(ab)), "",
          "| Grupo | N | Ganadoras (pes.) | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) |",
          "|---|---|---|---|---|---|---|",

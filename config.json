@@ -12,9 +12,30 @@
     "cierre_horas": 24
   },
   "comisiones": {
-    "entrada_fija_usd": 0.10,
-    "optimista": {"salida_fija_usd": 0.10},
-    "pesimista": {"salida_pct": 2.0, "extra_pumpfun_pct": 1.25}
+    "nota": "Tramos de Fomo en Solana por transaccion: <5$ 0,10$ fijos; 5-47,50$ 2%; hasta 190$ 0,95$ fijos; >190$ 0,5%",
+    "tramos": [
+      [
+        5.0,
+        "fijo",
+        0.1
+      ],
+      [
+        47.5,
+        "pct",
+        2.0
+      ],
+      [
+        190.0,
+        "fijo",
+        0.95
+      ],
+      [
+        1e+18,
+        "pct",
+        0.5
+      ]
+    ],
+    "pesimista_extra_pumpfun_pct": 1.25
   },
   "datos": {
     "liquidez_minima_usd": 1000,

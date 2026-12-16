@@ -23,6 +23,10 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - name: Ciclo (radar + registro + evaluacion + informe)
+        env:
+          SOLANA_RPC: https://solana-rpc.publicnode.com
+          RADAR_BUDGET_S: "100"
+          RADAR_PAIR_WORKERS: "4"
         run: python ciclo.py
       - name: Guardar datos
         run: |
