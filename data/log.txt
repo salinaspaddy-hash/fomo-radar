@@ -1,0 +1,2 @@
+2026-12-16 22:56 radar avisos: rpc getTransaction: rate limited | rpc getTransaction: rate limited | pair lookup: skipped latest/dex/tokens (time budget) | time budget hit before rugcheck of all candidates
+2026-12-16 22:56 ciclo ok: 0 nuevas, 0 abiertas evaluadas, 0 total
