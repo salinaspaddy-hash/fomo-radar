@@ -1,0 +1,9 @@
+{
+  "nota": "Solo Paddy cambia este fichero, y nunca en mitad de una sesion de trading. Cada cambio queda en el historial de GitHub.",
+  "perdida_diaria_max_usd": 3.5,
+  "stops_diarios_max": 3,
+  "freno_cuenta_usd": 26.25,
+  "max_invertido_pct": 70,
+  "tamano_max_usd": {"loteria": 5.0, "principal": 11.0},
+  "stop_max_pct": {"loteria": 30, "principal": 14}
+}

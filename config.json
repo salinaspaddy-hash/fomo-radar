@@ -1,0 +1,23 @@
+{
+  "prueba": {
+    "inicio": "2026-12-16",
+    "fin": "2027-01-16",
+    "tamano_usd": 5.0
+  },
+  "plan_loteria": {
+    "stop_pct": 30,
+    "tp_multiplicador": 2.0,
+    "tp_fraccion_venta": 0.5,
+    "stop_resto_pct": 30,
+    "cierre_horas": 24
+  },
+  "comisiones": {
+    "entrada_fija_usd": 0.10,
+    "optimista": {"salida_fija_usd": 0.10},
+    "pesimista": {"salida_pct": 2.0, "extra_pumpfun_pct": 1.25}
+  },
+  "datos": {
+    "liquidez_minima_usd": 1000,
+    "fallos_maximos": 8
+  }
+}

@@ -1,0 +1,165 @@
+{
+ "_note": "Solo direcciones verificadas en fuentes publicas. Nunca adivinar. confidence: high = direccion completa en >=2 fuentes o 1 fuente que la verifica on-chain; medium = direccion completa en 1 fuente + prefijo/sufijo coincidente en otra.",
+ "wallets": [
+  {
+   "handle": "unipcs",
+   "address": "2heJbC32Tpfcb3nbUb5ER61K11FGZVfVGtVnDm6LDogF",
+   "label": "Fomo wallet",
+   "tier": 1,
+   "confidence": "high",
+   "sources": [
+    "fomoapi.io/traders/unipcs",
+    "fomoradar.io/traders/unipcs"
+   ]
+  },
+  {
+   "handle": "unipcs",
+   "address": "5M8ACGKEXG1ojKDTMH3sMqhTihTgHYMSsZc6W8i7QW3Y",
+   "label": "wallet personal (kolscan 'Unipcs aka Bonk Guy')",
+   "tier": 1,
+   "confidence": "medium",
+   "sources": [
+    "kolscan.io/leaderboard"
+   ]
+  },
+  {
+   "handle": "pointfarmcap",
+   "address": "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit",
+   "label": "Fomo wallet",
+   "tier": 1,
+   "confidence": "high",
+   "sources": [
+    "fomoapi.io/traders/pointfarmcap (matched on chain)",
+    "fomoradar.io/traders/pointfarmcap"
+   ]
+  },
+  {
+   "handle": "aurelius",
+   "address": "9BMzTpSo4URse1oN666pmexhdjpU1vA5p7LtroCFQdLU",
+   "label": "Fomo wallet (@aurelius en fomoradar, @Aurelius0121 en fomoapi)",
+   "tier": 1,
+   "confidence": "high",
+   "sources": [
+    "fomoapi.io/traders/aurelius0121 (matched on chain)",
+    "fomoradar.io/traders/aurelius (9BMz…QdLU)"
+   ]
+  },
+  {
+   "handle": "tibbiracer",
+   "address": "9eeQ2gtHWJesWRbQWpiQM43RQny46TBC6qJrJFDL73BD",
+   "label": "Fomo wallet",
+   "tier": 2,
+   "confidence": "medium",
+   "sources": [
+    "fomoradar.io/traders/tibbiracer (9eeQ…73BD verified)",
+    "dextrading.com wallet page (search result)"
+   ]
+  },
+  {
+   "handle": "ThePumponomics",
+   "address": "3zs5nZyqTZmjvvaNTRnfNZyhNzuu7WW9BrJL31gGyPVY",
+   "label": "Fomo wallet",
+   "tier": 2,
+   "confidence": "high",
+   "sources": [
+    "fomoradar.io/provadata.com (3zs5…yPVY verified)",
+    "solanatracker.io/wallet (full, label Pumponomics)"
+   ]
+  },
+  {
+   "handle": "ogle",
+   "address": "jrbGz3zoBJfptXF967xp6h5TBRV55ArvGeWxTQVs5Ux",
+   "label": "Fomo wallet #2",
+   "tier": 2,
+   "confidence": "high",
+   "sources": [
+    "fomoindex.xyz/en/trader/ogle",
+    "pocketwatch.fun/trader/ogle",
+    "fomoradar.io (jrbG…s5Ux verified)"
+   ]
+  },
+  {
+   "handle": "DumbCrayonEater",
+   "address": "5FGoPPj1nL8LCnfVnpTmreqQtqLuMXXAwuS1uahMrp8V",
+   "label": "Fomo wallet",
+   "tier": 2,
+   "confidence": "high",
+   "sources": [
+    "fomoapi.io/traders/dumbcrayoneater",
+    "fomoradar.io (5FGo…rp8V verified)"
+   ]
+  },
+  {
+   "handle": "kv4rl",
+   "address": "33qkCrKgTSittYJrbJK3vK8inJ3gWU4zVCiGdYQytTUj",
+   "label": "Fomo wallet",
+   "tier": 2,
+   "confidence": "high",
+   "sources": [
+    "fomoapi.io/traders/kv4rl",
+    "fomoradar.io/traders/kv4rl"
+   ]
+  },
+  {
+   "handle": "AvgJoesCrypto",
+   "address": "H2QSGECp13sFLJgdTsDtayX3dk18Dm6sQMSQKcew7Xzk",
+   "label": "Fomo wallet",
+   "tier": 2,
+   "confidence": "high",
+   "sources": [
+    "fomoapi.io/traders/avgjoescrypto",
+    "fomoradar.io (H2QS…7Xzk verified)",
+    "Arkham label 'AvgJoesCrypto on Fomo'"
+   ]
+  },
+  {
+   "handle": "brrrgrrrz",
+   "address": "GFRjGNXY8JrGSPC46inqrH4XPdUFMDLkE1oNm1nXiPsJ",
+   "label": "Fomo wallet",
+   "tier": 2,
+   "confidence": "high",
+   "sources": [
+    "fomoapi.io/traders/brrrgrrrz",
+    "fomoradar.io (GFRj…iPsJ verified)"
+   ]
+  },
+  {
+   "handle": "RugDalio",
+   "address": "Ak6gsstZwaRDYKnzdyNg2HvCXDFvv21afjVix9VGRMQv",
+   "label": "Fomo wallet",
+   "tier": 2,
+   "confidence": "high",
+   "sources": [
+    "fomoapi.io/traders/rugdalio",
+    "fomoradar.io (Ak6g…RMQv verified)"
+   ]
+  },
+  {
+   "handle": "early_rune_DQMq",
+   "address": "DQMqCjCiRS8BAkZ2xrJ7QJPqUjoHnRDoPtcXMiEPtSus",
+   "label": "Lumi 15/12: entró RUNE ~42,6K MC con 1.257$, aún holdea ~5,4K$ (PROVISIONAL, historial sin verificar)",
+   "tier": 2,
+   "confidence": "medium",
+   "sources": [
+    "on-chain RPC/Jupiter via Lumi 15/12 13:47"
+   ]
+  },
+  {
+   "handle": "early_two_AhJq",
+   "address": "AhJqF5HzNEnQrTGnJikYZtQ3aAaP8cVLRMkga6ogYtAy",
+   "label": "Lumi 15/12: entró TWO ~198K MC con 1.900$, vendió ~9,9K$, holdea ~30,7K$ (PROVISIONAL)",
+   "tier": 2,
+   "confidence": "medium",
+   "sources": [
+    "on-chain RPC/Jupiter via Lumi 15/12 13:47"
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "handle": "ogle",
+   "partial": "2fhP…PQXd",
+   "reason": "solo aparece abreviada (fomoradar/provadata); la direccion completa requiere su API de pago"
+  }
+ ]
+}
