@@ -91,3 +91,5 @@
 2026-12-17 21:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd: H
 2026-12-17 21:17 error GET https://api.dexscreener.com/latest/dex/search?q=XMAS: HTTP Error 429: Too Many Requests
 2026-12-17 21:18 ciclo ok: 9 nuevas, 69 abiertas evaluadas, 182 total
+2026-12-17 21:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/6UpQcMAb5xMzxc7ZfPaVMgx3KqsvKZdT5U718BzD5We2: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH: 
+2026-12-17 21:32 ciclo ok: 3 nuevas, 66 abiertas evaluadas, 185 total
