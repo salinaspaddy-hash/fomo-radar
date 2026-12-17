@@ -453,7 +453,7 @@
    }
   ],
   "fallos": 0,
-  "pct_1h": 616.31,
+  "pct_1h": -100.0,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
   "resultado_opt_usd": -5.1,
@@ -503,7 +503,7 @@
    }
   ],
   "fallos": 0,
-  "pct_1h": 6.71,
+  "pct_1h": -100.0,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
   "resultado_opt_usd": -5.1,
@@ -551,7 +551,7 @@
    }
   ],
   "fallos": 0,
-  "pct_1h": 161139.42,
+  "pct_1h": -100.0,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
   "resultado_opt_usd": -5.1,
@@ -599,7 +599,7 @@
    }
   ],
   "fallos": 0,
-  "pct_1h": 9304.54,
+  "pct_1h": -100.0,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
   "resultado_opt_usd": -5.1,
@@ -736,7 +736,7 @@
    }
   ],
   "fallos": 0,
-  "pct_1h": null,
+  "pct_1h": -100.0,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
   "resultado_opt_usd": -5.1,
@@ -784,7 +784,7 @@
    }
   ],
   "fallos": 0,
-  "pct_1h": 28.69,
+  "pct_1h": -100.0,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
   "resultado_opt_usd": -5.1,
@@ -832,7 +832,7 @@
    }
   ],
   "fallos": 0,
-  "pct_1h": 8778.32,
+  "pct_1h": -100.0,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
   "resultado_opt_usd": -5.1,
@@ -882,7 +882,7 @@
    }
   ],
   "fallos": 0,
-  "pct_1h": null,
+  "pct_1h": -100.0,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
   "resultado_opt_usd": -5.1,
@@ -1016,7 +1016,7 @@
    }
   ],
   "fallos": 0,
-  "pct_1h": null,
+  "pct_1h": -100.0,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
   "resultado_opt_usd": -5.1,

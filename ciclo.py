@@ -263,13 +263,16 @@ def evaluar(trials):
         tr["precio_ultimo"], tr["ts_ultimo"] = px, t
         tr["max_precio"] = max(tr["max_precio"] or px, px)
         tr["min_precio"] = min(tr["min_precio"] or px, px)
-        if tr["pct_1h"] is None and edad_h >= 1:
-            tr["pct_1h"] = round((px / e - 1) * 100, 2)
         if liq < dcfg["liquidez_minima_usd"]:
+            # pool vaciado: el precio que da DexScreener ya no significa nada
+            if tr["pct_1h"] is None:
+                tr["pct_1h"] = -100.0
             vender(tr, tr["fraccion_viva"], 0.0, t, "liquidez_desaparecida")
             tr["pct_24h"] = tr["pct_24h"] if tr["pct_24h"] is not None else -100.0
             cerrar(tr, t, "liquidez desaparecida (rug): perdida total")
             continue
+        if tr["pct_1h"] is None and edad_h >= 1:
+            tr["pct_1h"] = round((px / e - 1) * 100, 2)
         if tr["fraccion_viva"] >= 0.999:
             if px <= e * (1 - plan["stop_pct"] / 100):
                 vender(tr, 1.0, px, t, "stop")
