@@ -49,3 +49,6 @@
 2026-12-17 16:32 ciclo ok: 6 nuevas, 13 abiertas evaluadas, 30 total
 2026-12-17 16:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/FZaLk4cFmdiAC84E4XWTnaHvL6aZFYWoNMRhUpx16Zer: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/D8tEB5c86xJAJdhaSgsTrtoxrVT7wQSw55Go4vapump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Geuu6gbdxjmjRMomfnAybs1TSQmUSZt9qeHoPi9gpump: 
 2026-12-17 16:46 ciclo ok: 5 nuevas, 18 abiertas evaluadas, 35 total
+2026-12-17 17:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/GynUFSks5hc6bEaBd74AhFEyYBbxcCQh1mtekzzcpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8M8CUkZQz1qb3dPsdwMV9XbCo9KwuD39rXDvnQiG8vSa: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7RSJc2UbBcYEjsmcmiRpi94DJQMdgDTo3N6WvLDNpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Hf9AhgR8Qt5QqH8DYWk2XsJMvtVu8vr9yXDebjZpVAvQ:
+2026-12-17 17:03 error GET https://api.dexscreener.com/latest/dex/tokens/CvT9dpozPvJqdAaRbW2GLbfvwqcx3fPpTysQwCRFNnHp: HTTP Error 429: Too Many Requests
+2026-12-17 17:03 ciclo ok: 4 nuevas, 22 abiertas evaluadas, 39 total
