@@ -1,29 +1,29 @@
 # Prueba en papel del radar
 
-Actualizado: 2026-12-17 23:03 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
+Actualizado: 2026-12-17 23:17 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
 
 Plan simulado: stop −30 %, vender 50 % a 2x, resto cerrado a las 24 h (stop −30 % también para el resto).
 Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.
 
-Operaciones cerradas: **77** · abiertas: **34**
+Operaciones cerradas: **84** · abiertas: **27**
 
 | Grupo | N | Ganadoras (pes.) | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) |
 |---|---|---|---|---|---|---|
-| Todas | 77 | 5.2 % | 7.8 % | -298.44 $ | -301.07 $ | -3.910 $ |
-| Alertas de explosión | 50 | 2.0 % | 2.0 % | -211.91 $ | -213.16 $ | -4.263 $ |
-| Momentum | 24 | 12.5 % | 20.8 % | -80.42 $ | -81.80 $ | -3.408 $ |
+| Todas | 84 | 7.1 % | 8.3 % | -303.43 $ | -306.67 $ | -3.651 $ |
+| Alertas de explosión | 56 | 5.4 % | 3.6 % | -215.09 $ | -216.85 $ | -3.872 $ |
+| Momentum | 25 | 12.0 % | 20.0 % | -82.24 $ | -83.72 $ | -3.349 $ |
 | Smart money | 3 | 0.0 % | 0.0 % | -6.10 $ | -6.10 $ | -2.034 $ |
-| Filtro ENTRAR YA | 7 | 0.0 % | 0.0 % | -24.81 $ | -25.18 $ | -3.597 $ |
-| Sin filtro ENTRAR YA | 70 | 5.7 % | 8.6 % | -273.63 $ | -275.89 $ | -3.941 $ |
-| Anti-scam (todas) | 51 | 7.8 % | 11.8 % | -165.77 $ | -168.27 $ | -3.299 $ |
-| **Anti-scam desde 17/12 17:00** | 39 | 10.3 % | 12.8 % | -129.19 $ | -131.08 $ | -3.361 $ |
+| Filtro ENTRAR YA | 9 | 11.1 % | 11.1 % | -25.47 $ | -26.09 $ | -2.899 $ |
+| Sin filtro ENTRAR YA | 75 | 6.7 % | 8.0 % | -277.96 $ | -280.58 $ | -3.741 $ |
+| Anti-scam (todas) | 58 | 10.3 % | 12.1 % | -170.77 $ | -173.88 $ | -2.998 $ |
+| **Anti-scam desde 17/12 17:00** | 43 | 11.6 % | 14.0 % | -134.22 $ | -136.46 $ | -3.173 $ |
 | Rechazadas por anti-scam | 26 | 0.0 % | 0.0 % | -132.67 $ | -132.79 $ | -5.107 $ |
-| **Anti-scam v2 desde 17/12 18:50** | 18 | 5.6 % | 5.6 % | -74.54 $ | -75.55 $ | -4.197 $ |
-| Rechazadas por v2 (desde 17/12 18:50) | 13 | 7.7 % | 15.4 % | -51.45 $ | -51.83 $ | -3.987 $ |
+| **Anti-scam v2 desde 17/12 18:50** | 19 | 5.3 % | 5.3 % | -76.35 $ | -77.47 $ | -4.077 $ |
+| Rechazadas por v2 (desde 17/12 18:50) | 15 | 13.3 % | 20.0 % | -52.95 $ | -53.47 $ | -3.564 $ |
 
-Cierres: liquidez desaparecida (rug): 38, stop -30 %: 37, TP hecho; resto al stop: 2
+Cierres: stop -30 %: 40, liquidez desaparecida (rug): 38, cierre a las 24h: 3, TP hecho; resto al stop: 3
 
-**Mejores:** George (+2.26 $, new_alerts), Claude (+1.73 $, momentum), SLEEPCAT (+1.22 $, momentum), ASSCOIN (+0.34 $, momentum)
+**Mejores:** George (+2.26 $, new_alerts), Claude (+1.73 $, momentum), SLEEPCAT (+1.22 $, momentum), TOYS (+0.91 $, new_alerts), ASSCOIN (+0.34 $, momentum)
 
 **Peores:** TRUMP EPSTEIN (-5.23 $, new_alerts), Anthropug (-5.22 $, new_alerts), SI-02 (-5.21 $, new_alerts), XMASPEPE (-5.20 $, new_alerts), AVENGERS (-5.19 $, momentum)
 
@@ -33,7 +33,7 @@ Anti-scam: rechaza LP sin bloquear, liquidez > MC, holder >= 50 % o insiders >= 
 
 Entrada al precio de DexScreener cuando se detecta la compra (hasta ~15 min tarde). Plan = stop −30 %, mitad a 2x, cierre 24 h. Espejo = vender cuando el trader vende (máx. 24 h).
 
-Abiertas: copia 2 · confluencia 41
+Abiertas: copia 2 · confluencia 46
 
 | Estrategia | N | Ganadoras (pes.) | Total optimista | Total pesimista | Media por operación (pes.) |
 |---|---|---|---|---|---|
@@ -45,8 +45,8 @@ Abiertas: copia 2 · confluencia 41
 | Copia con 2+ traders vigilados · plan | 0 | – | – | – | – |
 | Copia anti-scam v2 · plan | 0 | – | – | – | – |
 | Copia anti-scam v2 · espejo | 0 | – | – | – | – |
-| Confluencia anti-scam v2 · plan | 57 | 5.3 % | -156.94 $ | -160.90 $ | -2.823 $ |
-| Confluencia (3+ top) · plan | 71 | 4.2 % | -200.87 $ | -205.79 $ | -2.898 $ |
+| Confluencia anti-scam v2 · plan | 60 | 5.0 % | -168.43 $ | -172.48 $ | -2.875 $ |
+| Confluencia (3+ top) · plan | 75 | 4.0 % | -215.21 $ | -220.30 $ | -2.937 $ |
 
 Coste del retraso: cuando detectamos la compra, el MC ya estaba de mediana un -3 % por encima del precio al que compró el trader (1 casos).
 

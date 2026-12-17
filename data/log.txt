@@ -108,3 +108,5 @@
 2026-12-17 23:03 error GET https://api.dexscreener.com/latest/dex/search?q=REFLEX: HTTP Error 429: Too Many Requests
 2026-12-17 23:03 error GET https://api.dexscreener.com/latest/dex/search?q=X: HTTP Error 400: Bad Request
 2026-12-17 23:03 ciclo ok: 13 nuevas, 89 abiertas evaluadas, 242 total
+2026-12-17 23:17 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3XVpc8FzzqLwQnfDgdndj4Rd32nzhn9xbjzbE5Q | https://api.dexscreener.com/latest/dex/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLauf
+2026-12-17 23:17 ciclo ok: 9 nuevas, 86 abiertas evaluadas, 251 total
