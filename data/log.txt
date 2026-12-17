@@ -54,3 +54,6 @@
 2026-12-17 17:03 ciclo ok: 4 nuevas, 22 abiertas evaluadas, 39 total
 2026-12-17 17:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/GAKXywS1GRY4kKNkLD5aZktpaVe82RPnUFHHDe7ShnuM: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/WEbWR7H7PRdfzDA8e4ivre1wRmL6oHmTq3GAVUWpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8LDXcqVnjRBMLVpvYxLrdVSjYaz2H2kEtyQ6Fh2rpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5jXYGKmcWdYCXki3v9uZdcBkx1e5NCKMy9ZMwwwNpump: 
 2026-12-17 17:17 ciclo ok: 6 nuevas, 26 abiertas evaluadas, 45 total
+2026-12-17 17:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/BnXw2HCXxbxszLGQ2e1NoDvyy4znkdX2aqbt7i8ipump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6exANMWT6rbbHJRb26u4gFZubvWdnBYux753X6Gxpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Ay9dfie8jGCQmKq8Z7xutCfDwvZcCjCrwyDPrrnrPPmV: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3CCbeJSDTk1PjtpmcmoczP1Kyg3sUz7Kto29ypgjpump:
+2026-12-17 17:34 copia: watchlist 16 traders (2 con backtest positivo)
+2026-12-17 17:36 ciclo ok: 15 nuevas, 38 abiertas evaluadas, 60 total
