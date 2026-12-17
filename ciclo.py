@@ -23,6 +23,7 @@ except Exception:
     TZ = None
 
 import urllib.request
+import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
@@ -352,11 +353,60 @@ def antiscam(tr):
     return True
 
 
+ANTISCAM2_DESDE = 1797529800  # 17/12/2026 18:50 Madrid
+
+
+def enriquecer(trials):
+    """Datos extra para anti-scam v2 (17/12/2026), una vez por operacion nueva:
+    % del suministro en manos del creador y sus lanzamientos previos (RugCheck), y si hay
+    otro token con el mismo ticker creado en las ultimas 48 h (DexScreener)."""
+    t = ahora()
+    pend = [x for x in trials if x["estado"] == "abierta" and "creador_pct" not in x][:12]
+    for tr in pend:
+        rep = get_json("https://api.rugcheck.xyz/v1/tokens/%s/report" % tr["mint"], timeout=15)
+        if rep:
+            sup = fnum((rep.get("token") or {}).get("supply"))
+            bal = fnum(rep.get("creatorBalance"))
+            tr["creador_pct"] = round(bal / sup * 100, 2) if sup > 0 else None
+            tr["creador_tokens"] = len(rep.get("creatorTokens") or [])
+        else:
+            tr["creador_pct"] = None
+            tr["creador_tokens"] = None
+        sym = (tr.get("symbol") or "").strip()
+        tr["clones_48h"] = None
+        if sym:
+            j = get_json("https://api.dexscreener.com/latest/dex/search?q=" + urllib.parse.quote(sym))
+            if j is not None:
+                same = [p for p in j.get("pairs") or [] if p.get("chainId") == "solana"
+                        and ((p.get("baseToken") or {}).get("symbol") or "").lower() == sym.lower()]
+                mios = [fnum(p.get("pairCreatedAt")) for p in same if p["baseToken"]["address"] == tr["mint"] and p.get("pairCreatedAt")]
+                nacido = min(mios) if mios else t * 1000
+                # clon = somos la copia: hay otro token con el mismo ticker, creado ANTES (hasta 48 h) y con liquidez real
+                previos = {p["baseToken"]["address"] for p in same if p["baseToken"]["address"] != tr["mint"]
+                           and 0 < nacido - fnum(p.get("pairCreatedAt")) < 48 * 3600 * 1000
+                           and fnum((p.get("liquidity") or {}).get("usd")) >= 5000}
+                tr["clones_48h"] = len(previos)
+        time.sleep(0.5)
+
+
+def antiscam2(tr):
+    """v2 = v1 + creador con < 10 % del suministro + creador con < 3 tokens previos + sin clones del ticker en 48 h."""
+    if not antiscam(tr):
+        return False
+    if (tr.get("creador_pct") or 0) >= 10:
+        return False
+    if (tr.get("creador_tokens") or 0) >= 3:
+        return False
+    if (tr.get("clones_48h") or 0) >= 1:
+        return False
+    return True
+
+
 # ---------------- 4. informe ----------------
 COLS = ["id", "fecha_alerta", "categoria", "categorias", "symbol", "mint", "pair", "mc_alerta", "liq_alerta", "score",
         "smart_money", "entrar_ya", "estado", "precio_entrada", "max_precio", "min_precio", "precio_ultimo",
         "pct_1h", "pct_24h", "motivo_cierre", "fecha_cierre", "bruto_usd", "resultado_opt_usd", "resultado_pes_usd", "flags",
-        "trader", "grupo_copia", "copiados", "espejo_motivo", "espejo_opt_usd", "espejo_pes_usd"]
+        "trader", "grupo_copia", "copiados", "espejo_motivo", "espejo_opt_usd", "espejo_pes_usd", "creador_pct", "creador_tokens", "clones_48h"]
 
 
 def exportar_csv(trials):
@@ -424,7 +474,9 @@ def informe_copia(todas):
     L.append(fila2("Copia backtest+ · espejo", resumen_espejo([x for x in cp if x.get("grupo_copia") == "backtest+"])))
     L.append(fila2("Copia resto del top · espejo", resumen_espejo([x for x in cp if x.get("grupo_copia") == "top"])))
     L.append(fila2("Copia con 2+ traders vigilados · plan", resumen(cerr([x for x in cp if len(x.get("copiados") or []) >= 2]))))
-    L.append(fila2("Copia anti-scam (liq ≤ MC) · plan", resumen(cerr([x for x in cp if antiscam(x)]))))
+    L.append(fila2("Copia anti-scam v2 · plan", resumen(cerr([x for x in cp if "creador_pct" in x and antiscam2(x)]))))
+    L.append(fila2("Copia anti-scam v2 · espejo", resumen_espejo([x for x in cp if "creador_pct" in x and antiscam2(x)])))
+    L.append(fila2("Confluencia anti-scam v2 · plan", resumen(cerr([x for x in cf if "creador_pct" in x and antiscam2(x)]))))
     L.append(fila2("Confluencia (3+ top) · plan", resumen(cerr(cf))))
     rp = sorted(x["retraso_pct"] for x in cp if x.get("retraso_pct") is not None)
     if rp:
@@ -469,6 +521,8 @@ def informe(trials):
     L.append(fila("Anti-scam (todas)", resumen([x for x in c if antiscam(x)])))
     L.append(fila("**Anti-scam desde 17/12 17:00**", resumen([x for x in c if antiscam(x) and x["ts_alerta"] >= ANTISCAM_DESDE])))
     L.append(fila("Rechazadas por anti-scam", resumen([x for x in c if not antiscam(x)])))
+    L.append(fila("**Anti-scam v2 desde 17/12 18:50**", resumen([x for x in c if x["ts_alerta"] >= ANTISCAM2_DESDE and "creador_pct" in x and antiscam2(x)])))
+    L.append(fila("Rechazadas por v2 (desde 17/12 18:50)", resumen([x for x in c if x["ts_alerta"] >= ANTISCAM2_DESDE and "creador_pct" in x and not antiscam2(x)])))
     motivos = {}
     for x in c:
         k = (x["motivo_cierre"] or "?").split(":")[0]
@@ -480,7 +534,7 @@ def informe(trials):
     for tit, lst in (("Mejores", mejores), ("Peores", peores)):
         if lst:
             L += ["", "**%s:** " % tit + ", ".join("%s (%+.2f $, %s)" % (x["symbol"], x["resultado_pes_usd"], x["categoria"]) for x in lst)]
-    L += ["", "Anti-scam: rechaza LP sin bloquear, liquidez > MC, holder >= 50 % o insiders >= 50 %. Se diseñó el 17/12 mirando los primeros rugs, así que la fila que cuenta es la de \"desde 17/12 17:00\"."]
+    L += ["", "Anti-scam: rechaza LP sin bloquear, liquidez > MC, holder >= 50 % o insiders >= 50 %. Se diseñó el 17/12 mirando los primeros rugs, así que la fila que cuenta es la de \"desde 17/12 17:00\". v2 añade: creador con < 10 % del suministro, creador con < 3 tokens previos y que no sea un clon (otro token con el mismo ticker creado en las 48 h anteriores con liquidez ≥ 5 K$) (cuenta desde 17/12 18:50)."]
     L += informe_copia(todas)
     L += ["", "Nota: precios muestreados cada ~15 min; un stop real puede ejecutarse peor (o mejor) que aquí. No es consejo financiero."]
     open(INFORME, "w").write("\n".join(L) + "\n")
@@ -505,6 +559,11 @@ def main():
             nuevos += n_copia
         except Exception as e:
             log("copia fallo: %s" % str(e)[:200])
+    if not a.sin_radar:
+        try:
+            enriquecer(trials)
+        except Exception as e:
+            log("enriquecer fallo: %s" % str(e)[:150])
     n_ab = evaluar(trials)
     guardar(trials)
     exportar_csv(trials)
