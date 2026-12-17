@@ -292,6 +292,28 @@ def evaluar(trials):
     return len(abiertas)
 
 
+ANTISCAM_DESDE = 1797523200  # 17/12/2026 17:00 Madrid: a partir de aqui el filtro se prueba "a ciegas"
+
+
+def antiscam(tr):
+    """Filtro anti-scam (17/12/2026). Rechaza si: LP sin bloquear (<90 %), liquidez > MC,
+    un holder con >= 50 %, o insiders >= 50 %. Tokens en bonding curve (sin LP) se aceptan."""
+    import re
+    w = " ".join(tr.get("flags") or [])
+    lp = tr.get("lp_locked_pct")
+    if "LP desbloqueada" in w or (lp is not None and lp < 90):
+        return False
+    if (tr.get("liq_alerta") or 0) > (tr.get("mc_alerta") or 0) > 0:
+        return False
+    m = re.search(r"top holder (\d+)", w)
+    if m and int(m.group(1)) >= 50:
+        return False
+    m = re.search(r"insiders (\d+)", w)
+    if m and int(m.group(1)) >= 50:
+        return False
+    return True
+
+
 # ---------------- 4. informe ----------------
 COLS = ["id", "fecha_alerta", "categoria", "categorias", "symbol", "mint", "pair", "mc_alerta", "liq_alerta", "score",
         "smart_money", "entrar_ya", "estado", "precio_entrada", "max_precio", "min_precio", "precio_ultimo",
@@ -345,6 +367,9 @@ def informe(trials):
         L.append(fila(nom, resumen([x for x in c if x["categoria"] == cat])))
     L.append(fila("Filtro ENTRAR YA", resumen([x for x in c if x.get("entrar_ya")])))
     L.append(fila("Sin filtro ENTRAR YA", resumen([x for x in c if not x.get("entrar_ya")])))
+    L.append(fila("Anti-scam (todas)", resumen([x for x in c if antiscam(x)])))
+    L.append(fila("**Anti-scam desde 17/12 17:00**", resumen([x for x in c if antiscam(x) and x["ts_alerta"] >= ANTISCAM_DESDE])))
+    L.append(fila("Rechazadas por anti-scam", resumen([x for x in c if not antiscam(x)])))
     motivos = {}
     for x in c:
         k = (x["motivo_cierre"] or "?").split(":")[0]
@@ -356,6 +381,7 @@ def informe(trials):
     for tit, lst in (("Mejores", mejores), ("Peores", peores)):
         if lst:
             L += ["", "**%s:** " % tit + ", ".join("%s (%+.2f $, %s)" % (x["symbol"], x["resultado_pes_usd"], x["categoria"]) for x in lst)]
+    L += ["", "Anti-scam: rechaza LP sin bloquear, liquidez > MC, holder >= 50 % o insiders >= 50 %. Se diseñó el 17/12 mirando los primeros rugs, así que la fila que cuenta es la de \"desde 17/12 17:00\"."]
     L += ["", "Nota: precios muestreados cada ~15 min; un stop real puede ejecutarse peor (o mejor) que aquí. No es consejo financiero."]
     open(INFORME, "w").write("\n".join(L) + "\n")
 
