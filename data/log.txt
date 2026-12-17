@@ -3,3 +3,5 @@
 2026-12-16 23:04 radar avisos: rpc getSignaturesForAddress: rate limited | rpc getSignaturesForAddress: rate limited | rpc getSignaturesForAddress: rate limited | https://api.dexscreener.com/latest/dex/tokens/5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/ARBzQTYDCW2KnVEjs1Mc81LekB1ibVFZKbSVmorkoT9d: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2V1VcRwbu9qpdfAp
 2026-12-16 23:04 error GET https://api.dexscreener.com/latest/dex/pairs/solana/BbfFjMzrwTDLMTjZJRjisgZ2DxkQ1SwCFFVaRV: HTTP Error 429: Too Many Requests
 2026-12-16 23:04 ciclo ok: 5 nuevas, 5 abiertas evaluadas, 5 total
+2026-12-17 03:06 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 59yTsXBnxJHLBbGp6bavKrd3gMRm3XC8qs4bShk | https://api.dexscreener.com/latest/dex/tokens/6j1i4YHbfWocJ9XAATqe1ZgFU9poWdFXFPt3yXVopump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/D5JiKJxZ4N52pgzBURbiuzWjSUX8EpRQ3gsMKfXeKLV2: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BWHss5cRR9TdVzN4c9jsDTfCoX1Z1vTA1MtQ
+2026-12-17 03:07 ciclo ok: 5 nuevas, 10 abiertas evaluadas, 10 total
