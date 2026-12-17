@@ -101,3 +101,6 @@
 2026-12-17 22:17 ciclo ok: 7 nuevas, 74 abiertas evaluadas, 208 total
 2026-12-17 22:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL: HT
 2026-12-17 22:32 ciclo ok: 8 nuevas, 78 abiertas evaluadas, 216 total
+2026-12-17 22:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump: 
+2026-12-17 22:47 error GET https://api.dexscreener.com/latest/dex/search?q=X: HTTP Error 400: Bad Request
+2026-12-17 22:47 ciclo ok: 13 nuevas, 81 abiertas evaluadas, 229 total
