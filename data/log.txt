@@ -37,3 +37,5 @@
 2026-12-17 15:19 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
 2026-12-17 15:33 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
 2026-12-17 15:34 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
+2026-12-17 15:48 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
+2026-12-17 15:49 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
