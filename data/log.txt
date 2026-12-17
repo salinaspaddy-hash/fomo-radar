@@ -117,3 +117,5 @@
 2026-12-18 00:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ:
 2026-12-18 00:03 error GET https://api.dexscreener.com/latest/dex/search?q=WAYSTONE: HTTP Error 429: Too Many Requests
 2026-12-18 00:03 ciclo ok: 8 nuevas, 87 abiertas evaluadas, 282 total
+2026-12-18 00:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ:
+2026-12-18 00:18 ciclo ok: 4 nuevas, 86 abiertas evaluadas, 286 total
