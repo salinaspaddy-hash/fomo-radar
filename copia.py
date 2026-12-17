@@ -19,12 +19,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "data", "copia_state.json")
 API = "https://copy.top/v1"
 UA = {"User-Agent": "fomo-radar-paper/1.0 (read-only paper test)", "Accept": "application/json"}
+KEY = os.environ.get("COPYTOP_KEY", "").strip()   # secreto de GitHub; nunca en el repo
+if KEY:
+    UA["Authorization"] = "Bearer " + KEY
 REFRESH_H = 12
 WATCH_TOP = 20          # traders del ranking semanal que se evaluan
 SEGUIDOS = 6            # perfiles leidos cada ciclo (sin clave: ~6 perfiles/minuto)
-PAUSA_PERFIL = 10.5
+PAUSA_PERFIL = 2.2 if KEY else 10.5
 MIN_POSICIONES = 10     # para fiarse del backtest
-PAUSA = 3.3             # copy.top sin clave: ~20 llamadas/minuto
+PAUSA = 1.2 if KEY else 3.3   # copy.top: 60 llamadas/min con clave, 20 sin clave
 _ultima = [0.0]
 
 
@@ -108,6 +111,30 @@ def _nuevo_trial(t, mint, symbol, categoria, extra, ts_alerta, fecha):
     return tr
 
 
+def _procesar(tr, h, watch, recientes, trials, t, fecha):
+    """Una operacion del trader h: compra -> nueva copia en papel; venta -> salida espejo. Devuelve 1 si crea copia."""
+    if tr.get("chain") != "solana" or h not in watch:
+        return 0
+    mint = tr["token"]
+    previo = recientes.get(("copia_top", mint))
+    if tr["side"] == "buy":
+        if previo:
+            if h not in previo["copiados"]:
+                previo["copiados"].append(h)
+            return 0
+        if (tr.get("usd") or 0) < 20:   # compras simbolicas no cuentan
+            return 0
+        nt = _nuevo_trial(t, mint, tr.get("symbol"), "copia_top",
+                          {"copiados": [h], "trader": h, "grupo_copia": watch[h]["grupo"],
+                           "usd_trader": tr.get("usd"), "mc_trader": tr.get("mcap")}, _ts(tr["at"]), fecha)
+        trials.append(nt)
+        recientes[("copia_top", mint)] = nt
+        return 1
+    if tr["side"] == "sell" and previo and previo.get("trader") == h and previo.get("espejo_abierta"):
+        previo["espejo_vender"] = True
+    return 0
+
+
 def registrar_copias(trials, st, log, fecha):
     """Lee el tape y las alertas de confluencia y crea operaciones en papel. Devuelve n nuevas."""
     t = time.time()
@@ -119,11 +146,24 @@ def registrar_copias(trials, st, log, fecha):
     nuevos = 0
     recientes = {(x["categoria"], x["mint"]): x for x in trials if t - x["ts_alerta"] < 24 * 3600}
     watch = st["watch"]
-    # 1) compras y ventas de los traders seguidos (perfil de cada uno: ultimas operaciones con hora y MC)
+    # 1) compras y ventas de los traders vigilados
+    if KEY and watch:
+        since = st.get("cursor_trades") or _iso(t - 20 * 60)
+        try:
+            j = _get("/trades", traders=",".join(list(watch)[:25]), since=since, limit=200)
+            st["cursor_trades"] = j.get("cursor") or since
+            st["seguidos"] = list(watch)[:25]
+            for tr in sorted(j.get("trades") or [], key=lambda x: x["at"]):
+                nuevos += _procesar(tr, tr["handle"], watch, recientes, trials, t, fecha)
+        except Exception as e:
+            log("copia: trades (con clave): %s" % e)
+        watch = {}   # ya cubierto: no leer perfiles uno a uno
+    # (sin clave) perfil de cada trader: ultimas operaciones con hora y MC
     bt = sorted((i for i in watch.values() if i["grupo"] == "backtest+"), key=lambda i: -(i.get("bt_pnl") or 0))
     resto = sorted((i for i in watch.values() if i["grupo"] == "top"), key=lambda i: -(i.get("realizado_7d") or 0))
     seguidos = [i["handle"] for i in (bt + resto)][:SEGUIDOS]
-    st["seguidos"] = seguidos
+    if seguidos:
+        st["seguidos"] = seguidos
     vistos = st.setdefault("ultimo_visto", {})
     for h in seguidos:
         try:
@@ -136,25 +176,9 @@ def registrar_copias(trials, st, log, fecha):
         filas = [dict(zip(cols, r)) for r in lt.get("rows") or []]
         desde = vistos.get(h) or _iso(t - 20 * 60)
         for tr in sorted(filas, key=lambda x: x["at"]):
-            if tr["at"] <= desde or tr.get("chain") != "solana":
+            if tr["at"] <= desde:
                 continue
-            mint = tr["token"]
-            previo = recientes.get(("copia_top", mint))
-            if tr["side"] == "buy":
-                if previo:
-                    if h not in previo["copiados"]:
-                        previo["copiados"].append(h)
-                    continue
-                if (tr.get("usd") or 0) < 20:   # compras simbolicas no cuentan
-                    continue
-                nt = _nuevo_trial(t, mint, tr.get("symbol"), "copia_top",
-                                  {"copiados": [h], "trader": h, "grupo_copia": watch[h]["grupo"],
-                                   "usd_trader": tr.get("usd"), "mc_trader": tr.get("mcap")}, _ts(tr["at"]), fecha)
-                trials.append(nt)
-                recientes[("copia_top", mint)] = nt
-                nuevos += 1
-            elif tr["side"] == "sell" and previo and previo.get("trader") == h and previo.get("espejo_abierta"):
-                previo["espejo_vender"] = True
+            nuevos += _procesar(tr, h, watch, recientes, trials, t, fecha)
         if filas:
             vistos[h] = max([desde] + [x["at"] for x in filas])
     # 2) confluencia: >= 3 traders top en la misma moneda

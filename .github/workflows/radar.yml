@@ -27,6 +27,7 @@ jobs:
           SOLANA_RPC: https://solana-rpc.publicnode.com
           RADAR_BUDGET_S: "100"
           RADAR_PAIR_WORKERS: "8"
+          COPYTOP_KEY: ${{ secrets.COPYTOP_KEY }}
         run: python ciclo.py
       - name: Guardar datos
         run: |
