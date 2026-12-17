@@ -119,3 +119,5 @@
 2026-12-18 00:03 ciclo ok: 8 nuevas, 87 abiertas evaluadas, 282 total
 2026-12-18 00:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ:
 2026-12-18 00:18 ciclo ok: 4 nuevas, 86 abiertas evaluadas, 286 total
+2026-12-18 00:26 radar avisos: https://api.dexscreener.com/latest/dex/tokens/GnY6RSduqXgJ3nas2CKTDkNbrm2FXYExFxP7BXYEpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CBLx6CRcCTtbmgTdxpqnF2dP1MpWbMUjngtNbFTApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh: 
+2026-12-18 00:26 ciclo ok: 6 nuevas, 88 abiertas evaluadas, 292 total
