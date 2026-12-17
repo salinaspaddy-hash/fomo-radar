@@ -62,3 +62,5 @@
 2026-12-17 18:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/DraNNUHMbbq1pXBxcYybGpGuaHu56FCtjLXM3qSJ34nW: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/bh74gp6ujbERBAWdHKJqZdobaD5FAAXRJ2zcaBfR2ey: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CScEhV2kG2tWWLT53KXV1gt8s7JVhhcWfNXomqa7pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7aBsyF1ZTRNiSDbwXZZMN4xUUexrv9d9rqpFiYPHpump: 
 2026-12-17 18:03 error GET https://api.dexscreener.com/latest/dex/search?q=NEMOCHONK: HTTP Error 429: Too Many Requests
 2026-12-17 18:03 ciclo ok: 9 nuevas, 47 abiertas evaluadas, 77 total
+2026-12-17 18:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/u9sTztf4EDzFN2on7gsTKDeHGXtiChzkdEFTpiD1dLv: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CFmzBEXnSHEP7WcsZvS3srnLNuYPV4HC2yC9nTniko8M: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BiAD5kJB1UUjBitZ5pi6iG81t4TnbVwRNQJ9b1beiv7D: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HHh7Y7FKPurJshygQJySGHuLbntAsShjGFy5hys2pump: 
+2026-12-17 18:17 ciclo ok: 10 nuevas, 52 abiertas evaluadas, 87 total
