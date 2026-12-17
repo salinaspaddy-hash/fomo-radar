@@ -23,6 +23,7 @@ except Exception:
     CET = timezone(timedelta(hours=1))
 T0 = time.time()
 BUDGET_S = int(os.environ.get("RADAR_BUDGET_S", "55"))
+SM_BUDGET_S = int(os.environ.get("RADAR_SM_BUDGET_S", "40"))  # smart money must leave time for rugcheck
 
 # ---------------- thresholds (tuned, see README) ----------------
 CFG = dict(
@@ -81,7 +82,9 @@ def rpc(method, params, retries=3):
                 time.sleep(1.5 * (i + 1)); continue
             j = r.json()
             if "error" in j:
-                raise RuntimeError(str(j["error"])[:100])
+                # a JSON-RPC error (e.g. unknown 'until' signature) won't fix itself on retry
+                errors.append("rpc %s: %s" % (method, str(j["error"])[:80]))
+                return None
             return j.get("result")
         except Exception as e:
             if i >= retries:
@@ -172,11 +175,15 @@ def smart_money(st):
         last = st["last_sig"].get(addr)
         if last:
             params["until"] = last
-        sigs = rpc("getSignaturesForAddress", [addr, params]) or []
+        sigs = rpc("getSignaturesForAddress", [addr, params])
+        if sigs is None and last:
+            # the stored 'until' signature is unknown to this RPC -> rescan recent history instead
+            sigs = rpc("getSignaturesForAddress", [addr, {"limit": CFG["sm_sigs"]}])
+        sigs = sigs or []
         res = {"addr": addr, "newest": sigs[0]["signature"] if sigs else last, "events": []}
         todo = [s for s in sigs if not s.get("err") and (s.get("blockTime") or 0) >= lookback][: CFG["sm_tx_per_wallet"]]
         for s in todo:
-            if left() < 15:
+            if left() < 15 or time.time() - T0 > SM_BUDGET_S:
                 res["newest"] = last  # don't skip unprocessed sigs next time
                 break
             tx = rpc("getTransaction", [s["signature"], {"encoding": "jsonParsed", "maxSupportedTransactionVersion": 1}])
@@ -327,6 +334,8 @@ def dex_pairs(mints, priority=()):
 
     latest_failed = set()
     def f_latest(m):
+        if left() < 35:  # keep time for rugcheck: the tokens/v1 batch above already gave most pools
+            return m, []
         j = get_json("https://api.dexscreener.com/latest/dex/tokens/" + m, timeout=10, retries=1)
         if j is None:
             latest_failed.add(m)

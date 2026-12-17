@@ -26,7 +26,7 @@ jobs:
         env:
           SOLANA_RPC: https://solana-rpc.publicnode.com
           RADAR_BUDGET_S: "100"
-          RADAR_PAIR_WORKERS: "4"
+          RADAR_PAIR_WORKERS: "8"
         run: python ciclo.py
       - name: Guardar datos
         run: |
