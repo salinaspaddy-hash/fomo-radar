@@ -110,3 +110,5 @@
 2026-12-17 23:03 ciclo ok: 13 nuevas, 89 abiertas evaluadas, 242 total
 2026-12-17 23:17 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3XVpc8FzzqLwQnfDgdndj4Rd32nzhn9xbjzbE5Q | https://api.dexscreener.com/latest/dex/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLauf
 2026-12-17 23:17 ciclo ok: 9 nuevas, 86 abiertas evaluadas, 251 total
+2026-12-17 23:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG:
+2026-12-17 23:32 ciclo ok: 10 nuevas, 85 abiertas evaluadas, 261 total
