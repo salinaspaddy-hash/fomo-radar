@@ -225,11 +225,26 @@ def calcular_resultado(tr):
     tr["resultado_pes_usd"] = round(pes, 4)
 
 
+def cerrar_espejo(tr, precio, t, motivo):
+    size = CFG["prueba"]["tamano_usd"]
+    e = tr["precio_entrada"]
+    bruto = size * precio / e if e else 0.0
+    com = comision(size) + (comision(bruto) if bruto > 0 else 0)
+    extra = CFG["comisiones"]["pesimista_extra_pumpfun_pct"] / 100 if tr["mint"].endswith("pump") else 0
+    opt = bruto - size - com
+    tr["espejo_abierta"] = False
+    tr["espejo_salida"] = precio
+    tr["espejo_motivo"] = motivo
+    tr["espejo_ts"] = t
+    tr["espejo_opt_usd"] = round(opt, 4)
+    tr["espejo_pes_usd"] = round(opt - (bruto + size) * extra, 4)
+
+
 def evaluar(trials):
     plan = CFG["plan_loteria"]
     dcfg = CFG["datos"]
     t = ahora()
-    abiertas = [x for x in trials if x["estado"] == "abierta"]
+    abiertas = [x for x in trials if x["estado"] == "abierta" or x.get("espejo_abierta")]
     for tr in abiertas:
         if not tr.get("pair"):
             tr["pair"] = buscar_pair(tr["mint"])
@@ -240,26 +255,49 @@ def evaluar(trials):
         if not p or fnum(p.get("priceUsd")) <= 0:
             tr["fallos"] += 1
             if tr["fallos"] >= dcfg["fallos_maximos"]:
+                if tr.get("espejo_abierta") and tr["precio_entrada"]:
+                    cerrar_espejo(tr, 0.0, t, "sin datos (perdida total)")
+                if tr["estado"] != "abierta":
+                    continue
                 if tr["precio_entrada"]:
                     if tr["fraccion_viva"] > 0:
                         vender(tr, tr["fraccion_viva"], 0.0, t, "sin_datos")
                     cerrar(tr, t, "sin_datos (se cuenta como perdida total)")
                 else:
                     tr["estado"] = "descartada"
+                    tr["espejo_abierta"] = False
                     tr["motivo_cierre"] = "nunca hubo precio"
             continue
         tr["fallos"] = 0
         px = fnum(p.get("priceUsd"))
-        liq = fnum((p.get("liquidity") or {}).get("usd"))
+        # pump.fun en bonding curve no tiene pool: DexScreener no da liquidez y NO es un rug
+        liq_d = p.get("liquidity")
+        liq = fnum(liq_d.get("usd")) if isinstance(liq_d, dict) and liq_d.get("usd") is not None else float("inf")
         if tr["entrar_ya"] is None:
             tr["entrar_ya"] = entrar_ya(tr, p)
         if tr["precio_entrada"] is None:
+            if tr.get("mc_alerta") is None:
+                tr["mc_alerta"] = fnum(p.get("marketCap") or p.get("fdv"))
+            if tr.get("mc_trader"):
+                tr["retraso_pct"] = round((fnum(p.get("marketCap") or p.get("fdv")) / tr["mc_trader"] - 1) * 100, 1)
+            if tr.get("liq_alerta") is None and liq != float("inf"):
+                tr["liq_alerta"] = liq
             tr["precio_entrada"] = px
             tr["ts_entrada"] = t
             tr["max_precio"] = tr["min_precio"] = px
             tr["precio_ultimo"], tr["ts_ultimo"] = px, t
             continue
         e = tr["precio_entrada"]
+        # salida espejo (solo copias): vender cuando el trader vende, a las 24 h o si vacian el pool
+        if tr.get("espejo_abierta"):
+            if liq < dcfg["liquidez_minima_usd"]:
+                cerrar_espejo(tr, 0.0, t, "pool vaciado (rug)")
+            elif tr.get("espejo_vender"):
+                cerrar_espejo(tr, px, t, "el trader vendio")
+            elif edad_h >= plan["cierre_horas"]:
+                cerrar_espejo(tr, px, t, "24 h sin que venda")
+        if tr["estado"] != "abierta":
+            continue
         tr["precio_ultimo"], tr["ts_ultimo"] = px, t
         tr["max_precio"] = max(tr["max_precio"] or px, px)
         tr["min_precio"] = min(tr["min_precio"] or px, px)
@@ -317,7 +355,8 @@ def antiscam(tr):
 # ---------------- 4. informe ----------------
 COLS = ["id", "fecha_alerta", "categoria", "categorias", "symbol", "mint", "pair", "mc_alerta", "liq_alerta", "score",
         "smart_money", "entrar_ya", "estado", "precio_entrada", "max_precio", "min_precio", "precio_ultimo",
-        "pct_1h", "pct_24h", "motivo_cierre", "fecha_cierre", "bruto_usd", "resultado_opt_usd", "resultado_pes_usd", "flags"]
+        "pct_1h", "pct_24h", "motivo_cierre", "fecha_cierre", "bruto_usd", "resultado_opt_usd", "resultado_pes_usd", "flags",
+        "trader", "grupo_copia", "copiados", "espejo_motivo", "espejo_opt_usd", "espejo_pes_usd"]
 
 
 def exportar_csv(trials):
@@ -349,7 +388,67 @@ def fila(nombre, r):
         nombre, r["n"], r["ganadoras_pct"], r["llegan_2x_pct"], r["total_opt"], r["total_pes"], r["media_pes"])
 
 
+def resumen_espejo(grupo):
+    g = [x for x in grupo if x.get("espejo_pes_usd") is not None]
+    if not g:
+        return None
+    pes = [x["espejo_pes_usd"] for x in g]
+    opt = [x["espejo_opt_usd"] for x in g]
+    gan = len([v for v in pes if v > 0])
+    return {"n": len(g), "ganadoras_pct": round(gan / len(g) * 100, 1), "llegan_2x_pct": float("nan"),
+            "total_opt": round(sum(opt), 2), "total_pes": round(sum(pes), 2), "media_pes": round(sum(pes) / len(g), 3)}
+
+
+def fila2(nombre, r):
+    if not r:
+        return "| %s | 0 | – | – | – | – |" % nombre
+    return "| %s | %d | %.1f %% | %+.2f $ | %+.2f $ | %+.3f $ |" % (
+        nombre, r["n"], r["ganadoras_pct"], r["total_opt"], r["total_pes"], r["media_pes"])
+
+
+def informe_copia(todas):
+    cp = [x for x in todas if x["categoria"] == "copia_top"]
+    cf = [x for x in todas if x["categoria"] == "confluencia"]
+    L = ["", "## Copia de traders de Fomo (desde 17/12/2026)", "",
+         "Entrada al precio de DexScreener cuando se detecta la compra (hasta ~15 min tarde). "
+         "Plan = stop −30 %, mitad a 2x, cierre 24 h. Espejo = vender cuando el trader vende (máx. 24 h).", "",
+         "Abiertas: copia %d · confluencia %d" % (len([x for x in cp if x["estado"] == "abierta" or x.get("espejo_abierta")]),
+                                                len([x for x in cf if x["estado"] == "abierta"])), "",
+         "| Estrategia | N | Ganadoras (pes.) | Total optimista | Total pesimista | Media por operación (pes.) |",
+         "|---|---|---|---|---|---|"]
+    def cerr(g):
+        return [x for x in g if x["estado"] == "cerrada"]
+    L.append(fila2("Copia top semanal · plan", resumen(cerr(cp))))
+    L.append(fila2("Copia top semanal · espejo", resumen_espejo(cp)))
+    L.append(fila2("Copia backtest+ · plan", resumen(cerr([x for x in cp if x.get("grupo_copia") == "backtest+"]))))
+    L.append(fila2("Copia backtest+ · espejo", resumen_espejo([x for x in cp if x.get("grupo_copia") == "backtest+"])))
+    L.append(fila2("Copia resto del top · espejo", resumen_espejo([x for x in cp if x.get("grupo_copia") == "top"])))
+    L.append(fila2("Copia con 2+ traders vigilados · plan", resumen(cerr([x for x in cp if len(x.get("copiados") or []) >= 2]))))
+    L.append(fila2("Copia anti-scam (liq ≤ MC) · plan", resumen(cerr([x for x in cp if antiscam(x)]))))
+    L.append(fila2("Confluencia (3+ top) · plan", resumen(cerr(cf))))
+    rp = sorted(x["retraso_pct"] for x in cp if x.get("retraso_pct") is not None)
+    if rp:
+        L += ["", "Coste del retraso: cuando detectamos la compra, el MC ya estaba de mediana un %+.0f %% por encima del precio al que compró el trader (%d casos)." % (rp[len(rp) // 2], len(rp))]
+    try:
+        sys.path.insert(0, HERE)
+        import copia
+        st = copia.cargar_estado()
+        w = st.get("watch") or {}
+        bt = sorted((i for i in w.values() if i.get("grupo") == "backtest+"), key=lambda i: -(i.get("bt_pnl") or 0))
+        if w:
+            L += ["", "Traders vigilados: %d. Con backtest positivo (copia a 60 s, 7 días): %s" % (
+                len(w), ", ".join("%s (%+.0f %%)" % (i["handle"], (i.get("bt_roi") or 0) * 100) for i in bt) or "ninguno")]
+    except Exception:
+        pass
+    return L
+
+
+RADAR = ("new_alerts", "momentum", "smart_money_alerts")
+
+
 def informe(trials):
+    todas = trials
+    trials = [x for x in todas if x["categoria"] in RADAR]
     c = [x for x in trials if x["estado"] == "cerrada"]
     ab = [x for x in trials if x["estado"] == "abierta"]
     L = ["# Prueba en papel del radar", "",
@@ -382,6 +481,7 @@ def informe(trials):
         if lst:
             L += ["", "**%s:** " % tit + ", ".join("%s (%+.2f $, %s)" % (x["symbol"], x["resultado_pes_usd"], x["categoria"]) for x in lst)]
     L += ["", "Anti-scam: rechaza LP sin bloquear, liquidez > MC, holder >= 50 % o insiders >= 50 %. Se diseñó el 17/12 mirando los primeros rugs, así que la fila que cuenta es la de \"desde 17/12 17:00\"."]
+    L += informe_copia(todas)
     L += ["", "Nota: precios muestreados cada ~15 min; un stop real puede ejecutarse peor (o mejor) que aquí. No es consejo financiero."]
     open(INFORME, "w").write("\n".join(L) + "\n")
 
@@ -396,6 +496,15 @@ def main():
     if not a.sin_radar:
         out = lanzar_radar()
         nuevos = registrar(trials, out)
+        try:
+            sys.path.insert(0, HERE)
+            import copia
+            cst = copia.cargar_estado()
+            n_copia = copia.registrar_copias(trials, cst, log, fecha)
+            copia.guardar_estado(cst)
+            nuevos += n_copia
+        except Exception as e:
+            log("copia fallo: %s" % str(e)[:200])
     n_ab = evaluar(trials)
     guardar(trials)
     exportar_csv(trials)
