@@ -104,3 +104,7 @@
 2026-12-17 22:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump: 
 2026-12-17 22:47 error GET https://api.dexscreener.com/latest/dex/search?q=X: HTTP Error 400: Bad Request
 2026-12-17 22:47 ciclo ok: 13 nuevas, 81 abiertas evaluadas, 229 total
+2026-12-17 23:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5Cn23rfD5etRqrRDzMk2Z1XQ4gw8fSnWM5AGgkz | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3XVpc8FzzqLwQnfDgdndj4Rd32nzhn9xbjzbE5Q | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 29ydwug2e9F7RWqaPiyoG65ofRLneWHGByZ1hBm | https://api.dexscreener.com/latest/dex/tokens/ANTBTZQ1EUuTxUs3tf
+2026-12-17 23:03 error GET https://api.dexscreener.com/latest/dex/search?q=REFLEX: HTTP Error 429: Too Many Requests
+2026-12-17 23:03 error GET https://api.dexscreener.com/latest/dex/search?q=X: HTTP Error 400: Bad Request
+2026-12-17 23:03 ciclo ok: 13 nuevas, 89 abiertas evaluadas, 242 total
