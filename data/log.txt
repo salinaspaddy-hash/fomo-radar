@@ -114,3 +114,6 @@
 2026-12-17 23:32 ciclo ok: 10 nuevas, 85 abiertas evaluadas, 261 total
 2026-12-17 23:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 29ydwug2e9F7RWqaPiyoG65ofRLneWHGByZ1hBm | https://api.dexscreener.com/latest/dex/tokens/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27
 2026-12-17 23:47 ciclo ok: 13 nuevas, 87 abiertas evaluadas, 274 total
+2026-12-18 00:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ:
+2026-12-18 00:03 error GET https://api.dexscreener.com/latest/dex/search?q=WAYSTONE: HTTP Error 429: Too Many Requests
+2026-12-18 00:03 ciclo ok: 8 nuevas, 87 abiertas evaluadas, 282 total
