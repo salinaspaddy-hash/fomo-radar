@@ -23,3 +23,5 @@
 2026-12-17 13:33 ciclo ok: 0 nuevas, 9 abiertas evaluadas, 24 total
 2026-12-17 13:47 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 59yTsXBnxJHLBbGp6bavKrd3gMRm3XC8qs4bShk | https://api.dexscreener.com/latest/dex/tokens/9yqYCDt3G1yvScNpzovarkqFvwYEc1SHq5c6STPfpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6HxoCwEbM8UBCjVLhF1TE3FScZtdPj1A5utcqG8Npump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Eg9hRposHgu1Qwpr9U1okR1M8rRN1qCdv9d3
 2026-12-17 13:47 ciclo ok: 0 nuevas, 8 abiertas evaluadas, 24 total
+2026-12-17 14:03 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
+2026-12-17 14:04 ciclo ok: 0 nuevas, 8 abiertas evaluadas, 24 total
