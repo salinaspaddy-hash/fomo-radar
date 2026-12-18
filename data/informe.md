@@ -1,27 +1,27 @@
 # Prueba en papel del radar
 
-Actualizado: 2026-12-19 00:06 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
+Actualizado: 2026-12-19 00:21 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
 
 Plan simulado: stop −30 %, vender 50 % a 2x, resto cerrado a las 24 h (stop −30 % también para el resto).
 Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.
 
-Operaciones cerradas: **323** · abiertas: **25**
+Operaciones cerradas: **329** · abiertas: **23**
 
 | Grupo | N | Ganadoras (pes.) | Acierto necesario | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|---|
-| Todas | 323 | 8.7 % | 71 % | 9.0 % | -1190.84 $ | -1201.38 $ | -3.719 $ | -29.4 |
-| Alertas de explosión | 225 | 8.0 % | 77 % | 9.3 % | -876.72 $ | -882.90 $ | -3.924 $ | -28.5 |
-| Momentum | 91 | 8.8 % | 58 % | 8.8 % | -305.96 $ | -310.31 $ | -3.410 $ | -12.2 |
+| Todas | 329 | 8.5 % | 71 % | 8.8 % | -1215.58 $ | -1226.38 $ | -3.728 $ | -29.9 |
+| Alertas de explosión | 230 | 7.8 % | 77 % | 9.1 % | -898.96 $ | -905.32 $ | -3.936 $ | -29.1 |
+| Momentum | 92 | 8.7 % | 58 % | 8.7 % | -308.45 $ | -312.90 $ | -3.401 $ | -12.3 |
 | Smart money | 7 | 28.6 % | 74 % | 0.0 % | -8.16 $ | -8.16 $ | -1.166 $ | -2.2 |
-| Filtro ENTRAR YA | 28 | 10.7 % | 73 % | 10.7 % | -82.92 $ | -84.95 $ | -3.034 $ | -7.7 |
-| Sin filtro ENTRAR YA | 295 | 8.5 % | 71 % | 8.8 % | -1107.92 $ | -1116.43 $ | -3.785 $ | -28.4 |
-| Anti-scam (todas) | 184 | 12.5 % | 66 % | 11.4 % | -559.49 $ | -569.01 $ | -3.092 $ | -16.5 |
-| **Anti-scam desde 17/12 17:00** | 165 | 10.9 % | 70 % | 10.9 % | -537.29 $ | -545.94 $ | -3.309 $ | -18.2 |
-| Rechazadas por anti-scam | 139 | 3.6 % | 89 % | 5.8 % | -631.35 $ | -632.37 $ | -4.549 $ | -35.5 |
-| **Anti-scam v2 desde 17/12 18:50** | 105 | 11.4 % | 74 % | 10.5 % | -353.61 $ | -359.62 $ | -3.425 $ | -15.7 |
-| Rechazadas por v2 (desde 17/12 18:50) | 158 | 5.1 % | 75 % | 8.2 % | -673.55 $ | -676.00 $ | -4.278 $ | -28.3 |
+| Filtro ENTRAR YA | 29 | 10.3 % | 73 % | 10.3 % | -85.41 $ | -87.54 $ | -3.019 $ | -8.0 |
+| Sin filtro ENTRAR YA | 300 | 8.3 % | 71 % | 8.7 % | -1130.17 $ | -1138.85 $ | -3.796 $ | -28.9 |
+| Anti-scam (todas) | 187 | 12.3 % | 66 % | 11.2 % | -568.93 $ | -578.71 $ | -3.095 $ | -16.7 |
+| **Anti-scam desde 17/12 17:00** | 168 | 10.7 % | 70 % | 10.7 % | -546.74 $ | -555.65 $ | -3.307 $ | -18.4 |
+| Rechazadas por anti-scam | 142 | 3.5 % | 89 % | 5.6 % | -646.65 $ | -647.67 $ | -4.561 $ | -36.4 |
+| **Anti-scam v2 desde 17/12 18:50** | 108 | 11.1 % | 74 % | 10.2 % | -363.05 $ | -369.33 $ | -3.420 $ | -16.0 |
+| Rechazadas por v2 (desde 17/12 18:50) | 161 | 5.0 % | 75 % | 8.1 % | -688.85 $ | -691.30 $ | -4.294 $ | -28.9 |
 
-Cierres: liquidez desaparecida (rug): 191, stop -30 %: 105, cierre a las 24h: 16, TP hecho; resto al stop: 11
+Cierres: liquidez desaparecida (rug): 195, stop -30 %: 107, cierre a las 24h: 16, TP hecho; resto al stop: 11
 
 **Mejores:** CLANKER (+8.74 $, momentum), SAKURA  (+7.87 $, momentum), LAURA (+4.44 $, new_alerts), HALO (+2.57 $, new_alerts), EVE42 (+2.53 $, momentum)
 
@@ -52,7 +52,7 @@ Lanzamientos nuevos de Jupiter mirados una vez a los ~10–25 min de vida (el ci
 
 Entrada al precio de DexScreener cuando se detecta la compra (hasta ~15 min tarde). Plan = stop −30 %, mitad a 2x, cierre 24 h. Espejo = vender cuando el trader vende (máx. 24 h).
 
-Abiertas: copia 3 · confluencia 113
+Abiertas: copia 3 · confluencia 107
 
 | Estrategia | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|
@@ -64,8 +64,8 @@ Abiertas: copia 3 · confluencia 113
 | Copia con 2+ traders vigilados · plan | 0 | – | – | – | – | – | – |
 | Copia anti-scam v2 · plan | 2 | 0.0 % | – | -0.77 $ | -0.89 $ | -0.446 $ | – |
 | Copia anti-scam v2 · espejo | 2 | 0.0 % | – | -0.82 $ | -0.95 $ | -0.475 $ | – |
-| Confluencia anti-scam v2 · plan | 298 | 7.4 % | 36 % | -666.34 $ | -688.51 $ | -2.310 $ | -14.0 |
-| Confluencia (3+ top) · plan | 352 | 7.4 % | 31 % | -761.79 $ | -788.06 $ | -2.239 $ | -11.4 |
+| Confluencia anti-scam v2 · plan | 302 | 7.6 % | 36 % | -672.29 $ | -694.80 $ | -2.301 $ | -13.9 |
+| Confluencia (3+ top) · plan | 356 | 7.6 % | 32 % | -767.74 $ | -794.35 $ | -2.231 $ | -11.4 |
 
 Coste del retraso: cuando detectamos la compra, el MC ya estaba de mediana un -3 % por encima del precio al que compró el trader (1 casos).
 
