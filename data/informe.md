@@ -1,27 +1,27 @@
 # Prueba en papel del radar
 
-Actualizado: 2026-12-18 14:33 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
+Actualizado: 2026-12-18 14:47 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
 
 Plan simulado: stop −30 %, vender 50 % a 2x, resto cerrado a las 24 h (stop −30 % también para el resto).
 Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.
 
-Operaciones cerradas: **214** · abiertas: **22**
+Operaciones cerradas: **216** · abiertas: **22**
 
 | Grupo | N | Ganadoras (pes.) | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) |
 |---|---|---|---|---|---|---|
-| Todas | 214 | 10.3 % | 11.2 % | +520414.81 $ | +520408.04 $ | +2431.813 $ |
-| Alertas de explosión | 147 | 10.2 % | 11.6 % | +520636.59 $ | +520632.40 $ | +3541.717 $ |
+| Todas | 216 | 10.2 % | 11.1 % | +520404.61 $ | +520397.84 $ | +2409.249 $ |
+| Alertas de explosión | 149 | 10.1 % | 11.4 % | +520626.39 $ | +520622.20 $ | +3494.109 $ |
 | Momentum | 61 | 8.2 % | 11.5 % | -214.41 $ | -216.99 $ | -3.557 $ |
 | Smart money | 6 | 33.3 % | 0.0 % | -7.37 $ | -7.37 $ | -1.229 $ |
 | Filtro ENTRAR YA | 23 | 13.0 % | 13.0 % | -65.73 $ | -67.53 $ | -2.936 $ |
-| Sin filtro ENTRAR YA | 191 | 9.9 % | 11.0 % | +520480.54 $ | +520475.57 $ | +2725.003 $ |
+| Sin filtro ENTRAR YA | 193 | 9.8 % | 10.9 % | +520470.34 $ | +520465.37 $ | +2696.712 $ |
 | Anti-scam (todas) | 140 | 12.9 % | 12.9 % | -433.80 $ | -440.28 $ | -3.145 $ |
 | **Anti-scam desde 17/12 17:00** | 122 | 11.5 % | 12.3 % | -411.48 $ | -417.09 $ | -3.419 $ |
-| Rechazadas por anti-scam | 74 | 5.4 % | 8.1 % | +520848.60 $ | +520848.31 $ | +7038.491 $ |
+| Rechazadas por anti-scam | 76 | 5.3 % | 7.9 % | +520838.40 $ | +520838.11 $ | +6853.133 $ |
 | **Anti-scam v2 desde 17/12 18:50** | 69 | 13.0 % | 13.0 % | -231.07 $ | -234.78 $ | -3.403 $ |
-| Rechazadas por v2 (desde 17/12 18:50) | 90 | 6.7 % | 11.1 % | +520807.23 $ | +520805.89 $ | +5786.732 $ |
+| Rechazadas por v2 (desde 17/12 18:50) | 92 | 6.5 % | 10.9 % | +520797.03 $ | +520795.69 $ | +5660.823 $ |
 
-Cierres: liquidez desaparecida (rug): 118, stop -30 %: 80, TP hecho; resto al stop: 9, cierre a las 24h: 7
+Cierres: liquidez desaparecida (rug): 120, stop -30 %: 80, TP hecho; resto al stop: 9, cierre a las 24h: 7
 
 **Mejores:** GEN (+521180.24 $, new_alerts), CLANKER (+8.74 $, momentum), LAURA (+4.44 $, new_alerts), HALO (+2.57 $, new_alerts), e/opt (+2.39 $, new_alerts)
 
@@ -46,7 +46,7 @@ Abiertas: copia 6 · confluencia 101
 | Copia anti-scam v2 · plan | 0 | – | – | – | – |
 | Copia anti-scam v2 · espejo | 1 | 0.0 % | -0.61 $ | -0.61 $ | -0.611 $ |
 | Confluencia anti-scam v2 · plan | 197 | 3.6 % | -538.05 $ | -552.40 $ | -2.804 $ |
-| Confluencia (3+ top) · plan | 234 | 3.4 % | -646.60 $ | -663.33 $ | -2.835 $ |
+| Confluencia (3+ top) · plan | 235 | 3.4 % | -648.60 $ | -665.43 $ | -2.832 $ |
 
 Coste del retraso: cuando detectamos la compra, el MC ya estaba de mediana un -3 % por encima del precio al que compró el trader (1 casos).
 
@@ -60,12 +60,12 @@ Diseño (alertas antes del 19/12)
 
 | Salida | Radar | Radar anti-scam | Momentum | Confluencia | Copia top |
 |---|---|---|---|---|---|
-| plan actual (−30 %, mitad a 2x) | -3.68 $ · 4 % · 116 | -3.23 $ · 6 % · 52 | -3.61 $ · 4 % · 25 | -5.13 $ · 0 % · 6 | – |
-| todo a +20 %, stop −30 % | -1.47 $ · 61 % · 116 | -1.04 $ · 67 % · 52 | -1.16 $ · 64 % · 25 | -5.13 $ · 0 % · 6 | – |
-| todo a +30 %, stop −20 % | -1.77 $ · 48 % · 116 | -1.24 $ · 54 % · 52 | -1.61 $ · 44 % · 25 | -5.13 $ · 0 % · 6 | – |
-| todo a +50 %, stop −30 % | -2.41 $ · 34 % · 116 | -1.76 $ · 40 % · 52 | -2.54 $ · 32 % · 25 | -5.13 $ · 0 % · 6 | – |
-| mitad a +30 %, resto a 2x o a 0 % | -2.32 $ · 28 % · 116 | -1.77 $ · 38 % · 52 | -2.22 $ · 28 % · 25 | -5.13 $ · 0 % · 6 | – |
-| salir a los 30 min (stop −30 %) | -4.68 $ · 3 % · 116 | -4.27 $ · 6 % · 52 | -4.59 $ · 4 % · 25 | -5.13 $ · 0 % · 6 | – |
+| plan actual (−30 %, mitad a 2x) | -3.70 $ · 4 % · 118 | -3.23 $ · 6 % · 52 | -3.61 $ · 4 % · 25 | -5.13 $ · 0 % · 6 | – |
+| todo a +20 %, stop −30 % | -1.48 $ · 61 % · 118 | -1.04 $ · 67 % · 52 | -1.16 $ · 64 % · 25 | -5.13 $ · 0 % · 6 | – |
+| todo a +30 %, stop −20 % | -1.78 $ · 48 % · 118 | -1.24 $ · 54 % · 52 | -1.61 $ · 44 % · 25 | -5.13 $ · 0 % · 6 | – |
+| todo a +50 %, stop −30 % | -2.40 $ · 35 % · 118 | -1.76 $ · 40 % · 52 | -2.54 $ · 32 % · 25 | -5.13 $ · 0 % · 6 | – |
+| mitad a +30 %, resto a 2x o a 0 % | -2.34 $ · 28 % · 118 | -1.77 $ · 38 % · 52 | -2.22 $ · 28 % · 25 | -5.13 $ · 0 % · 6 | – |
+| salir a los 30 min (stop −30 %) | -4.69 $ · 3 % · 118 | -4.27 $ · 6 % · 52 | -4.59 $ · 4 % · 25 | -5.13 $ · 0 % · 6 | – |
 
 **Validación (alertas desde el 19/12)**
 
