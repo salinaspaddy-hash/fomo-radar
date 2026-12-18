@@ -280,3 +280,6 @@
 2026-12-18 13:03 ciclo ok: 6 nuevas, 130 abiertas evaluadas, 596 total
 2026-12-18 13:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6Tk3uHQpLDtd4Qob5fduLjfhXxAasWgvdo8hYeswxMiL: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv: 
 2026-12-18 13:17 ciclo ok: 3 nuevas, 129 abiertas evaluadas, 599 total
+2026-12-18 13:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/H2iWBVC6Dvw2rovQ4fs7avc19xRDVfefL5K2Z7JDTVmn: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/93ST8mtD16FhyurhPtDcw7gzQBxC4cxLukde5U4Qpump: 
+2026-12-18 13:32 salidas: 1 operaciones re-simuladas con velas de 1 min
+2026-12-18 13:32 ciclo ok: 3 nuevas, 129 abiertas evaluadas, 602 total
