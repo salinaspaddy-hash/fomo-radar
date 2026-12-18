@@ -172,3 +172,6 @@
 2026-12-18 04:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/zK42Ztz6TdFUgd1f7cULoJMduX2B91auZpFK7hvpump: H
 2026-12-18 04:33 error GET https://api.dexscreener.com/latest/dex/search?q=DOOMSDAY: HTTP Error 429: Too Many Requests
 2026-12-18 04:33 ciclo ok: 10 nuevas, 100 abiertas evaluadas, 417 total
+2026-12-18 04:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/4sp2EUDrQf46rZun6sYAWzjrXwUpx2T3njuoKmV766RJ: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AGdGTQa8iRnSx4fQJehWo4Xwbh1bzTazs55R6Jwupump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SCSuPPNUSypLBsV4darsrYNg4ANPgaGhKhsA3GmMyjz: 
+2026-12-18 04:47 salidas: 1 operaciones re-simuladas con velas de 1 min
+2026-12-18 04:47 ciclo ok: 10 nuevas, 109 abiertas evaluadas, 427 total
