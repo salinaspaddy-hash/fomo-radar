@@ -125,3 +125,6 @@
 2026-12-18 00:32 ciclo ok: 8 nuevas, 95 abiertas evaluadas, 300 total
 2026-12-18 00:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 29ydwug2e9F7RWqaPiyoG65ofRLneWHGByZ1hBm | https://api.dexscreener.com/latest/dex/tokens/EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9ezFthWrDUpSSeMdpLW6SDD9TJigHdc4AuQ5
 2026-12-18 00:46 ciclo ok: 6 nuevas, 97 abiertas evaluadas, 306 total
+2026-12-18 01:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3937Rsye62a53Y5o3UVG6gDPk8whAnKq1sxCV3Xu8YLP: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2wzVMXhLypmP92mXNCq4fuFcd9TCC972AbMfuiH3pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/MSFThX899B1DddH5jkyMpdArWXzP85VXLYDrbGGcRJM: 
+2026-12-18 01:03 error GET https://api.dexscreener.com/latest/dex/search?q=SAYLORMOON: HTTP Error 429: Too Many Requests
+2026-12-18 01:03 ciclo ok: 6 nuevas, 96 abiertas evaluadas, 312 total
