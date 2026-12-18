@@ -265,3 +265,7 @@
 2026-12-18 12:03 error GET https://api.dexscreener.com/latest/dex/search?q=CatFi: HTTP Error 429: Too Many Requests
 2026-12-18 12:03 salidas: 1 operaciones re-simuladas con velas de 1 min
 2026-12-18 12:03 ciclo ok: 3 nuevas, 130 abiertas evaluadas, 578 total
+2026-12-18 12:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory: 
+2026-12-18 12:17 error GET https://api.dexscreener.com/latest/dex/search?q=FLOOR: HTTP Error 429: Too Many Requests
+2026-12-18 12:19 salidas: 5 operaciones re-simuladas con velas de 1 min
+2026-12-18 12:19 ciclo ok: 4 nuevas, 132 abiertas evaluadas, 582 total
