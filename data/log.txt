@@ -149,3 +149,7 @@
 2026-12-18 02:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/93ST8mtD16FhyurhPtDcw7gzQBxC4cxLukde5U4Qpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump:
 2026-12-18 02:48 salidas: 8 operaciones re-simuladas con velas de 1 min
 2026-12-18 02:48 ciclo ok: 9 nuevas, 104 abiertas evaluadas, 375 total
+2026-12-18 03:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 29ydwug2e9F7RWqaPiyoG65ofRLneWHGByZ1hBm | https://api.dexscreener.com/latest/dex/tokens/HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9JK2U7aEkp3tWaFNuaJowWRgNys5DVaKGxWk73VT5ray: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1Kpm
+2026-12-18 03:03 error GET https://api.dexscreener.com/latest/dex/search?q=Naus: HTTP Error 429: Too Many Requests
+2026-12-18 03:04 salidas: 8 operaciones re-simuladas con velas de 1 min
+2026-12-18 03:04 ciclo ok: 7 nuevas, 102 abiertas evaluadas, 382 total
