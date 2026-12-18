@@ -217,3 +217,6 @@
 2026-12-18 08:18 error GET https://api.dexscreener.com/latest/dex/search?q=Niko: HTTP Error 429: Too Many Requests
 2026-12-18 08:18 salidas: 2 operaciones re-simuladas con velas de 1 min
 2026-12-18 08:18 ciclo ok: 3 nuevas, 122 abiertas evaluadas, 511 total
+2026-12-18 08:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1: HT
+2026-12-18 08:32 salidas: 1 operaciones re-simuladas con velas de 1 min
+2026-12-18 08:32 ciclo ok: 4 nuevas, 118 abiertas evaluadas, 515 total
