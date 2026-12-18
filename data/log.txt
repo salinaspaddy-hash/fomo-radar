@@ -184,3 +184,7 @@
 2026-12-18 05:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ: H
 2026-12-18 05:33 error GET https://api.dexscreener.com/latest/dex/search?q=PQC: HTTP Error 429: Too Many Requests
 2026-12-18 05:33 ciclo ok: 3 nuevas, 109 abiertas evaluadas, 442 total
+2026-12-18 05:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7nutA3kwRriaeaMXqNgGBaKZFRFNPZ1c1P6QV9KAETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump: 
+2026-12-18 05:47 copia: watchlist 12 traders (2 con backtest positivo)
+2026-12-18 05:47 salidas: 1 operaciones re-simuladas con velas de 1 min
+2026-12-18 05:47 ciclo ok: 1 nuevas, 104 abiertas evaluadas, 443 total
