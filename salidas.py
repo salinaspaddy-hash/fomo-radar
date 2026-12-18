@@ -29,6 +29,7 @@ REGLAS = {
     # desde 18/12: salida de la guia aidesk.trade (mitad a 2x, resto con trailing del 40 % desde el maximo)
     "mitad a 2x, resto trailing 40 %":   (-0.30, [(1.00, 0.5)], None, H24, 0.40),
 }
+VERSION = 2   # 18/12: filtro de velas basura (corrige Kuminga)
 RAPIDA = "todo a +20 %, stop −30 %"
 
 
@@ -85,13 +86,20 @@ def simular(tr, vs, regla, comision, extra_pct, size):
     fin = t0 + limite
     rug_ts = tr.get("ts_cierre") if (tr.get("motivo_cierre") or "").startswith("liquidez") else None
     ultimo = e
-    for t, o, h, l, c, _v in vs:
+    ref, saltos = e, 0
+    for i, (t, o, h, l, c, _v) in enumerate(vs):
         if t < t0 - 30:
             continue
         if rug_ts and t >= rug_ts - 15 * 60:
             break
         if t > fin:
             break
+        # vela basura (p. ej. al vaciar el pool): salto > x20 de golpe que la vela siguiente no confirma
+        if h > ref * 20:
+            sig = vs[i + 1] if i + 1 < len(vs) else None
+            if not sig or sig[4] < ref * 20:
+                continue
+        ref = c
         ultimo = c
         if pico is not None:
             nivel_stop = max(nivel_stop, pico * (1 - trail))
@@ -121,7 +129,7 @@ def simular(tr, vs, regla, comision, extra_pct, size):
     return round(opt, 4), round(pes, 4)
 
 
-def procesar(trials, comision, extra_pumpfun_pct, size, log, max_por_ciclo=10):
+def procesar(trials, comision, extra_pumpfun_pct, size, log, max_por_ciclo=20):
     """Re-simula las operaciones con ventana de 24 h completa (o cerradas por rug). Devuelve cuantas."""
     ahora = time.time()
     hechas = 0
@@ -129,7 +137,8 @@ def procesar(trials, comision, extra_pumpfun_pct, size, log, max_por_ciclo=10):
         if hechas >= max_por_ciclo:
             break
         falta = tr.get("salidas") and any(r not in tr["salidas"] for r in REGLAS)
-        if (tr.get("salidas") is not None and not falta) or not tr.get("precio_entrada") or not tr.get("pair") or not tr.get("ts_entrada"):
+        viejo = tr.get("salidas") and tr.get("salidas_v") != VERSION   # recalcular con el filtro de velas basura
+        if (tr.get("salidas") is not None and not falta and not viejo) or not tr.get("precio_entrada") or not tr.get("pair") or not tr.get("ts_entrada"):
             continue
         es_rug = (tr.get("motivo_cierre") or "").startswith("liquidez")
         if not es_rug and ahora - tr["ts_entrada"] < H24 + 600:
@@ -149,7 +158,8 @@ def procesar(trials, comision, extra_pumpfun_pct, size, log, max_por_ciclo=10):
             continue
         extra = extra_pumpfun_pct / 100 if tr["mint"].endswith("pump") else 0
         nuevas = {n: simular(tr, vs, r, comision, extra, size) for n, r in REGLAS.items()}
-        if falta:   # reglas antiguas ya calculadas: no tocarlas, solo anadir las nuevas
+        tr["salidas_v"] = VERSION
+        if falta and not viejo:   # reglas antiguas ya calculadas: no tocarlas, solo anadir las nuevas
             nuevas.update(tr["salidas"])
         tr["salidas"] = nuevas
         tr["salidas_velas"] = len(vs)
