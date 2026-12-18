@@ -269,3 +269,6 @@
 2026-12-18 12:17 error GET https://api.dexscreener.com/latest/dex/search?q=FLOOR: HTTP Error 429: Too Many Requests
 2026-12-18 12:19 salidas: 5 operaciones re-simuladas con velas de 1 min
 2026-12-18 12:19 ciclo ok: 4 nuevas, 132 abiertas evaluadas, 582 total
+2026-12-18 12:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4SnKwnz6DyagftnFqdxsvWvehrcbEDhxmmXNQk2Jpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW: 
+2026-12-18 12:32 salidas: 1 operaciones re-simuladas con velas de 1 min
+2026-12-18 12:32 ciclo ok: 6 nuevas, 129 abiertas evaluadas, 588 total
