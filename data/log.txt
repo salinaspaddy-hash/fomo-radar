@@ -382,3 +382,7 @@
 2026-12-18 20:03 error GET https://api.dexscreener.com/latest/dex/search?q=RUN: HTTP Error 429: Too Many Requests
 2026-12-18 20:04 salidas: 10 operaciones re-simuladas con velas de 1 min
 2026-12-18 20:04 ciclo ok: 8 nuevas, 180 abiertas evaluadas, 795 total
+2026-12-18 20:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/HUMA1821qVDKta3u2ovmfDQeW2fSQouSKE8fkF44wvGw: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AVF9F4C4j8b1Kh4BmNHqybDaHgnZpJ7W7yLvL7hUpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump: 
+2026-12-18 20:17 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-18 20:19 salidas: 10 operaciones re-simuladas con velas de 1 min
+2026-12-18 20:19 ciclo ok: 7 nuevas, 179 abiertas evaluadas, 802 total
