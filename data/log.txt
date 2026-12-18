@@ -128,3 +128,6 @@
 2026-12-18 01:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3937Rsye62a53Y5o3UVG6gDPk8whAnKq1sxCV3Xu8YLP: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2wzVMXhLypmP92mXNCq4fuFcd9TCC972AbMfuiH3pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/MSFThX899B1DddH5jkyMpdArWXzP85VXLYDrbGGcRJM: 
 2026-12-18 01:03 error GET https://api.dexscreener.com/latest/dex/search?q=SAYLORMOON: HTTP Error 429: Too Many Requests
 2026-12-18 01:03 ciclo ok: 6 nuevas, 96 abiertas evaluadas, 312 total
+2026-12-18 01:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/NKEda5nHhNGgjrE9nDdMvaEmkmJ96qqxzBVZEcKmjSg: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/739dnZEG4yaBWFsY8L8ZwrfhGG6dhtCSercW8Umspump: 
+2026-12-18 01:18 salidas: 8 operaciones re-simuladas con velas de 1 min
+2026-12-18 01:18 ciclo ok: 5 nuevas, 92 abiertas evaluadas, 317 total
