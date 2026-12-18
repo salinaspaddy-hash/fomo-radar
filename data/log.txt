@@ -178,3 +178,6 @@
 2026-12-18 05:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CwubepDFJndzSKFmAMAm9u8Xx3PrizAwSq8hcGimpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GkyPYa7NnCFbduLknCfBfP7p8564X1VZhwZYJ6CZpump:
 2026-12-18 05:02 salidas: 1 operaciones re-simuladas con velas de 1 min
 2026-12-18 05:02 ciclo ok: 5 nuevas, 111 abiertas evaluadas, 432 total
+2026-12-18 05:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CwubepDFJndzSKFmAMAm9u8Xx3PrizAwSq8hcGimpump:
+2026-12-18 05:17 salidas: 1 operaciones re-simuladas con velas de 1 min
+2026-12-18 05:17 ciclo ok: 7 nuevas, 113 abiertas evaluadas, 439 total
