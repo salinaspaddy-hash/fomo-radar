@@ -14,7 +14,7 @@ Uso:
   python3 ciclo.py --sin-radar  # solo evaluar e informe (sin nuevas alertas)
 """
 import argparse, csv, json, os, subprocess, sys, time
-from datetime import datetime
+from datetime import datetime, timezone
 
 try:
     from zoneinfo import ZoneInfo
@@ -138,6 +138,39 @@ def registrar(trials, out):
                 "pct_1h": None, "pct_24h": None, "motivo_cierre": None,
                 "resultado_opt_usd": None, "resultado_pes_usd": None,
             })
+    return nuevos
+
+
+def registrar_azar(trials, n=2):
+    """Base tonta (desde 18/12/2026): 2 tokens al azar por ciclo entre los pools de Solana mas activos
+    (liquidez >= 10 K$, creados hace <= 48 h). Si el radar no les gana, el radar no aporta nada."""
+    import random
+    t = ahora()
+    j = get_json("https://api.geckoterminal.com/api/v2/networks/solana/pools?page=%d&sort=h24_tx_count_desc" % random.randint(1, 3))
+    vistos = {x["mint"] for x in trials if x["categoria"] == "azar" and t - x["ts_alerta"] < 24 * 3600}
+    cands = []
+    for p in (j or {}).get("data") or []:
+        a = p.get("attributes") or {}
+        mint = ((((p.get("relationships") or {}).get("base_token") or {}).get("data") or {}).get("id") or "").replace("solana_", "")
+        if not mint or mint in vistos or mint.startswith("So1111") or mint.startswith("EPjFW"):
+            continue
+        try:
+            creado = datetime.strptime(a["pool_created_at"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc).timestamp()
+        except Exception:
+            continue
+        if fnum(a.get("reserve_in_usd")) < 10_000 or t - creado > 48 * 3600:
+            continue
+        cands.append((mint, a.get("address"), (a.get("name") or "").split(" / ")[0], fnum(a.get("fdv_usd")), fnum(a.get("reserve_in_usd"))))
+    nuevos = 0
+    for mint, pair, sym, mc, liq in random.sample(cands, min(n, len(cands))):
+        trials.append({"id": "%s-%s" % (datetime.fromtimestamp(t, TZ).strftime("%m%d%H%M"), mint[:6]), "ts_alerta": t, "fecha_alerta": fecha(t),
+                       "categoria": "azar", "categorias": ["azar"], "symbol": sym, "mint": mint, "pair": pair,
+                       "mc_alerta": mc, "liq_alerta": liq, "score": None, "smart_money": None, "tx5m_alerta": None, "flags": [],
+                       "lp_locked_pct": None, "entrar_ya": None, "estado": "abierta", "precio_entrada": None, "ts_entrada": None,
+                       "precio_ultimo": None, "ts_ultimo": None, "max_precio": None, "min_precio": None, "fraccion_viva": 1.0,
+                       "ventas": [], "fallos": 0, "pct_1h": None, "pct_24h": None, "motivo_cierre": None,
+                       "resultado_opt_usd": None, "resultado_pes_usd": None})
+        nuevos += 1
     return nuevos
 
 
@@ -274,6 +307,20 @@ def evaluar(trials):
         # pump.fun en bonding curve no tiene pool: DexScreener no da liquidez y NO es un rug
         liq_d = p.get("liquidity")
         liq = fnum(liq_d.get("usd")) if isinstance(liq_d, dict) and liq_d.get("usd") is not None else float("inf")
+        # pool vaciado con precio basura: los dolares de "liquidez" salen del precio absurdo; mirar el SOL/USDC real
+        qsym = ((p.get("quoteToken") or {}).get("symbol") or "").upper()
+        if isinstance(liq_d, dict) and liq_d.get("quote") is not None:
+            q = fnum(liq_d.get("quote"))
+            if (qsym in ("SOL", "WSOL") and q < 3) or (qsym in ("USDC", "USDT") and q < 500):
+                liq = 0.0
+        # salto imposible (> x20 en un ciclo): no actuar hasta que el siguiente ciclo lo confirme
+        prev = tr.get("precio_ultimo") or tr.get("precio_entrada")
+        if prev and px > prev * 20 and liq >= dcfg["liquidez_minima_usd"]:
+            tr["saltos"] = tr.get("saltos", 0) + 1
+            if tr["saltos"] < 2:
+                continue
+        else:
+            tr["saltos"] = 0
         if tr["entrar_ya"] is None:
             tr["entrar_ya"] = entrar_ya(tr, p)
         if tr["precio_entrada"] is None:
@@ -417,6 +464,26 @@ def exportar_csv(trials):
             w.writerow([("|".join(x.get(c) or []) if isinstance(x.get(c), list) else x.get(c)) for c in COLS])
 
 
+def tstat(vals):
+    """t = media / (desviacion / raiz(n)). Con |t| < 2 el resultado puede ser suerte."""
+    n = len(vals)
+    if n < 3:
+        return None
+    m = sum(vals) / n
+    sd = (sum((v - m) ** 2 for v in vals) / (n - 1)) ** 0.5
+    return round(m / (sd / n ** 0.5), 2) if sd > 0 else None
+
+
+def acierto_necesario(vals):
+    """% de acierto para quedar en cero con la ganancia y la perdida medias observadas (ya con comisiones)."""
+    g = [v for v in vals if v > 0]
+    p = [-v for v in vals if v <= 0]
+    if not g or not p:
+        return None
+    W, L = sum(g) / len(g), sum(p) / len(p)
+    return round(L / (W + L) * 100, 1)
+
+
 def resumen(grupo):
     n = len(grupo)
     if not n:
@@ -426,16 +493,24 @@ def resumen(grupo):
     gan = len([v for v in pes if v > 0])
     tps = len([x for x in grupo if any(v["motivo"] == "tp" for v in x["ventas"])])
     return {"n": n, "ganadoras_pct": round(gan / n * 100, 1), "llegan_2x_pct": round(tps / n * 100, 1),
+            "t": tstat(pes), "necesario_pct": acierto_necesario(pes),
             "total_opt": round(sum(opt), 2), "total_pes": round(sum(pes), 2),
             "media_opt": round(sum(opt) / n, 3), "media_pes": round(sum(pes) / n, 3),
             "invertido": round(n * CFG["prueba"]["tamano_usd"], 2)}
 
 
+def _fmt_extra(r):
+    t = "%+.1f" % r["t"] if r.get("t") is not None else "–"
+    nec = "%.0f %%" % r["necesario_pct"] if r.get("necesario_pct") is not None else "–"
+    return t, nec
+
+
 def fila(nombre, r):
     if not r:
-        return "| %s | 0 | – | – | – | – | – |" % nombre
-    return "| %s | %d | %.1f %% | %.1f %% | %+.2f $ | %+.2f $ | %+.3f $ |" % (
-        nombre, r["n"], r["ganadoras_pct"], r["llegan_2x_pct"], r["total_opt"], r["total_pes"], r["media_pes"])
+        return "| %s | 0 | – | – | – | – | – | – | – |" % nombre
+    t, nec = _fmt_extra(r)
+    return "| %s | %d | %.1f %% | %s | %.1f %% | %+.2f $ | %+.2f $ | %+.3f $ | %s |" % (
+        nombre, r["n"], r["ganadoras_pct"], nec, r["llegan_2x_pct"], r["total_opt"], r["total_pes"], r["media_pes"], t)
 
 
 def resumen_espejo(grupo):
@@ -446,14 +521,16 @@ def resumen_espejo(grupo):
     opt = [x["espejo_opt_usd"] for x in g]
     gan = len([v for v in pes if v > 0])
     return {"n": len(g), "ganadoras_pct": round(gan / len(g) * 100, 1), "llegan_2x_pct": float("nan"),
+            "t": tstat(pes), "necesario_pct": acierto_necesario(pes),
             "total_opt": round(sum(opt), 2), "total_pes": round(sum(pes), 2), "media_pes": round(sum(pes) / len(g), 3)}
 
 
 def fila2(nombre, r):
     if not r:
-        return "| %s | 0 | – | – | – | – |" % nombre
-    return "| %s | %d | %.1f %% | %+.2f $ | %+.2f $ | %+.3f $ |" % (
-        nombre, r["n"], r["ganadoras_pct"], r["total_opt"], r["total_pes"], r["media_pes"])
+        return "| %s | 0 | – | – | – | – | – | – |" % nombre
+    t, nec = _fmt_extra(r)
+    return "| %s | %d | %.1f %% | %s | %+.2f $ | %+.2f $ | %+.3f $ | %s |" % (
+        nombre, r["n"], r["ganadoras_pct"], nec, r["total_opt"], r["total_pes"], r["media_pes"], t)
 
 
 def informe_copia(todas):
@@ -464,8 +541,8 @@ def informe_copia(todas):
          "Plan = stop −30 %, mitad a 2x, cierre 24 h. Espejo = vender cuando el trader vende (máx. 24 h).", "",
          "Abiertas: copia %d · confluencia %d" % (len([x for x in cp if x["estado"] == "abierta" or x.get("espejo_abierta")]),
                                                 len([x for x in cf if x["estado"] == "abierta"])), "",
-         "| Estrategia | N | Ganadoras (pes.) | Total optimista | Total pesimista | Media por operación (pes.) |",
-         "|---|---|---|---|---|---|"]
+         "| Estrategia | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |",
+         "|---|---|---|---|---|---|---|---|"]
     def cerr(g):
         return [x for x in g if x["estado"] == "cerrada"]
     L.append(fila2("Copia top semanal · plan", resumen(cerr(cp))))
@@ -511,8 +588,8 @@ def informe(trials):
              CFG["plan_loteria"]["cierre_horas"], CFG["plan_loteria"]["stop_resto_pct"]),
          "Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.", "",
          "Operaciones cerradas: **%d** · abiertas: **%d**" % (len(c), len(ab)), "",
-         "| Grupo | N | Ganadoras (pes.) | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) |",
-         "|---|---|---|---|---|---|---|",
+         "| Grupo | N | Ganadoras (pes.) | Acierto necesario | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) | t |",
+         "|---|---|---|---|---|---|---|---|---|",
          fila("Todas", resumen(c))]
     for cat, nom in (("new_alerts", "Alertas de explosión"), ("momentum", "Momentum"), ("smart_money_alerts", "Smart money")):
         L.append(fila(nom, resumen([x for x in c if x["categoria"] == cat])))
@@ -535,6 +612,13 @@ def informe(trials):
         if lst:
             L += ["", "**%s:** " % tit + ", ".join("%s (%+.2f $, %s)" % (x["symbol"], x["resultado_pes_usd"], x["categoria"]) for x in lst)]
     L += ["", "Anti-scam: rechaza LP sin bloquear, liquidez > MC, holder >= 50 % o insiders >= 50 %. Se diseñó el 17/12 mirando los primeros rugs, así que la fila que cuenta es la de \"desde 17/12 17:00\". v2 añade: creador con < 10 % del suministro, creador con < 3 tokens previos y que no sea un clon (otro token con el mismo ticker creado en las 48 h anteriores con liquidez ≥ 5 K$) (cuenta desde 17/12 18:50)."]
+    az = [x for x in todas if x["categoria"] == "azar" and x["estado"] == "cerrada"]
+    L += ["", "## Base tonta: tokens al azar (desde 18/12/2026)", "",
+          "2 tokens al azar por ciclo entre los pools de Solana más activos (liquidez ≥ 10 K$, ≤ 48 h). Mismas reglas y comisiones. Si una estrategia no le gana a esto, no aporta nada.", "",
+          "| Grupo | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |",
+          "|---|---|---|---|---|---|---|---|",
+          fila2("Azar · plan", resumen(az)),
+          fila2("Azar + anti-scam v1 · plan", resumen([x for x in az if antiscam(x)]))]
     L += informe_copia(todas)
     try:
         sys.path.insert(0, HERE)
@@ -542,6 +626,7 @@ def informe(trials):
         L += salidas.informe(todas, antiscam)
     except Exception as e:
         L += ["", "(laboratorio de salidas: error %s)" % str(e)[:80]]
+    L += ["", "Cómo leer: **t** mide si el resultado puede ser suerte (|t| < 2: no se puede distinguir del azar). **Acierto necesario** = % de ganadoras para quedar en cero con la ganancia y la pérdida medias de ese grupo. Hay muchas combinaciones de grupos y salidas: alguna saldrá positiva por casualidad, así que solo cuenta la que lo sea en validación y con t ≥ 2."]
     L += ["", "Nota: precios muestreados cada ~15 min; un stop real puede ejecutarse peor (o mejor) que aquí. No es consejo financiero."]
     open(INFORME, "w").write("\n".join(L) + "\n")
 
@@ -556,6 +641,10 @@ def main():
     if not a.sin_radar:
         out = lanzar_radar()
         nuevos = registrar(trials, out)
+        try:
+            nuevos += registrar_azar(trials)
+        except Exception as e:
+            log("azar fallo: %s" % str(e)[:150])
         try:
             sys.path.insert(0, HERE)
             import copia

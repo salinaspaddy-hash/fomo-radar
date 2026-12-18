@@ -9874,13 +9874,7 @@
   "fraccion_viva": 0.0,
   "ventas": [
    {
-    "fraccion": 0.5,
-    "precio": 19.32,
-    "ts": 1797539537.8280523,
-    "motivo": "tp"
-   },
-   {
-    "fraccion": 0.5,
+    "fraccion": 1.0,
     "precio": 0.0,
     "ts": 1797553038.6481156,
     "motivo": "liquidez_desaparecida"
@@ -9890,15 +9884,15 @@
   "pct_1h": 20952074.38,
   "pct_24h": -100.0,
   "motivo_cierre": "liquidez desaparecida (rug): perdida total",
-  "resultado_opt_usd": 521180.2378,
-  "resultado_pes_usd": 521180.2378,
+  "resultado_opt_usd": -5.1,
+  "resultado_pes_usd": -5.1,
   "creador_pct": 0.0,
   "creador_tokens": 0,
   "clones_48h": 0,
   "ts_cierre": 1797553038.6481156,
   "fecha_cierre": "2026-12-18 01:17",
-  "bruto_usd": 523804.3596,
-  "comisiones_usd": 2619.1218,
+  "bruto_usd": 0,
+  "comisiones_usd": 0.1,
   "salidas": {
    "plan actual (−30 %, mitad a 2x)": [
     -0.3,
@@ -9925,7 +9919,8 @@
     -5.1
    ]
   },
-  "salidas_velas": 47
+  "salidas_velas": 47,
+  "nota": "corregido 18/12: la venta a 2x era un precio basura del pool vaciado"
  },
  {
   "id": "12172046-3fgkgq",

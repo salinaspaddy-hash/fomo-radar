@@ -148,7 +148,8 @@ GRUPOS = [("Radar", lambda x: x["categoria"] in ("new_alerts", "momentum", "smar
           ("Radar anti-scam", None),
           ("Momentum", lambda x: x["categoria"] == "momentum"),
           ("Confluencia", lambda x: x["categoria"] == "confluencia"),
-          ("Copia top", lambda x: x["categoria"] == "copia_top")]
+          ("Copia top", lambda x: x["categoria"] == "copia_top"),
+          ("Azar (base)", lambda x: x["categoria"] == "azar")]
 
 
 def informe(trials, antiscam):
@@ -158,7 +159,7 @@ def informe(trials, antiscam):
     grupos = [(n, f if f else (lambda x: x["categoria"] in ("new_alerts", "momentum", "smart_money_alerts") and antiscam(x))) for n, f in GRUPOS]
     L = ["", "## Laboratorio de salidas (velas de 1 minuto)", "",
          "Misma entrada, distintas salidas, simuladas minuto a minuto con deslizamiento (stop −3 %, objetivo −2 %) y comisiones de Fomo, escenario pesimista. "
-         "Cada celda: resultado medio por operación de 5 $ · % ganadoras · N. **Solo cuenta la tabla de validación**: las reglas se eligieron mirando el primer día."]
+         "Cada celda: resultado medio por operación de 5 $ · % ganadoras (acierto necesario) · t · N. **Solo cuenta la tabla de validación**: las reglas se eligieron mirando el primer día."]
     for titulo, cond in (("Diseño (alertas antes del 19/12)", lambda x: x["ts_alerta"] < VALIDACION_DESDE),
                          ("**Validación (alertas desde el 19/12)**", lambda x: x["ts_alerta"] >= VALIDACION_DESDE)):
         sub = [x for x in hechas if cond(x)]
@@ -168,7 +169,14 @@ def informe(trials, antiscam):
             for _, f in grupos:
                 g = [x["salidas"][regla][1] for x in sub if f(x) and regla in x["salidas"]]
                 if g:
-                    celdas.append("%+.2f $ · %d %% · %d" % (sum(g) / len(g), round(100 * sum(1 for v in g if v > 0) / len(g)), len(g)))
+                    n = len(g)
+                    m = sum(g) / n
+                    sd = (sum((v - m) ** 2 for v in g) / (n - 1)) ** 0.5 if n > 2 else 0
+                    t = ("t %+.1f" % (m / (sd / n ** 0.5))) if sd > 0 else "t –"
+                    gan = [v for v in g if v > 0]
+                    per = [-v for v in g if v <= 0]
+                    nec = (" (nec. %d %%)" % round(100 * (sum(per) / len(per)) / (sum(gan) / len(gan) + sum(per) / len(per)))) if gan and per else ""
+                    celdas.append("%+.2f $ · %d %%%s · %s · %d" % (m, round(100 * len(gan) / n), nec, t, n))
                 else:
                     celdas.append("–")
             L.append("| %s | %s |" % (regla, " | ".join(celdas)))
