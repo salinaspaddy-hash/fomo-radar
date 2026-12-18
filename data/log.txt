@@ -226,3 +226,6 @@
 2026-12-18 09:03 error GET https://api.dexscreener.com/latest/dex/search?q=pixel: HTTP Error 429: Too Many Requests
 2026-12-18 09:03 salidas: 1 operaciones re-simuladas con velas de 1 min
 2026-12-18 09:03 ciclo ok: 10 nuevas, 124 abiertas evaluadas, 529 total
+2026-12-18 09:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr: 
+2026-12-18 09:17 error GET https://api.dexscreener.com/latest/dex/search?q=E: HTTP Error 400: Bad Request
+2026-12-18 09:17 ciclo ok: 5 nuevas, 127 abiertas evaluadas, 534 total
