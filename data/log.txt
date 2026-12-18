@@ -286,3 +286,7 @@
 2026-12-18 13:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FuK9BkA4jXTBzj8HQRQT4538gy1BJzPYy9qwiHs2pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7d1vpt5eri79nETcL74Punhp3mGkeBgUkMdPWep6pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr: 
 2026-12-18 13:47 salidas: 3 operaciones re-simuladas con velas de 1 min
 2026-12-18 13:47 ciclo ok: 3 nuevas, 129 abiertas evaluadas, 605 total
+2026-12-18 14:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/HCy7vxTApN2Lcv6Rw1MZazXsEofXFLxWCVbJBhF8pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/82MmG1uH2BWLyoU7VCFYMohP9CT63q5paiKHAAAn3zWx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/g2M4twkhi5uGMdHQS8RbugciyABB2CmngqSUBDupump: 
+2026-12-18 14:03 error GET https://api.dexscreener.com/latest/dex/search?q=Epstein: HTTP Error 429: Too Many Requests
+2026-12-18 14:03 salidas: 1 operaciones re-simuladas con velas de 1 min
+2026-12-18 14:03 ciclo ok: 7 nuevas, 131 abiertas evaluadas, 612 total
