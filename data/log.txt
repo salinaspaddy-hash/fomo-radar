@@ -445,3 +445,7 @@
 2026-12-18 23:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-18 23:36 salidas: 20 operaciones re-simuladas con velas de 1 min
 2026-12-18 23:36 ciclo ok: 12 nuevas, 203 abiertas evaluadas, 940 total
+2026-12-18 23:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/82MmG1uH2BWLyoU7VCFYMohP9CT63q5paiKHAAAn3zWx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump: 
+2026-12-18 23:46 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
+2026-12-18 23:51 salidas: 20 operaciones re-simuladas con velas de 1 min
+2026-12-18 23:51 ciclo ok: 11 nuevas, 206 abiertas evaluadas, 951 total
