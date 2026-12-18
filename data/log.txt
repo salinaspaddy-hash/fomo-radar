@@ -462,3 +462,7 @@
 2026-12-19 00:32 error GET https://api.dexscreener.com/latest/dex/search?q=kingelon: HTTP Error 429: Too Many Requests
 2026-12-19 00:36 salidas: 20 operaciones re-simuladas con velas de 1 min
 2026-12-19 00:36 ciclo ok: 15 nuevas, 208 abiertas evaluadas, 989 total
+2026-12-19 00:44 radar avisos: https://api.dexscreener.com/latest/dex/tokens/HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/25JUPL6ksapY1iCLWkFcSaXaA6Ar3W7JDCdPjeSApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY: 
+2026-12-19 00:44 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-19 00:48 salidas: 20 operaciones re-simuladas con velas de 1 min
+2026-12-19 00:48 ciclo ok: 4 nuevas, 204 abiertas evaluadas, 993 total
