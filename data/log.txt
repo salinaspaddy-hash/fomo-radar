@@ -222,3 +222,7 @@
 2026-12-18 08:32 ciclo ok: 4 nuevas, 118 abiertas evaluadas, 515 total
 2026-12-18 08:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG: H
 2026-12-18 08:47 ciclo ok: 4 nuevas, 118 abiertas evaluadas, 519 total
+2026-12-18 09:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/EicWvteVi2fWepEzS3FYWsnuPoP6caZfjnKqNvydLjCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9ezFthWrDUpSSeMdpLW6SDD9TJigHdc4AuQ5QN5bpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT: H
+2026-12-18 09:03 error GET https://api.dexscreener.com/latest/dex/search?q=pixel: HTTP Error 429: Too Many Requests
+2026-12-18 09:03 salidas: 1 operaciones re-simuladas con velas de 1 min
+2026-12-18 09:03 ciclo ok: 10 nuevas, 124 abiertas evaluadas, 529 total
