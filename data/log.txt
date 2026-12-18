@@ -420,3 +420,7 @@
 2026-12-18 22:03 error GET https://api.dexscreener.com/latest/dex/search?q=USCIT: HTTP Error 429: Too Many Requests
 2026-12-18 22:04 salidas: 10 operaciones re-simuladas con velas de 1 min
 2026-12-18 22:04 ciclo ok: 8 nuevas, 192 abiertas evaluadas, 880 total
+2026-12-18 22:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump: 
+2026-12-18 22:16 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-18 22:18 salidas: 10 operaciones re-simuladas con velas de 1 min
+2026-12-18 22:18 ciclo ok: 8 nuevas, 190 abiertas evaluadas, 888 total
