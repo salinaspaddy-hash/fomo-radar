@@ -536,6 +536,12 @@ def informe(trials):
             L += ["", "**%s:** " % tit + ", ".join("%s (%+.2f $, %s)" % (x["symbol"], x["resultado_pes_usd"], x["categoria"]) for x in lst)]
     L += ["", "Anti-scam: rechaza LP sin bloquear, liquidez > MC, holder >= 50 % o insiders >= 50 %. Se diseñó el 17/12 mirando los primeros rugs, así que la fila que cuenta es la de \"desde 17/12 17:00\". v2 añade: creador con < 10 % del suministro, creador con < 3 tokens previos y que no sea un clon (otro token con el mismo ticker creado en las 48 h anteriores con liquidez ≥ 5 K$) (cuenta desde 17/12 18:50)."]
     L += informe_copia(todas)
+    try:
+        sys.path.insert(0, HERE)
+        import salidas
+        L += salidas.informe(todas, antiscam)
+    except Exception as e:
+        L += ["", "(laboratorio de salidas: error %s)" % str(e)[:80]]
     L += ["", "Nota: precios muestreados cada ~15 min; un stop real puede ejecutarse peor (o mejor) que aquí. No es consejo financiero."]
     open(INFORME, "w").write("\n".join(L) + "\n")
 
@@ -565,6 +571,15 @@ def main():
         except Exception as e:
             log("enriquecer fallo: %s" % str(e)[:150])
     n_ab = evaluar(trials)
+    if not a.sin_radar:
+        try:
+            sys.path.insert(0, HERE)
+            import salidas
+            n_sal = salidas.procesar(trials, comision, CFG["comisiones"]["pesimista_extra_pumpfun_pct"], CFG["prueba"]["tamano_usd"], log)
+            if n_sal:
+                log("salidas: %d operaciones re-simuladas con velas de 1 min" % n_sal)
+        except Exception as e:
+            log("salidas fallo: %s" % str(e)[:150])
     guardar(trials)
     exportar_csv(trials)
     informe(trials)
