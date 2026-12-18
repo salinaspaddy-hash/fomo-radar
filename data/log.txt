@@ -335,3 +335,8 @@
 2026-12-18 17:16 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-18 17:19 salidas: 10 operaciones re-simuladas con velas de 1 min
 2026-12-18 17:19 ciclo ok: 8 nuevas, 150 abiertas evaluadas, 680 total
+2026-12-18 17:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2:
+2026-12-18 17:32 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-18 17:33 error GET https://api.dexscreener.com/latest/dex/search?q=Sinai: HTTP Error 429: Too Many Requests
+2026-12-18 17:35 salidas: 10 operaciones re-simuladas con velas de 1 min
+2026-12-18 17:35 ciclo ok: 12 nuevas, 152 abiertas evaluadas, 692 total
