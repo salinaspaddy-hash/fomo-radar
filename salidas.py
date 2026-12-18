@@ -42,15 +42,15 @@ def _get(url):
     return None
 
 
-def velas(pair, desde, hasta):
+def velas(pair, desde, hasta, mint=None):
     """Velas de 1 min [t, o, h, l, c, v] entre desde y hasta (cache en data/velas)."""
     os.makedirs(CACHE, exist_ok=True)
-    f = os.path.join(CACHE, pair + ".json")
+    f = os.path.join(CACHE, pair + "_" + (mint or "base")[:8] + ".json")
     if os.path.exists(f):
         return json.load(open(f))
     out, antes = {}, int(hasta) + 60
     for _ in range(3):
-        j = _get("https://api.geckoterminal.com/api/v2/networks/solana/pools/%s/ohlcv/minute?aggregate=1&limit=1000&currency=usd&before_timestamp=%d" % (pair, antes))
+        j = _get("https://api.geckoterminal.com/api/v2/networks/solana/pools/%s/ohlcv/minute?aggregate=1&limit=1000&currency=usd&token=%s&before_timestamp=%d" % (pair, mint or "base", antes))
         lst = (((j or {}).get("data") or {}).get("attributes") or {}).get("ohlcv_list") or []
         for v in lst:
             out[int(v[0])] = v
@@ -61,6 +61,16 @@ def velas(pair, desde, hasta):
     res = [out[k] for k in sorted(out) if desde - 60 <= k <= hasta]
     json.dump(res, open(f, "w"))
     return res
+
+
+def coherente(tr, vs):
+    """La vela mas cercana a la entrada debe estar a menos de x1,5 de nuestro precio de entrada."""
+    e, t0 = tr["precio_entrada"], tr["ts_entrada"]
+    cerca = min(vs, key=lambda v: abs(v[0] - t0))
+    if abs(cerca[0] - t0) > 20 * 60:
+        return False
+    r = cerca[4] / e if e else 0
+    return 1 / 1.5 <= r <= 1.5
 
 
 def simular(tr, vs, regla, comision, extra_pct, size):
@@ -116,10 +126,13 @@ def procesar(trials, comision, extra_pumpfun_pct, size, log, max_por_ciclo=8):
             continue
         hasta = tr.get("ts_cierre") if es_rug else tr["ts_entrada"] + H24
         try:
-            vs = velas(tr["pair"], tr["ts_entrada"], hasta)
+            vs = velas(tr["pair"], tr["ts_entrada"], hasta, tr["mint"])
         except Exception as e:
             log("salidas: velas %s: %s" % (tr.get("symbol"), str(e)[:80]))
             continue
+        if vs and not coherente(tr, vs):
+            vs = []   # la vela de la entrada no cuadra con nuestro precio: mejor no contarla
+            tr["salidas_motivo"] = "velas incoherentes con el precio de entrada"
         if not vs:
             tr["salidas"] = {}   # sin velas: no cuenta en el laboratorio
             hechas += 1
