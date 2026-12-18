@@ -229,3 +229,8 @@
 2026-12-18 09:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr: 
 2026-12-18 09:17 error GET https://api.dexscreener.com/latest/dex/search?q=E: HTTP Error 400: Bad Request
 2026-12-18 09:17 ciclo ok: 5 nuevas, 127 abiertas evaluadas, 534 total
+2026-12-18 09:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe: H
+2026-12-18 09:32 error GET https://api.dexscreener.com/latest/dex/search?q=REDIRECT: HTTP Error 429: Too Many Requests
+2026-12-18 09:33 error GET https://api.dexscreener.com/latest/dex/search?q=e: HTTP Error 400: Bad Request
+2026-12-18 09:33 salidas: 2 operaciones re-simuladas con velas de 1 min
+2026-12-18 09:33 ciclo ok: 9 nuevas, 133 abiertas evaluadas, 543 total
