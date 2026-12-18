@@ -1,11 +1,11 @@
 # Prueba en papel del radar
 
-Actualizado: 2026-12-18 09:47 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
+Actualizado: 2026-12-18 09:51 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
 
 Plan simulado: stop −30 %, vender 50 % a 2x, resto cerrado a las 24 h (stop −30 % también para el resto).
 Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.
 
-Operaciones cerradas: **176** · abiertas: **26**
+Operaciones cerradas: **176** · abiertas: **27**
 
 | Grupo | N | Ganadoras (pes.) | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) |
 |---|---|---|---|---|---|---|
@@ -45,8 +45,8 @@ Abiertas: copia 5 · confluencia 92
 | Copia con 2+ traders vigilados · plan | 0 | – | – | – | – |
 | Copia anti-scam v2 · plan | 0 | – | – | – | – |
 | Copia anti-scam v2 · espejo | 0 | – | – | – | – |
-| Confluencia anti-scam v2 · plan | 171 | 3.5 % | -478.20 $ | -490.50 $ | -2.868 $ |
-| Confluencia (3+ top) · plan | 203 | 3.4 % | -575.78 $ | -590.16 $ | -2.907 $ |
+| Confluencia anti-scam v2 · plan | 172 | 3.5 % | -479.94 $ | -492.34 $ | -2.862 $ |
+| Confluencia (3+ top) · plan | 204 | 3.4 % | -577.51 $ | -592.00 $ | -2.902 $ |
 
 Coste del retraso: cuando detectamos la compra, el MC ya estaba de mediana un -3 % por encima del precio al que compró el trader (1 casos).
 
