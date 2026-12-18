@@ -188,3 +188,5 @@
 2026-12-18 05:47 copia: watchlist 12 traders (2 con backtest positivo)
 2026-12-18 05:47 salidas: 1 operaciones re-simuladas con velas de 1 min
 2026-12-18 05:47 ciclo ok: 1 nuevas, 104 abiertas evaluadas, 443 total
+2026-12-18 06:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump: H
+2026-12-18 06:02 ciclo ok: 4 nuevas, 102 abiertas evaluadas, 447 total
