@@ -26,6 +26,8 @@ REGLAS = {
     "todo a +50 %, stop −30 %":        (-0.30, [(0.50, 1.0)], None, H24),
     "mitad a +30 %, resto a 2x o a 0 %": (-0.30, [(0.30, 0.5), (1.00, 0.5)], 0.0, H24),
     "salir a los 30 min (stop −30 %)":  (-0.30, [], None, 1800),
+    # desde 18/12: salida de la guia aidesk.trade (mitad a 2x, resto con trailing del 40 % desde el maximo)
+    "mitad a 2x, resto trailing 40 %":   (-0.30, [(1.00, 0.5)], None, H24, 0.40),
 }
 RAPIDA = "todo a +20 %, stop −30 %"
 
@@ -74,7 +76,9 @@ def coherente(tr, vs):
 
 
 def simular(tr, vs, regla, comision, extra_pct, size):
-    stop, objetivos, stop2, limite = regla
+    stop, objetivos, stop2, limite = regla[:4]
+    trail = regla[4] if len(regla) > 4 else None
+    pico = None
     e = tr["precio_entrada"]
     t0 = tr["ts_entrada"]
     viva, ventas, nivel_stop, pend = 1.0, [], e * (1 + stop), list(objetivos)
@@ -89,6 +93,8 @@ def simular(tr, vs, regla, comision, extra_pct, size):
         if t > fin:
             break
         ultimo = c
+        if pico is not None:
+            nivel_stop = max(nivel_stop, pico * (1 - trail))
         if o <= nivel_stop:
             ventas.append((viva, o)); viva = 0; break
         if l <= nivel_stop:
@@ -100,6 +106,9 @@ def simular(tr, vs, regla, comision, extra_pct, size):
             viva -= q
             if stop2 is not None:
                 nivel_stop = max(nivel_stop, e * (1 + stop2))
+        if trail is not None and pend != list(objetivos):
+            # el maximo de esta vela solo sube el stop desde la siguiente (no sabemos si el minimo fue antes)
+            pico = h if pico is None else max(pico, h)
         if viva <= 1e-9:
             break
     if viva > 1e-9:
@@ -112,14 +121,15 @@ def simular(tr, vs, regla, comision, extra_pct, size):
     return round(opt, 4), round(pes, 4)
 
 
-def procesar(trials, comision, extra_pumpfun_pct, size, log, max_por_ciclo=8):
+def procesar(trials, comision, extra_pumpfun_pct, size, log, max_por_ciclo=10):
     """Re-simula las operaciones con ventana de 24 h completa (o cerradas por rug). Devuelve cuantas."""
     ahora = time.time()
     hechas = 0
     for tr in trials:
         if hechas >= max_por_ciclo:
             break
-        if tr.get("salidas") is not None or not tr.get("precio_entrada") or not tr.get("pair") or not tr.get("ts_entrada"):
+        falta = tr.get("salidas") and any(r not in tr["salidas"] for r in REGLAS)
+        if (tr.get("salidas") is not None and not falta) or not tr.get("precio_entrada") or not tr.get("pair") or not tr.get("ts_entrada"):
             continue
         es_rug = (tr.get("motivo_cierre") or "").startswith("liquidez")
         if not es_rug and ahora - tr["ts_entrada"] < H24 + 600:
@@ -138,7 +148,10 @@ def procesar(trials, comision, extra_pumpfun_pct, size, log, max_por_ciclo=8):
             hechas += 1
             continue
         extra = extra_pumpfun_pct / 100 if tr["mint"].endswith("pump") else 0
-        tr["salidas"] = {n: simular(tr, vs, r, comision, extra, size) for n, r in REGLAS.items()}
+        nuevas = {n: simular(tr, vs, r, comision, extra, size) for n, r in REGLAS.items()}
+        if falta:   # reglas antiguas ya calculadas: no tocarlas, solo anadir las nuevas
+            nuevas.update(tr["salidas"])
+        tr["salidas"] = nuevas
         tr["salidas_velas"] = len(vs)
         hechas += 1
     return hechas
@@ -149,7 +162,9 @@ GRUPOS = [("Radar", lambda x: x["categoria"] in ("new_alerts", "momentum", "smar
           ("Momentum", lambda x: x["categoria"] == "momentum"),
           ("Confluencia", lambda x: x["categoria"] == "confluencia"),
           ("Copia top", lambda x: x["categoria"] == "copia_top"),
-          ("Azar (base)", lambda x: x["categoria"] == "azar")]
+          ("Azar (base)", lambda x: x["categoria"] == "azar"),
+          ("20 holders", lambda x: x["categoria"] == "holders20"),
+          ("Lanzam. sin filtro", lambda x: x["categoria"] == "lanzamiento_control")]
 
 
 def informe(trials, antiscam):

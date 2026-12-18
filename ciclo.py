@@ -408,7 +408,7 @@ def enriquecer(trials):
     % del suministro en manos del creador y sus lanzamientos previos (RugCheck), y si hay
     otro token con el mismo ticker creado en las ultimas 48 h (DexScreener)."""
     t = ahora()
-    pend = [x for x in trials if x["estado"] == "abierta" and "creador_pct" not in x][:12]
+    pend = [x for x in trials if x["estado"] == "abierta" and "creador_pct" not in x][:20]
     for tr in pend:
         rep = get_json("https://api.rugcheck.xyz/v1/tokens/%s/report" % tr["mint"], timeout=15)
         if rep:
@@ -453,7 +453,8 @@ def antiscam2(tr):
 COLS = ["id", "fecha_alerta", "categoria", "categorias", "symbol", "mint", "pair", "mc_alerta", "liq_alerta", "score",
         "smart_money", "entrar_ya", "estado", "precio_entrada", "max_precio", "min_precio", "precio_ultimo",
         "pct_1h", "pct_24h", "motivo_cierre", "fecha_cierre", "bruto_usd", "resultado_opt_usd", "resultado_pes_usd", "flags",
-        "trader", "grupo_copia", "copiados", "espejo_motivo", "espejo_opt_usd", "espejo_pes_usd", "creador_pct", "creador_tokens", "clones_48h"]
+        "trader", "grupo_copia", "copiados", "espejo_motivo", "espejo_opt_usd", "espejo_pes_usd", "creador_pct", "creador_tokens", "clones_48h",
+        "holders", "edad_min", "launchpad", "dev_mints"]
 
 
 def exportar_csv(trials):
@@ -619,6 +620,17 @@ def informe(trials):
           "|---|---|---|---|---|---|---|---|",
           fila2("Azar · plan", resumen(az)),
           fila2("Azar + anti-scam v1 · plan", resumen([x for x in az if antiscam(x)]))]
+    hl = [x for x in todas if x["categoria"] == "holders20" and x["estado"] == "cerrada"]
+    ct = [x for x in todas if x["categoria"] == "lanzamiento_control" and x["estado"] == "cerrada"]
+    L += ["", "## 20 holders en el minuto 10 (guía aidesk.trade, desde 18/12/2026)", "",
+          "Lanzamientos nuevos de Jupiter mirados una vez a los ~10–25 min de vida (el ciclo es cada 15 min). Si tienen ≥ 20 holders, operación en papel. "
+          "El control es 1 lanzamiento al azar por ciclo de los que no pasan el filtro, a la misma edad: si el filtro no le gana al control, no sirve. "
+          "La regla viene de fuera y no se ha tocado con nuestros datos, así que todo cuenta como validación.", "",
+          "| Grupo | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |",
+          "|---|---|---|---|---|---|---|---|",
+          fila2("20 holders · plan", resumen(hl)),
+          fila2("20 holders + anti-scam v2 · plan", resumen([x for x in hl if antiscam2(x)])),
+          fila2("Control sin filtro · plan", resumen(ct))]
     L += informe_copia(todas)
     try:
         sys.path.insert(0, HERE)
@@ -645,6 +657,12 @@ def main():
             nuevos += registrar_azar(trials)
         except Exception as e:
             log("azar fallo: %s" % str(e)[:150])
+        try:
+            sys.path.insert(0, HERE)
+            import holders
+            nuevos += holders.registrar(trials, log, fecha, TZ)
+        except Exception as e:
+            log("holders fallo: %s" % str(e)[:150])
         try:
             sys.path.insert(0, HERE)
             import copia
