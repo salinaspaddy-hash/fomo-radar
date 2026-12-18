@@ -411,3 +411,7 @@
 2026-12-18 21:32 error GET https://api.dexscreener.com/latest/dex/search?q=IRS: HTTP Error 429: Too Many Requests
 2026-12-18 21:35 salidas: 10 operaciones re-simuladas con velas de 1 min
 2026-12-18 21:35 ciclo ok: 13 nuevas, 188 abiertas evaluadas, 857 total
+2026-12-18 21:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/B8bkqfwkisTKcEQHpVZp5YeH5Wii2GWzjRiK4f7Cpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump: 
+2026-12-18 21:46 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-18 21:48 salidas: 10 operaciones re-simuladas con velas de 1 min
+2026-12-18 21:48 ciclo ok: 15 nuevas, 195 abiertas evaluadas, 872 total
