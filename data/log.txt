@@ -1,8 +1,3 @@
-2026-12-18 11:47 ciclo ok: 5 nuevas, 130 abiertas evaluadas, 575 total
-2026-12-18 12:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Hnv13n2QUnaZm4a54o96Nx6e9Ysr2t3qB3CVauD8pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF:
-2026-12-18 12:03 error GET https://api.dexscreener.com/latest/dex/search?q=CatFi: HTTP Error 429: Too Many Requests
-2026-12-18 12:03 salidas: 1 operaciones re-simuladas con velas de 1 min
-2026-12-18 12:03 ciclo ok: 3 nuevas, 130 abiertas evaluadas, 578 total
 2026-12-18 12:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DDmGnuvroxVrb7CSyjYcezFU8gnAfhKasg4ZZezmpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory: 
 2026-12-18 12:17 error GET https://api.dexscreener.com/latest/dex/search?q=FLOOR: HTTP Error 429: Too Many Requests
 2026-12-18 12:19 salidas: 5 operaciones re-simuladas con velas de 1 min
@@ -498,3 +493,8 @@
 2026-12-19 17:46 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-19 17:49 salidas: 10 operaciones re-simuladas con velas de 1 min
 2026-12-19 17:49 ciclo ok: 7 nuevas, 276 abiertas evaluadas, 1578 total
+2026-12-19 18:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/HkRQ6Qcadi5yuoNpZdA1Q7yVF3r7LdEmAw1aKkSxpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/JB2wezZLdzWfnaCfHxLg193RS3Rh51ThiXxEDWQDpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump: 
+2026-12-19 18:02 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-19 18:03 error GET https://api.dexscreener.com/latest/dex/search?q=GDSAT: HTTP Error 429: Too Many Requests
+2026-12-19 18:06 salidas: 15 operaciones re-simuladas con velas de 1 min
+2026-12-19 18:06 ciclo ok: 10 nuevas, 277 abiertas evaluadas, 1588 total
