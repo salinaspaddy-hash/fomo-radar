@@ -1,7 +1,3 @@
-2026-12-17 15:33 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
-2026-12-17 15:34 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
-2026-12-17 15:48 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
-2026-12-17 15:49 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
 2026-12-17 16:04 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
 2026-12-17 16:04 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
 2026-12-17 16:18 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
@@ -498,3 +494,7 @@
 2026-12-19 05:03 error GET https://api.dexscreener.com/latest/dex/search?q=Santa: HTTP Error 429: Too Many Requests
 2026-12-19 05:07 salidas: 20 operaciones re-simuladas con velas de 1 min
 2026-12-19 05:07 ciclo ok: 12 nuevas, 221 abiertas evaluadas, 1149 total
+2026-12-19 05:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV: 
+2026-12-19 05:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-19 05:20 salidas: 20 operaciones re-simuladas con velas de 1 min
+2026-12-19 05:20 ciclo ok: 7 nuevas, 218 abiertas evaluadas, 1156 total
