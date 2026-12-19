@@ -479,3 +479,7 @@
 2026-12-19 01:32 error GET https://api.dexscreener.com/latest/dex/search?q=Jesus: HTTP Error 429: Too Many Requests
 2026-12-19 01:37 salidas: 20 operaciones re-simuladas con velas de 1 min
 2026-12-19 01:37 ciclo ok: 6 nuevas, 197 abiertas evaluadas, 1015 total
+2026-12-19 01:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CUg7AzWL5p8imZVqqdjEPgRhUsXAkBMW5JxkSJ9fpump: 
+2026-12-19 01:46 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-19 01:50 salidas: 20 operaciones re-simuladas con velas de 1 min
+2026-12-19 01:50 ciclo ok: 11 nuevas, 202 abiertas evaluadas, 1026 total
