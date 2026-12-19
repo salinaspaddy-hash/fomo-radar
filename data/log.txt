@@ -1,7 +1,3 @@
-2026-12-18 12:47 ciclo ok: 2 nuevas, 128 abiertas evaluadas, 590 total
-2026-12-18 13:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/x95HN3DWvbfCBtTjGm587z8suK3ec6cwQwgZNLbWKyp: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump: H
-2026-12-18 13:03 salidas: 5 operaciones re-simuladas con velas de 1 min
-2026-12-18 13:03 ciclo ok: 6 nuevas, 130 abiertas evaluadas, 596 total
 2026-12-18 13:17 radar avisos: https://api.dexscreener.com/latest/dex/tokens/o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6Tk3uHQpLDtd4Qob5fduLjfhXxAasWgvdo8hYeswxMiL: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv: 
 2026-12-18 13:17 ciclo ok: 3 nuevas, 129 abiertas evaluadas, 599 total
 2026-12-18 13:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/H2iWBVC6Dvw2rovQ4fs7avc19xRDVfefL5K2Z7JDTVmn: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/93ST8mtD16FhyurhPtDcw7gzQBxC4cxLukde5U4Qpump: 
@@ -498,3 +494,7 @@
 2026-12-19 18:32 copia: watchlist 9 traders (0 con backtest positivo)
 2026-12-19 18:33 salidas: 4 operaciones re-simuladas con velas de 1 min
 2026-12-19 18:33 ciclo ok: 6 nuevas, 266 abiertas evaluadas, 1600 total
+2026-12-19 18:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/Euj4Mx9GemNfFb36fAXYMKBaA2S9qgnt5qptmo8CKbX6: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/uHMWNFjUNxbPy1q43WrdbzygmJwdeh6AiQm1NKdxPAY: 
+2026-12-19 18:46 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-19 18:50 salidas: 16 operaciones re-simuladas con velas de 1 min
+2026-12-19 18:50 ciclo ok: 4 nuevas, 262 abiertas evaluadas, 1604 total
