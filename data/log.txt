@@ -1,7 +1,3 @@
-2026-12-17 23:32 ciclo ok: 10 nuevas, 85 abiertas evaluadas, 261 total
-2026-12-17 23:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 29ydwug2e9F7RWqaPiyoG65ofRLneWHGByZ1hBm | https://api.dexscreener.com/latest/dex/tokens/2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27
-2026-12-17 23:47 ciclo ok: 13 nuevas, 87 abiertas evaluadas, 274 total
-2026-12-18 00:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ:
 2026-12-18 00:03 error GET https://api.dexscreener.com/latest/dex/search?q=WAYSTONE: HTTP Error 429: Too Many Requests
 2026-12-18 00:03 ciclo ok: 8 nuevas, 87 abiertas evaluadas, 282 total
 2026-12-18 00:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ:
@@ -498,3 +494,7 @@
 2026-12-19 09:32 error GET https://api.dexscreener.com/latest/dex/search?q=McEntee: HTTP Error 429: Too Many Requests
 2026-12-19 09:34 salidas: 6 operaciones re-simuladas con velas de 1 min
 2026-12-19 09:34 ciclo ok: 13 nuevas, 221 abiertas evaluadas, 1287 total
+2026-12-19 09:42 radar avisos: https://api.dexscreener.com/latest/dex/tokens/F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3giek4YMpTKQn214YoNL31Xf5cE7o8ePP7Ekg6W6pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump: 
+2026-12-19 09:42 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
+2026-12-19 09:43 salidas: 3 operaciones re-simuladas con velas de 1 min
+2026-12-19 09:43 ciclo ok: 13 nuevas, 227 abiertas evaluadas, 1300 total
