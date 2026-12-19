@@ -1,7 +1,3 @@
-2026-12-18 00:03 error GET https://api.dexscreener.com/latest/dex/search?q=WAYSTONE: HTTP Error 429: Too Many Requests
-2026-12-18 00:03 ciclo ok: 8 nuevas, 87 abiertas evaluadas, 282 total
-2026-12-18 00:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ:
-2026-12-18 00:18 ciclo ok: 4 nuevas, 86 abiertas evaluadas, 286 total
 2026-12-18 00:26 radar avisos: https://api.dexscreener.com/latest/dex/tokens/GnY6RSduqXgJ3nas2CKTDkNbrm2FXYExFxP7BXYEpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CBLx6CRcCTtbmgTdxpqnF2dP1MpWbMUjngtNbFTApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh: 
 2026-12-18 00:26 ciclo ok: 6 nuevas, 88 abiertas evaluadas, 292 total
 2026-12-18 00:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 29ydwug2e9F7RWqaPiyoG65ofRLneWHGByZ1hBm | https://api.dexscreener.com/latest/dex/tokens/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSP
@@ -498,3 +494,7 @@
 2026-12-19 09:42 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
 2026-12-19 09:43 salidas: 3 operaciones re-simuladas con velas de 1 min
 2026-12-19 09:43 ciclo ok: 13 nuevas, 227 abiertas evaluadas, 1300 total
+2026-12-19 09:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/poNSfquKq512ApeYjVghwViSun4x1MhCqHVH2Paq4jN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/H8WTvo3ZXSYHJAcYqzCforbG8coR1FDAX2kHFfqHBAGS: 
+2026-12-19 09:46 holders: 0 revisados, 0 con >= 20 holders, 60 pendientes
+2026-12-19 09:47 salidas: 6 operaciones re-simuladas con velas de 1 min
+2026-12-19 09:47 ciclo ok: 2 nuevas, 225 abiertas evaluadas, 1302 total
