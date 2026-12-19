@@ -470,3 +470,7 @@
 2026-12-19 01:02 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-19 01:06 salidas: 20 operaciones re-simuladas con velas de 1 min
 2026-12-19 01:06 ciclo ok: 8 nuevas, 202 abiertas evaluadas, 1001 total
+2026-12-19 01:17 radar avisos: https://api.geckoterminal.com/api/v2/networks/solana/trending_pools: HTTP 429 | https://api.geckoterminal.com/api/v2/networks/solana/new_pools: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/uHMWNFjUNxbPy1q43WrdbzygmJwdeh6AiQm1NKdxPAY: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AT13ipG8K4HDyEJm3H1ZVQV2Bw8sihewoLQReSMsYo3o: HTTP 429 | https://api.dexscreener.com/latest/dex/t
+2026-12-19 01:17 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-19 01:23 salidas: 20 operaciones re-simuladas con velas de 1 min
+2026-12-19 01:23 ciclo ok: 8 nuevas, 200 abiertas evaluadas, 1009 total

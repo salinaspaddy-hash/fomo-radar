@@ -1,27 +1,27 @@
 # Prueba en papel del radar
 
-Actualizado: 2026-12-19 01:06 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
+Actualizado: 2026-12-19 01:23 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
 
 Plan simulado: stop −30 %, vender 50 % a 2x, resto cerrado a las 24 h (stop −30 % también para el resto).
 Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.
 
-Operaciones cerradas: **334** · abiertas: **22**
+Operaciones cerradas: **337** · abiertas: **21**
 
 | Grupo | N | Ganadoras (pes.) | Acierto necesario | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|---|
-| Todas | 334 | 8.4 % | 71 % | 8.7 % | -1241.01 $ | -1251.94 $ | -3.748 $ | -30.4 |
-| Alertas de explosión | 233 | 7.7 % | 78 % | 9.0 % | -914.20 $ | -920.62 $ | -3.951 $ | -29.5 |
+| Todas | 337 | 8.3 % | 71 % | 8.6 % | -1252.94 $ | -1263.97 $ | -3.751 $ | -30.7 |
+| Alertas de explosión | 236 | 7.6 % | 78 % | 8.9 % | -926.12 $ | -932.65 $ | -3.952 $ | -29.8 |
 | Momentum | 94 | 8.5 % | 58 % | 8.5 % | -318.65 $ | -323.16 $ | -3.438 $ | -12.7 |
 | Smart money | 7 | 28.6 % | 74 % | 0.0 % | -8.16 $ | -8.16 $ | -1.166 $ | -2.2 |
 | Filtro ENTRAR YA | 29 | 10.3 % | 73 % | 10.3 % | -85.41 $ | -87.54 $ | -3.019 $ | -8.0 |
-| Sin filtro ENTRAR YA | 305 | 8.2 % | 71 % | 8.5 % | -1155.60 $ | -1164.41 $ | -3.818 $ | -29.5 |
-| Anti-scam (todas) | 189 | 12.2 % | 66 % | 11.1 % | -579.07 $ | -588.97 $ | -3.116 $ | -17.0 |
-| **Anti-scam desde 17/12 17:00** | 170 | 10.6 % | 70 % | 10.6 % | -556.87 $ | -565.91 $ | -3.329 $ | -18.7 |
-| Rechazadas por anti-scam | 145 | 3.4 % | 89 % | 5.5 % | -661.95 $ | -662.97 $ | -4.572 $ | -37.2 |
-| **Anti-scam v2 desde 17/12 18:50** | 110 | 10.9 % | 74 % | 10.0 % | -373.19 $ | -379.59 $ | -3.451 $ | -16.4 |
-| Rechazadas por v2 (desde 17/12 18:50) | 164 | 4.9 % | 75 % | 7.9 % | -704.15 $ | -706.60 $ | -4.309 $ | -29.5 |
+| Sin filtro ENTRAR YA | 308 | 8.1 % | 71 % | 8.4 % | -1167.53 $ | -1176.44 $ | -3.820 $ | -29.7 |
+| Anti-scam (todas) | 190 | 12.1 % | 66 % | 11.1 % | -580.79 $ | -590.81 $ | -3.110 $ | -17.0 |
+| **Anti-scam desde 17/12 17:00** | 171 | 10.5 % | 70 % | 10.5 % | -558.59 $ | -567.74 $ | -3.320 $ | -18.8 |
+| Rechazadas por anti-scam | 147 | 3.4 % | 89 % | 5.4 % | -672.15 $ | -673.17 $ | -4.579 $ | -37.7 |
+| **Anti-scam v2 desde 17/12 18:50** | 111 | 10.8 % | 74 % | 9.9 % | -374.91 $ | -381.42 $ | -3.436 $ | -16.4 |
+| Rechazadas por v2 (desde 17/12 18:50) | 166 | 4.8 % | 75 % | 7.8 % | -714.35 $ | -716.80 $ | -4.318 $ | -29.9 |
 
-Cierres: liquidez desaparecida (rug): 199, stop -30 %: 108, cierre a las 24h: 16, TP hecho; resto al stop: 11
+Cierres: liquidez desaparecida (rug): 201, stop -30 %: 109, cierre a las 24h: 16, TP hecho; resto al stop: 11
 
 **Mejores:** CLANKER (+8.74 $, momentum), SAKURA  (+7.87 $, momentum), LAURA (+4.44 $, new_alerts), HALO (+2.57 $, new_alerts), EVE42 (+2.53 $, momentum)
 
@@ -44,7 +44,7 @@ Lanzamientos nuevos de Jupiter mirados una vez a los ~10–25 min de vida (el ci
 
 | Grupo | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|
-| 20 holders · plan | 25 | 20.0 % | 90 % | -87.12 $ | -87.82 $ | -3.513 $ | -7.6 |
+| 20 holders · plan | 26 | 19.2 % | 90 % | -92.22 $ | -92.92 $ | -3.574 $ | -8.0 |
 | 20 holders + anti-scam v2 · plan | 11 | 0.0 % | – | -43.81 $ | -44.51 $ | -4.046 $ | -9.5 |
 | Control sin filtro · plan | 2 | 0.0 % | – | -10.28 $ | -10.41 $ | -5.205 $ | – |
 
@@ -52,7 +52,7 @@ Lanzamientos nuevos de Jupiter mirados una vez a los ~10–25 min de vida (el ci
 
 Entrada al precio de DexScreener cuando se detecta la compra (hasta ~15 min tarde). Plan = stop −30 %, mitad a 2x, cierre 24 h. Espejo = vender cuando el trader vende (máx. 24 h).
 
-Abiertas: copia 3 · confluencia 105
+Abiertas: copia 3 · confluencia 104
 
 | Estrategia | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|
@@ -64,8 +64,8 @@ Abiertas: copia 3 · confluencia 105
 | Copia con 2+ traders vigilados · plan | 0 | – | – | – | – | – | – |
 | Copia anti-scam v2 · plan | 2 | 0.0 % | – | -0.77 $ | -0.89 $ | -0.446 $ | – |
 | Copia anti-scam v2 · espejo | 2 | 0.0 % | – | -0.82 $ | -0.95 $ | -0.475 $ | – |
-| Confluencia anti-scam v2 · plan | 317 | 8.5 % | 36 % | -673.18 $ | -697.11 $ | -2.199 $ | -13.2 |
-| Confluencia (3+ top) · plan | 371 | 8.4 % | 32 % | -768.63 $ | -796.65 $ | -2.147 $ | -11.1 |
+| Confluencia anti-scam v2 · plan | 322 | 8.4 % | 36 % | -687.85 $ | -712.13 $ | -2.212 $ | -13.4 |
+| Confluencia (3+ top) · plan | 376 | 8.2 % | 32 % | -783.30 $ | -811.67 $ | -2.159 $ | -11.3 |
 
 Coste del retraso: cuando detectamos la compra, el MC ya estaba de mediana un -3 % por encima del precio al que compró el trader (1 casos).
 
@@ -79,13 +79,13 @@ Diseño (alertas antes del 19/12)
 
 | Salida | Radar | Radar anti-scam | Momentum | Confluencia | Copia top | Azar (base) | 20 holders | Lanzam. sin filtro |
 |---|---|---|---|---|---|---|---|---|
-| plan actual (−30 %, mitad a 2x) | -3.21 $ · 8 % (nec. 65 %) · t -17.2 · 169 | -2.21 $ · 13 % (nec. 57 %) · t -8.6 · 95 | -2.55 $ · 12 % (nec. 52 %) · t -5.8 · 43 | -1.68 $ · 7 % (nec. 45 %) · t -11.9 · 104 | -0.36 $ · 0 % · t – · 1 | – | – | – |
-| todo a +20 %, stop −30 % | -1.28 $ · 59 % (nec. 87 %) · t -6.7 · 169 | -0.77 $ · 63 % (nec. 84 %) · t -3.7 · 95 | -1.02 $ · 58 % (nec. 84 %) · t -3.0 · 43 | -1.23 $ · 31 % (nec. 79 %) · t -8.6 · 104 | -0.36 $ · 0 % · t – · 1 | – | – | – |
-| todo a +30 %, stop −20 % | -1.62 $ · 43 % (nec. 77 %) · t -7.8 · 169 | -0.90 $ · 46 % (nec. 71 %) · t -3.9 · 95 | -1.27 $ · 40 % (nec. 73 %) · t -3.5 · 43 | -1.12 $ · 18 % (nec. 61 %) · t -8.3 · 104 | -0.36 $ · 0 % · t – · 1 | – | – | – |
-| todo a +50 %, stop −30 % | -2.30 $ · 28 % (nec. 67 %) · t -9.8 · 169 | -1.31 $ · 35 % (nec. 60 %) · t -4.6 · 95 | -1.98 $ · 28 % (nec. 65 %) · t -4.5 · 43 | -1.22 $ · 19 % (nec. 50 %) · t -7.0 · 104 | -0.36 $ · 0 % · t – · 1 | – | – | – |
-| mitad a +30 %, resto a 2x o a 0 % | -2.16 $ · 30 % (nec. 74 %) · t -10.5 · 169 | -1.21 $ · 44 % (nec. 74 %) · t -4.7 · 95 | -1.76 $ · 30 % (nec. 69 %) · t -4.4 · 43 | -1.38 $ · 21 % (nec. 70 %) · t -9.2 · 104 | -0.36 $ · 0 % · t – · 1 | – | – | – |
-| salir a los 30 min (stop −30 %) | -3.66 $ · 7 % (nec. 77 %) · t -21.8 · 169 | -2.73 $ · 11 % (nec. 71 %) · t -11.1 · 95 | -3.03 $ · 9 % (nec. 61 %) · t -7.5 · 43 | -1.16 $ · 10 % (nec. 25 %) · t -2.8 · 104 | -0.04 $ · 0 % · t – · 1 | – | – | – |
-| mitad a 2x, resto trailing 40 % | -2.71 $ · 13 % (nec. 52 %) · t -10.9 · 140 | -1.77 $ · 18 % (nec. 46 %) · t -5.6 · 93 | -1.94 $ · 17 % (nec. 49 %) · t -3.9 · 36 | -1.54 $ · 7 % (nec. 33 %) · t -9.1 · 103 | -0.36 $ · 0 % · t – · 1 | – | – | – |
+| plan actual (−30 %, mitad a 2x) | -3.17 $ · 8 % (nec. 65 %) · t -17.1 · 172 | -2.17 $ · 13 % (nec. 58 %) · t -8.5 · 97 | -2.55 $ · 12 % (nec. 52 %) · t -5.8 · 43 | -1.59 $ · 8 % (nec. 43 %) · t -10.9 · 111 | -0.36 $ · 0 % · t – · 1 | – | – | – |
+| todo a +20 %, stop −30 % | -1.25 $ · 60 % (nec. 87 %) · t -6.6 · 172 | -0.75 $ · 64 % (nec. 84 %) · t -3.6 · 97 | -1.02 $ · 58 % (nec. 84 %) · t -3.0 · 43 | -1.20 $ · 32 % (nec. 78 %) · t -8.7 · 111 | -0.36 $ · 0 % · t – · 1 | – | – | – |
+| todo a +30 %, stop −20 % | -1.58 $ · 44 % (nec. 77 %) · t -7.6 · 172 | -0.87 $ · 47 % (nec. 71 %) · t -3.8 · 97 | -1.27 $ · 40 % (nec. 73 %) · t -3.5 · 43 | -1.07 $ · 20 % (nec. 60 %) · t -8.2 · 111 | -0.36 $ · 0 % · t – · 1 | – | – | – |
+| todo a +50 %, stop −30 % | -2.24 $ · 29 % (nec. 67 %) · t -9.7 · 172 | -1.24 $ · 36 % (nec. 61 %) · t -4.4 · 97 | -1.98 $ · 28 % (nec. 65 %) · t -4.5 · 43 | -1.18 $ · 20 % (nec. 50 %) · t -7.0 · 111 | -0.36 $ · 0 % · t – · 1 | – | – | – |
+| mitad a +30 %, resto a 2x o a 0 % | -2.12 $ · 31 % (nec. 75 %) · t -10.4 · 172 | -1.18 $ · 45 % (nec. 75 %) · t -4.7 · 97 | -1.76 $ · 30 % (nec. 69 %) · t -4.4 · 43 | -1.32 $ · 23 % (nec. 70 %) · t -9.1 · 111 | -0.36 $ · 0 % · t – · 1 | – | – | – |
+| salir a los 30 min (stop −30 %) | -3.57 $ · 8 % (nec. 75 %) · t -20.4 · 172 | -2.62 $ · 12 % (nec. 67 %) · t -10.3 · 97 | -3.03 $ · 9 % (nec. 61 %) · t -7.5 · 43 | -1.09 $ · 10 % (nec. 24 %) · t -2.8 · 111 | -0.04 $ · 0 % · t – · 1 | – | – | – |
+| mitad a 2x, resto trailing 40 % | -2.65 $ · 13 % (nec. 52 %) · t -10.7 · 143 | -1.71 $ · 19 % (nec. 46 %) · t -5.4 · 95 | -1.94 $ · 17 % (nec. 49 %) · t -3.9 · 36 | -1.43 $ · 8 % (nec. 32 %) · t -8.1 · 110 | -0.36 $ · 0 % · t – · 1 | – | – | – |
 
 **Validación (alertas desde el 19/12)**
 
