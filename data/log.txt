@@ -1,7 +1,3 @@
-2026-12-17 17:36 ciclo ok: 15 nuevas, 38 abiertas evaluadas, 60 total
-2026-12-17 17:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/8G85TJyC7CvRDj8UR6jdyL7quKDZUxRQnHt3D5Y7cnBC: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FFZ3Ro26AayrVsdqksowBmvSUEm8etHR6Cct6R3Zpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AibvaF7hJNSKhUt3hPcCrCzysBjKmBgTUvU1jASPpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4YrMds2TrT9LtUKeQZCHj42ekKLCSuXLSQE4ASikpump:
-2026-12-17 17:47 ciclo ok: 8 nuevas, 43 abiertas evaluadas, 68 total
-2026-12-17 18:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/DraNNUHMbbq1pXBxcYybGpGuaHu56FCtjLXM3qSJ34nW: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/bh74gp6ujbERBAWdHKJqZdobaD5FAAXRJ2zcaBfR2ey: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CScEhV2kG2tWWLT53KXV1gt8s7JVhhcWfNXomqa7pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7aBsyF1ZTRNiSDbwXZZMN4xUUexrv9d9rqpFiYPHpump: 
 2026-12-17 18:03 error GET https://api.dexscreener.com/latest/dex/search?q=NEMOCHONK: HTTP Error 429: Too Many Requests
 2026-12-17 18:03 ciclo ok: 9 nuevas, 47 abiertas evaluadas, 77 total
 2026-12-17 18:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/u9sTztf4EDzFN2on7gsTKDeHGXtiChzkdEFTpiD1dLv: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CFmzBEXnSHEP7WcsZvS3srnLNuYPV4HC2yC9nTniko8M: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BiAD5kJB1UUjBitZ5pi6iG81t4TnbVwRNQJ9b1beiv7D: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HHh7Y7FKPurJshygQJySGHuLbntAsShjGFy5hys2pump: 
@@ -498,3 +494,7 @@
 2026-12-19 06:17 copia: watchlist 12 traders (1 con backtest positivo)
 2026-12-19 06:19 salidas: 11 operaciones re-simuladas con velas de 1 min
 2026-12-19 06:19 ciclo ok: 6 nuevas, 218 abiertas evaluadas, 1184 total
+2026-12-19 06:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4zyzwnRCHNPJSSbxrJTTbwYXX4qYKWivXbeqU5GfEagc:
+2026-12-19 06:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-19 06:33 salidas: 8 operaciones re-simuladas con velas de 1 min
+2026-12-19 06:33 ciclo ok: 15 nuevas, 221 abiertas evaluadas, 1199 total
