@@ -1,8 +1,3 @@
-2026-12-17 14:47 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
-2026-12-17 15:04 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 59yTsXBnxJHLBbGp6bavKrd3gMRm3XC8qs4bShk | https://api.dexscreener.com/latest/dex/tokens/CSaucTqEw4obSJ5rpP1CpMK2UCZYuRfeEVFZQYwLVPUP: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7LAZqgnn7P5QtxRb1BfzSRZJLkGWNRLFBhai28fypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FrnSRM779NUgBLLYA8GXiQAXY7NEbpmbxTPA
-2026-12-17 15:05 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
-2026-12-17 15:18 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 59yTsXBnxJHLBbGp6bavKrd3gMRm3XC8qs4bShk | https://api.dexscreener.com/latest/dex/tokens/BEcYQ4dpxHvaBgsJayr6cEMxnX3U1Cr8P5YzxEb9pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DkLwSjDzUny7d83hSp6EySgSNLsQouTJhdPQt8KEhg7g: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7JSXrwExTXLGt4FNkiuvrU5MSfqzdaSanXt5
-2026-12-17 15:19 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
 2026-12-17 15:33 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
 2026-12-17 15:34 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
 2026-12-17 15:48 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
@@ -498,3 +493,8 @@
 2026-12-19 04:47 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-19 04:51 salidas: 20 operaciones re-simuladas con velas de 1 min
 2026-12-19 04:51 ciclo ok: 13 nuevas, 215 abiertas evaluadas, 1137 total
+2026-12-19 05:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9gP2kCy3wA1ctvYWQk75guqXuHfrEomqydHLtcTCqiLa: 
+2026-12-19 05:02 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-19 05:03 error GET https://api.dexscreener.com/latest/dex/search?q=Santa: HTTP Error 429: Too Many Requests
+2026-12-19 05:07 salidas: 20 operaciones re-simuladas con velas de 1 min
+2026-12-19 05:07 ciclo ok: 12 nuevas, 221 abiertas evaluadas, 1149 total
