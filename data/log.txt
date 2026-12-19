@@ -1,8 +1,3 @@
-2026-12-18 05:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7nutA3kwRriaeaMXqNgGBaKZFRFNPZ1c1P6QV9KAETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump: 
-2026-12-18 05:47 copia: watchlist 12 traders (2 con backtest positivo)
-2026-12-18 05:47 salidas: 1 operaciones re-simuladas con velas de 1 min
-2026-12-18 05:47 ciclo ok: 1 nuevas, 104 abiertas evaluadas, 443 total
-2026-12-18 06:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump: H
 2026-12-18 06:02 ciclo ok: 4 nuevas, 102 abiertas evaluadas, 447 total
 2026-12-18 06:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/7M3gDRgozcumFsiTeXwjB8cYxpg7Q9R7rH7rkw2Fpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CTPoyCwkjMvoJwU4xvZZqoD8tiYk6yDchySiN5gGpump:
 2026-12-18 06:17 ciclo ok: 8 nuevas, 103 abiertas evaluadas, 455 total
@@ -498,3 +493,8 @@
 2026-12-19 13:32 error GET https://api.dexscreener.com/latest/dex/search?q=DOOMSDAY: HTTP Error 429: Too Many Requests
 2026-12-19 13:33 salidas: 5 operaciones re-simuladas con velas de 1 min
 2026-12-19 13:33 ciclo ok: 11 nuevas, 263 abiertas evaluadas, 1430 total
+2026-12-19 13:47 radar avisos: https://api.dexscreener.com/latest/dex/tokens/J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2HtyE1W7fE2cdoYxR5fsukr9AyoQGpJep14NAVBMpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump: 
+2026-12-19 13:47 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-19 13:47 error GET https://api.dexscreener.com/latest/dex/search?q=GEMINI%20HEL: HTTP Error 429: Too Many Requests
+2026-12-19 13:48 salidas: 5 operaciones re-simuladas con velas de 1 min
+2026-12-19 13:48 ciclo ok: 6 nuevas, 260 abiertas evaluadas, 1436 total
