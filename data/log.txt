@@ -1,7 +1,3 @@
-2026-12-18 14:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/82MmG1uH2BWLyoU7VCFYMohP9CT63q5paiKHAAAn3zWx:
-2026-12-18 14:17 salidas: 1 operaciones re-simuladas con velas de 1 min
-2026-12-18 14:17 ciclo ok: 7 nuevas, 137 abiertas evaluadas, 619 total
-2026-12-18 14:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Bivugv4GNFUiqUabDhvFcepDskTcgPk7EtExV4mvpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump:
 2026-12-18 14:32 error GET https://api.dexscreener.com/latest/dex/search?q=AVENGERS: HTTP Error 429: Too Many Requests
 2026-12-18 14:33 salidas: 4 operaciones re-simuladas con velas de 1 min
 2026-12-18 14:33 ciclo ok: 3 nuevas, 136 abiertas evaluadas, 622 total
@@ -498,3 +494,7 @@
 2026-12-19 19:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-19 19:34 salidas: 13 operaciones re-simuladas con velas de 1 min
 2026-12-19 19:34 ciclo ok: 6 nuevas, 270 abiertas evaluadas, 1633 total
+2026-12-19 19:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2fnGKgfwYjqv99ppnKCq5nCLLhRSJAPAhSMVkqjipump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5:
+2026-12-19 19:46 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-19 19:48 salidas: 9 operaciones re-simuladas con velas de 1 min
+2026-12-19 19:48 ciclo ok: 10 nuevas, 268 abiertas evaluadas, 1643 total
