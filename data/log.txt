@@ -1,7 +1,3 @@
-2026-12-17 16:04 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
-2026-12-17 16:04 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
-2026-12-17 16:18 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
-2026-12-17 16:19 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
 2026-12-17 16:23 radar fallo: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'radar.py']' timed out after 170 seconds
 2026-12-17 16:23 ciclo ok: 0 nuevas, 7 abiertas evaluadas, 24 total
 2026-12-17 16:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 59yTsXBnxJHLBbGp6bavKrd3gMRm3XC8qs4bShk | https://api.dexscreener.com/latest/dex/tokens/BBcXZnhhUtuc9Y9RWywz8RDad7XSAP1iQneq3uespump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CCnXD1AmFF7rk9MDu2kFBVZEMe8NDGvH9Fs3G6suvK8a: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AWi1LxLhgLtB18Hxxcs5pS9NQw5E1s5aZBov
@@ -498,3 +494,7 @@
 2026-12-19 05:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-19 05:20 salidas: 20 operaciones re-simuladas con velas de 1 min
 2026-12-19 05:20 ciclo ok: 7 nuevas, 218 abiertas evaluadas, 1156 total
+2026-12-19 05:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/B8bkqfwkisTKcEQHpVZp5YeH5Wii2GWzjRiK4f7Cpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ: 
+2026-12-19 05:32 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
+2026-12-19 05:36 salidas: 20 operaciones re-simuladas con velas de 1 min
+2026-12-19 05:36 ciclo ok: 7 nuevas, 218 abiertas evaluadas, 1163 total
