@@ -1,8 +1,3 @@
-2026-12-17 03:07 ciclo ok: 5 nuevas, 10 abiertas evaluadas, 10 total
-2026-12-17 09:29 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 59yTsXBnxJHLBbGp6bavKrd3gMRm3XC8qs4bShk | https://api.dexscreener.com/latest/dex/tokens/3vgfcxnu6xCFGNYFqaxRirxkkX9NET7Jvdh5TDu9pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9RGnzyTiru2VV5j4KGsDcTTFDvpQzugewb2z4yuBVBRT: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HRtELND4Fa5FreoPFAx5nZNeSWwouqB1dgd2
-2026-12-17 09:30 ciclo ok: 4 nuevas, 13 abiertas evaluadas, 14 total
-2026-12-17 12:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 59yTsXBnxJHLBbGp6bavKrd3gMRm3XC8qs4bShk | https://api.dexscreener.com/latest/dex/tokens/D2Xp6EzCjEep5Yang7dB8VQi6yVsW2EJz2ZWuoB6dQu: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZM
-2026-12-17 12:03 ciclo ok: 2 nuevas, 11 abiertas evaluadas, 16 total
 2026-12-17 12:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 59yTsXBnxJHLBbGp6bavKrd3gMRm3XC8qs4bShk | https://api.dexscreener.com/latest/dex/tokens/9JNA7G5b6evy76mGbH9ShPngbpmGZ2qpgwnrAspPpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5MwdDV1eKp4XSC182qA58ofBDQs3yFqBFqyf
 2026-12-17 12:16 ciclo ok: 4 nuevas, 11 abiertas evaluadas, 20 total
 2026-12-17 12:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 59yTsXBnxJHLBbGp6bavKrd3gMRm3XC8qs4bShk | https://api.dexscreener.com/latest/dex/tokens/7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9amsNGnaudtiYDhQjAB46RqLwWsXU82VFXSUPyYEMdB: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DTwD25KS6uQBqQi3dXiFmtPxTWHxggALfxHfX
@@ -498,3 +493,8 @@
 2026-12-19 03:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-19 03:20 salidas: 20 operaciones re-simuladas con velas de 1 min
 2026-12-19 03:20 ciclo ok: 6 nuevas, 199 abiertas evaluadas, 1073 total
+2026-12-19 03:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/Gt1G6V5YEb9GyZzjq3wwxzDGU56BQwiK2eZP9dgFpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/VVV4UdRywr7SLafPHzqXwRCw7myXkmgCtitXUvj8g8c: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/jk1gN3Yx4LRpchpd1ntT9cjFYnZuCXvARw4MaUrroZr: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL: HT
+2026-12-19 03:32 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-19 03:32 error GET https://api.dexscreener.com/latest/dex/search?q=Google: HTTP Error 429: Too Many Requests
+2026-12-19 03:36 salidas: 20 operaciones re-simuladas con velas de 1 min
+2026-12-19 03:36 ciclo ok: 12 nuevas, 202 abiertas evaluadas, 1085 total
