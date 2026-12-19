@@ -1,7 +1,3 @@
-2026-12-18 09:32 error GET https://api.dexscreener.com/latest/dex/search?q=REDIRECT: HTTP Error 429: Too Many Requests
-2026-12-18 09:33 error GET https://api.dexscreener.com/latest/dex/search?q=e: HTTP Error 400: Bad Request
-2026-12-18 09:33 salidas: 2 operaciones re-simuladas con velas de 1 min
-2026-12-18 09:33 ciclo ok: 9 nuevas, 133 abiertas evaluadas, 543 total
 2026-12-18 09:47 radar avisos: https://api.dexscreener.com/latest/dex/tokens/MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/72puLt71H93Z9CzHuBRTwFpL4TG3WZUhnoCC7p8gxigu: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn: HT
 2026-12-18 09:47 salidas: 1 operaciones re-simuladas con velas de 1 min
 2026-12-18 09:47 ciclo ok: 2 nuevas, 129 abiertas evaluadas, 545 total
@@ -498,3 +494,7 @@
 2026-12-19 16:02 holders: 60 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-19 16:03 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-19 16:03 ciclo ok: 8 nuevas, 271 abiertas evaluadas, 1520 total
+2026-12-19 16:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2GDKok8kwNcfLWrtZ6AMeiecqt5WapzJhcLXaL4Qpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AZbem4s8iLJE5eniDZJ7c8q1ahbfMwWgCA8TxVW2tDUB: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/EicWvteVi2fWepEzS3FYWsnuPoP6caZfjnKqNvydLjCH:
+2026-12-19 16:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-19 16:17 salidas: 5 operaciones re-simuladas con velas de 1 min
+2026-12-19 16:17 ciclo ok: 8 nuevas, 266 abiertas evaluadas, 1528 total
