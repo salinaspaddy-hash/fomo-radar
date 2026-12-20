@@ -1,9 +1,3 @@
-2026-12-19 13:32 holders: 30 revisados, 4 con >= 20 holders, 30 pendientes
-2026-12-19 13:32 error GET https://api.dexscreener.com/latest/dex/search?q=DOOMSDAY: HTTP Error 429: Too Many Requests
-2026-12-19 13:33 salidas: 5 operaciones re-simuladas con velas de 1 min
-2026-12-19 13:33 ciclo ok: 11 nuevas, 263 abiertas evaluadas, 1430 total
-2026-12-19 13:47 radar avisos: https://api.dexscreener.com/latest/dex/tokens/J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2HtyE1W7fE2cdoYxR5fsukr9AyoQGpJep14NAVBMpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump: 
-2026-12-19 13:47 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-19 13:47 error GET https://api.dexscreener.com/latest/dex/search?q=GEMINI%20HEL: HTTP Error 429: Too Many Requests
 2026-12-19 13:48 salidas: 5 operaciones re-simuladas con velas de 1 min
 2026-12-19 13:48 ciclo ok: 6 nuevas, 260 abiertas evaluadas, 1436 total
@@ -498,3 +492,9 @@
 2026-12-20 17:46 holders: 30 revisados, 5 con >= 20 holders, 30 pendientes
 2026-12-20 17:48 salidas: 8 operaciones re-simuladas con velas de 1 min
 2026-12-20 17:48 ciclo ok: 13 nuevas, 265 abiertas evaluadas, 2422 total
+2026-12-20 18:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/9oxGicd5KXNcthYM6yD23X9zcznQVnHjrAEN38fFpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/PAYmo6moDF3Ro3X6bU2jwe2UdBnBhv8YjLgL
+2026-12-20 18:02 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-20 18:03 error GET https://api.dexscreener.com/latest/dex/search?q=USSpaceFor: HTTP Error 429: Too Many Requests
+2026-12-20 18:03 error GET https://api.dexscreener.com/latest/dex/search?q=C: HTTP Error 400: Bad Request
+2026-12-20 18:03 salidas: 4 operaciones re-simuladas con velas de 1 min
+2026-12-20 18:03 ciclo ok: 14 nuevas, 271 abiertas evaluadas, 2436 total
