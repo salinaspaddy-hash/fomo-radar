@@ -1,8 +1,3 @@
-2026-12-19 16:17 salidas: 5 operaciones re-simuladas con velas de 1 min
-2026-12-19 16:17 ciclo ok: 8 nuevas, 266 abiertas evaluadas, 1528 total
-2026-12-19 16:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump: HT
-2026-12-19 16:32 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
-2026-12-19 16:32 error GET https://api.dexscreener.com/latest/dex/search?q=XPAY: HTTP Error 429: Too Many Requests
 2026-12-19 16:33 salidas: 3 operaciones re-simuladas con velas de 1 min
 2026-12-19 16:33 ciclo ok: 12 nuevas, 273 abiertas evaluadas, 1540 total
 2026-12-19 16:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/EkDGB5fbPXiRmDDjxKcC7dFjzvFZj2KT9t7oeyyPx4SX: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5: H
@@ -498,3 +493,8 @@
 2026-12-20 21:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-20 21:03 salidas: 6 operaciones re-simuladas con velas de 1 min
 2026-12-20 21:03 ciclo ok: 14 nuevas, 266 abiertas evaluadas, 2537 total
+2026-12-20 21:09 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/BeGY8KqKxboEwRbJd1q9H2K829jS4Rc5dEyNMYXCbV5p: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ym
+2026-12-20 21:09 holders: 0 revisados, 0 con >= 20 holders, 60 pendientes
+2026-12-20 21:10 error GET https://api.dexscreener.com/latest/dex/search?q=NEX%20Ai: HTTP Error 429: Too Many Requests
+2026-12-20 21:11 salidas: 3 operaciones re-simuladas con velas de 1 min
+2026-12-20 21:11 ciclo ok: 1 nuevas, 248 abiertas evaluadas, 2538 total
