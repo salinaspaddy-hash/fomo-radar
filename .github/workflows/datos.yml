@@ -13,15 +13,15 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        inst: [usa500idxusd, usatechidxusd, deuidxeur, usa30idxusd, xauusd, eurusd, gbpusd, usdjpy]
+        inst: [usatechidxusd, usa500idxusd, deuidxeur]
         lado: [bid, ask]
     steps:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - name: descargar velas de 15 min (2016 -> 2026)
+      - name: descargar velas de 5 min (2016 -> 2026)
         run: |
-          npx -y dukascopy-node@1.52.0 -i ${{ matrix.inst }} -from 2016-01-01 -to 2026-12-19 -t m15 -p ${{ matrix.lado }} -v -f csv -dir out -s -bs 8 -bp 800 --retries 5
-          f=$(ls out/*.csv | head -1); wc -l "$f"; gzip -c "$f" > ${{ matrix.inst }}_${{ matrix.lado }}_m15.csv.gz
+          npx -y dukascopy-node@1.52.0 -i ${{ matrix.inst }} -from 2016-01-01 -to 2026-12-19 -t m5 -p ${{ matrix.lado }} -v -f csv -dir out -s -bs 8 -bp 800 --retries 5
+          f=$(ls out/*.csv | head -1); wc -l "$f"; gzip -c "$f" > ${{ matrix.inst }}_${{ matrix.lado }}_m5.csv.gz
       - uses: actions/upload-artifact@v4
         with: { name: "${{ matrix.inst }}_${{ matrix.lado }}", path: "*.csv.gz" }
   guardar:
@@ -34,6 +34,7 @@ jobs:
         with: { path: tmp, merge-multiple: true }
       - run: |
           mkdir -p datos && mv tmp/*.gz datos/ || true
+          git pull --rebase origin prop-datos || true
           ls -la datos
           git config user.name "datos-bot" && git config user.email "datos-bot@users.noreply.github.com"
-          git add datos && git commit -m "velas 15 min Dukascopy 2016-2026" && git push origin HEAD:prop-datos
+          git add datos && git commit -m "velas 5 min Dukascopy 2016-2026 (indices)" && git push origin HEAD:prop-datos
