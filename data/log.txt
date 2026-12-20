@@ -1,7 +1,3 @@
-2026-12-19 06:46 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2026-12-19 06:48 salidas: 7 operaciones re-simuladas con velas de 1 min
-2026-12-19 06:48 ciclo ok: 7 nuevas, 218 abiertas evaluadas, 1206 total
-2026-12-19 07:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp: HT
 2026-12-19 07:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-19 07:03 error GET https://api.dexscreener.com/latest/dex/search?q=Boy: HTTP Error 429: Too Many Requests
 2026-12-19 07:04 salidas: 6 operaciones re-simuladas con velas de 1 min
@@ -498,3 +494,7 @@
 2026-12-20 10:46 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-20 10:49 salidas: 14 operaciones re-simuladas con velas de 1 min
 2026-12-20 10:49 ciclo ok: 9 nuevas, 287 abiertas evaluadas, 2213 total
+2026-12-20 11:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6Sh
+2026-12-20 11:02 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-20 11:04 salidas: 9 operaciones re-simuladas con velas de 1 min
+2026-12-20 11:04 ciclo ok: 13 nuevas, 286 abiertas evaluadas, 2226 total
