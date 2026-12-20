@@ -1,8 +1,3 @@
-2026-12-19 12:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2026-12-19 12:17 salidas: 5 operaciones re-simuladas con velas de 1 min
-2026-12-19 12:17 ciclo ok: 9 nuevas, 248 abiertas evaluadas, 1385 total
-2026-12-19 12:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/EjHFefFvbHHt8Fzq4DnTtMLQeXCWCkybkVS5m6DWUKYa: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6DNSN2BJsaPFdFFc1zP37kkeNe4Usc1Sqkzr9C9vPWcU: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3U6okMiCnXP4YjFNLyjzsPMd4D3AMEUaNg93Xh2aBAGS:
-2026-12-19 12:32 holders: 30 revisados, 4 con >= 20 holders, 30 pendientes
 2026-12-19 12:32 error GET https://api.dexscreener.com/latest/dex/search?q=SuperGeorg: HTTP Error 429: Too Many Requests
 2026-12-19 12:33 salidas: 5 operaciones re-simuladas con velas de 1 min
 2026-12-19 12:33 ciclo ok: 10 nuevas, 252 abiertas evaluadas, 1395 total
@@ -498,3 +493,8 @@
 2026-12-20 16:46 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-20 16:48 salidas: 9 operaciones re-simuladas con velas de 1 min
 2026-12-20 16:48 ciclo ok: 11 nuevas, 258 abiertas evaluadas, 2381 total
+2026-12-20 17:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQ
+2026-12-20 17:02 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-20 17:03 error GET https://api.dexscreener.com/latest/dex/search?q=NISEAI: HTTP Error 429: Too Many Requests
+2026-12-20 17:05 salidas: 10 operaciones re-simuladas con velas de 1 min
+2026-12-20 17:05 ciclo ok: 8 nuevas, 257 abiertas evaluadas, 2389 total
