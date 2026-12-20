@@ -1,7 +1,3 @@
-2026-12-19 13:16 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
-2026-12-19 13:18 salidas: 7 operaciones re-simuladas con velas de 1 min
-2026-12-19 13:18 ciclo ok: 10 nuevas, 257 abiertas evaluadas, 1419 total
-2026-12-19 13:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8: H
 2026-12-19 13:32 holders: 30 revisados, 4 con >= 20 holders, 30 pendientes
 2026-12-19 13:32 error GET https://api.dexscreener.com/latest/dex/search?q=DOOMSDAY: HTTP Error 429: Too Many Requests
 2026-12-19 13:33 salidas: 5 operaciones re-simuladas con velas de 1 min
@@ -498,3 +494,7 @@
 2026-12-20 17:32 holders: 60 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-20 17:33 salidas: 6 operaciones re-simuladas con velas de 1 min
 2026-12-20 17:33 ciclo ok: 7 nuevas, 258 abiertas evaluadas, 2409 total
+2026-12-20 17:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/PAYmo6moDF3Ro3X6bU2jwe2UdBnBhv8YjLgL1j4DxGu: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ
+2026-12-20 17:46 holders: 30 revisados, 5 con >= 20 holders, 30 pendientes
+2026-12-20 17:48 salidas: 8 operaciones re-simuladas con velas de 1 min
+2026-12-20 17:48 ciclo ok: 13 nuevas, 265 abiertas evaluadas, 2422 total
