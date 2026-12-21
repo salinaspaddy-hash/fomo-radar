@@ -1,8 +1,3 @@
-2026-12-20 01:33 salidas: 6 operaciones re-simuladas con velas de 1 min
-2026-12-20 01:33 ciclo ok: 11 nuevas, 295 abiertas evaluadas, 1881 total
-2026-12-20 01:37 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYe
-2026-12-20 01:37 holders: 0 revisados, 0 con >= 20 holders, 60 pendientes
-2026-12-20 01:38 error GET https://api.dexscreener.com/latest/dex/search?q=OS: HTTP Error 429: Too Many Requests
 2026-12-20 01:38 salidas: 4 operaciones re-simuladas con velas de 1 min
 2026-12-20 01:38 ciclo ok: 3 nuevas, 291 abiertas evaluadas, 1884 total
 2026-12-20 01:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCX
@@ -498,3 +493,8 @@
 2026-12-21 06:46 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-21 06:48 salidas: 9 operaciones re-simuladas con velas de 1 min
 2026-12-21 06:48 ciclo ok: 11 nuevas, 257 abiertas evaluadas, 2883 total
+2026-12-21 07:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9Pfync3ejPC9eHqVzq3nYQJAhyhjqpnB9Usa
+2026-12-21 07:02 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-21 07:02 copia: watchlist 8 traders (0 con backtest positivo)
+2026-12-21 07:04 salidas: 14 operaciones re-simuladas con velas de 1 min
+2026-12-21 07:04 ciclo ok: 8 nuevas, 252 abiertas evaluadas, 2891 total
