@@ -1,8 +1,3 @@
-2026-12-21 01:17 ciclo ok: 8 nuevas, 251 abiertas evaluadas, 2696 total
-2026-12-21 01:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/14HmzsV2x8CZxFa9UBYhzAWhKV36xjQCB5VyRVuJpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZ
-2026-12-21 01:32 holders: 30 revisados, 4 con >= 20 holders, 30 pendientes
-2026-12-21 01:35 salidas: 16 operaciones re-simuladas con velas de 1 min
-2026-12-21 01:35 ciclo ok: 11 nuevas, 257 abiertas evaluadas, 2707 total
 2026-12-21 01:47 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHnd
 2026-12-21 01:47 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-21 01:49 salidas: 12 operaciones re-simuladas con velas de 1 min
@@ -498,3 +493,8 @@
 2026-12-22 06:46 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-22 06:48 salidas: 8 operaciones re-simuladas con velas de 1 min
 2026-12-22 06:48 ciclo ok: 11 nuevas, 306 abiertas evaluadas, 3783 total
+2026-12-22 07:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp: HT
+2026-12-22 07:02 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-22 07:03 error GET https://api.dexscreener.com/latest/dex/search?q=CLANKER: HTTP Error 429: Too Many Requests
+2026-12-22 07:04 salidas: 6 operaciones re-simuladas con velas de 1 min
+2026-12-22 07:04 ciclo ok: 6 nuevas, 297 abiertas evaluadas, 3789 total
