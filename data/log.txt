@@ -1,11 +1,3 @@
-2026-12-21 07:32 error GET https://api.dexscreener.com/latest/dex/search?q=Brent: HTTP Error 429: Too Many Requests
-2026-12-21 07:34 salidas: 7 operaciones re-simuladas con velas de 1 min
-2026-12-21 07:34 ciclo ok: 11 nuevas, 257 abiertas evaluadas, 2913 total
-2026-12-21 07:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/7BU2Z3538CHsoFHQf9kbsFG3Dsc4curmRYTVGJcT1sJF: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Bsi11pDDES1xz9Qg1kYbrUkPtfuZpsz1Tmk7Q8TTpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6hTLdzZaaCjmqtn7RtaEMQsCbXT5Pg8q76tR
-2026-12-21 07:46 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
-2026-12-21 07:48 salidas: 6 operaciones re-simuladas con velas de 1 min
-2026-12-21 07:48 ciclo ok: 9 nuevas, 257 abiertas evaluadas, 2922 total
-2026-12-21 08:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u944
 2026-12-21 08:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-21 08:04 salidas: 11 operaciones re-simuladas con velas de 1 min
 2026-12-21 08:04 ciclo ok: 8 nuevas, 257 abiertas evaluadas, 2930 total
@@ -498,3 +490,11 @@
 2026-12-22 12:03 error GET https://api.rugcheck.xyz/v1/tokens/AwUmVHvDcXcGrY23Y9fNBiQkC5KrckUngAeDYbgxLimJ/report: HTTP Error 400: Bad Request
 2026-12-22 12:04 salidas: 9 operaciones re-simuladas con velas de 1 min
 2026-12-22 12:04 ciclo ok: 6 nuevas, 297 abiertas evaluadas, 3942 total
+2026-12-22 12:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Gt1G6V5YEb9GyZzjq3wwxzDGU56BQwiK2eZP9dgFpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump:
+2026-12-22 12:16 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-22 12:17 error GET https://api.rugcheck.xyz/v1/tokens/w2uTYPFmLAtPH4Yi21zdFQvinntoLjZQnA6NYYKu3zp/report: HTTP Error 400: Bad Request
+2026-12-22 12:17 error GET https://api.rugcheck.xyz/v1/tokens/H85FQvk68xshHSJkgupw41kp3Gy85pykFepV8owGec5w/report: HTTP Error 400: Bad Request
+2026-12-22 12:17 error GET https://api.rugcheck.xyz/v1/tokens/FPwwBRP1ZHz5phQ4TxzhHmn2s4NsaNFJn1vLAycPpump/report: HTTP Error 400: Bad Request
+2026-12-22 12:17 error GET https://api.rugcheck.xyz/v1/tokens/E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump/report: HTTP Error 400: Bad Request
+2026-12-22 12:17 salidas: 2 operaciones re-simuladas con velas de 1 min
+2026-12-22 12:17 ciclo ok: 5 nuevas, 298 abiertas evaluadas, 3947 total
