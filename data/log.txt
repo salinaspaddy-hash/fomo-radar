@@ -1,8 +1,3 @@
-2026-12-20 20:05 salidas: 16 operaciones re-simuladas con velas de 1 min
-2026-12-20 20:05 ciclo ok: 14 nuevas, 275 abiertas evaluadas, 2509 total
-2026-12-20 20:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5
-2026-12-20 20:16 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
-2026-12-20 20:21 salidas: 17 operaciones re-simuladas con velas de 1 min
 2026-12-20 20:21 ciclo ok: 7 nuevas, 262 abiertas evaluadas, 2516 total
 2026-12-20 20:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2Jt1xZr5EBaYmWzVtekZW8RZK4nXGMj2Yw3nBM6 | https://api.dexscreener.com/latest/dex/tokens/qf6h5QhieVNZAKkNU8tTJcg7ySwrNi1x7Np3fMEpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BcHEaaTCvycPwwsJ9yQTXdHP9X2gCLkznDbZ8V
 2026-12-20 20:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
@@ -498,3 +493,8 @@
 2026-12-22 01:47 error GET https://api.dexscreener.com/latest/dex/search?q=%E7%B7%8F: HTTP Error 400: Bad Request
 2026-12-22 01:47 salidas: 4 operaciones re-simuladas con velas de 1 min
 2026-12-22 01:47 ciclo ok: 10 nuevas, 314 abiertas evaluadas, 3593 total
+2026-12-22 02:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4N4DnNo3qpPks9aQCkcWkzoir8tnvT6diS4TnnZibonk:
+2026-12-22 02:02 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-22 02:03 error GET https://api.dexscreener.com/latest/dex/search?q=K.D%20NIKE: HTTP Error 429: Too Many Requests
+2026-12-22 02:03 salidas: 5 operaciones re-simuladas con velas de 1 min
+2026-12-22 02:03 ciclo ok: 9 nuevas, 314 abiertas evaluadas, 3602 total
