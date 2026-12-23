@@ -1,8 +1,3 @@
-2026-12-21 22:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/B86LTrZDrH8G9zqMvXzFfwH8txDy8Sy7TZabjabTkids: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DogwbygvRthfApcvNqP6usFatnXQbNp8HcZq9gc7pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR:
-2026-12-21 22:32 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
-2026-12-21 22:34 salidas: 9 operaciones re-simuladas con velas de 1 min
-2026-12-21 22:34 ciclo ok: 16 nuevas, 294 abiertas evaluadas, 3449 total
-2026-12-21 22:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GTBxUiw6wJdmmkCGZgRHLyYxqu1vG4KtRpeox6yDpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ: 
 2026-12-21 22:46 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-21 22:48 salidas: 8 operaciones re-simuladas con velas de 1 min
 2026-12-21 22:48 ciclo ok: 11 nuevas, 298 abiertas evaluadas, 3460 total
@@ -498,3 +493,8 @@
 2026-12-23 03:17 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-23 03:19 salidas: 12 operaciones re-simuladas con velas de 1 min
 2026-12-23 03:19 ciclo ok: 5 nuevas, 292 abiertas evaluadas, 4573 total
+2026-12-23 03:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3Zz8wcWE84HvCe3FTRVKJipMeiV6feQfMd6W8BD | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2AodHizq32P7oC17ViBfwidrHorz1SuAMcnPuGs | https://api.dexscreener.com/latest/dex/tokens/FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SKHYhSjuRWHgikq8eRKbtBbpABg
+2026-12-23 03:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-23 03:33 error GET https://api.dexscreener.com/latest/dex/search?q=GOD%20IS%20GOO: HTTP Error 429: Too Many Requests
+2026-12-23 03:35 salidas: 10 operaciones re-simuladas con velas de 1 min
+2026-12-23 03:35 ciclo ok: 9 nuevas, 287 abiertas evaluadas, 4582 total
