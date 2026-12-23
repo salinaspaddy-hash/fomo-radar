@@ -1,8 +1,3 @@
-2026-12-22 12:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC:
-2026-12-22 12:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2026-12-22 12:33 salidas: 6 operaciones re-simuladas con velas de 1 min
-2026-12-22 12:33 ciclo ok: 7 nuevas, 298 abiertas evaluadas, 3954 total
-2026-12-22 12:47 radar avisos: https://api.dexscreener.com/latest/dex/tokens/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/H8WTvo3ZXSYHJAcYqzCforbG8coR1FDAX2kHFfqHBAGS: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump:
 2026-12-22 12:47 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-22 12:47 salidas: 2 operaciones re-simuladas con velas de 1 min
 2026-12-22 12:47 ciclo ok: 6 nuevas, 299 abiertas evaluadas, 3960 total
@@ -498,3 +493,8 @@
 2026-12-23 18:19 error GET https://api.rugcheck.xyz/v1/tokens/5uzmUmbiFhaehP9kj5r6QJu2R61cea1CbaiqGbnpRAaP/report: HTTP Error 400: Bad Request
 2026-12-23 18:21 salidas: 11 operaciones re-simuladas con velas de 1 min
 2026-12-23 18:21 ciclo ok: 8 nuevas, 295 abiertas evaluadas, 5099 total
+2026-12-23 18:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2AodHizq32P7oC17ViBfwidrHorz1SuAMcnPuGs | https://api.dexscreener.com/latest/dex/tokens/Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKL
+2026-12-23 18:32 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
+2026-12-23 18:32 error GET https://api.dexscreener.com/latest/dex/search?q=humanso: HTTP Error 429: Too Many Requests
+2026-12-23 18:35 salidas: 12 operaciones re-simuladas con velas de 1 min
+2026-12-23 18:35 ciclo ok: 15 nuevas, 291 abiertas evaluadas, 5114 total
