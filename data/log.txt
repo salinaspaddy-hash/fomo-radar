@@ -1,7 +1,3 @@
-2026-12-22 01:47 error GET https://api.dexscreener.com/latest/dex/search?q=%E7%B7%8F: HTTP Error 400: Bad Request
-2026-12-22 01:47 salidas: 4 operaciones re-simuladas con velas de 1 min
-2026-12-22 01:47 ciclo ok: 10 nuevas, 314 abiertas evaluadas, 3593 total
-2026-12-22 02:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4N4DnNo3qpPks9aQCkcWkzoir8tnvT6diS4TnnZibonk:
 2026-12-22 02:02 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-22 02:03 error GET https://api.dexscreener.com/latest/dex/search?q=K.D%20NIKE: HTTP Error 429: Too Many Requests
 2026-12-22 02:03 salidas: 5 operaciones re-simuladas con velas de 1 min
@@ -498,3 +494,7 @@
 2026-12-23 06:32 error GET https://api.dexscreener.com/latest/dex/search?q=PRECIOUS: HTTP Error 429: Too Many Requests
 2026-12-23 06:34 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-23 06:34 ciclo ok: 10 nuevas, 287 abiertas evaluadas, 4683 total
+2026-12-23 06:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2AodHizq32P7oC17ViBfwidrHorz1SuAMcnPuGs | https://api.dexscreener.com/latest/dex/tokens/A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/296dmNfnqjR5fgMKfFBdhn4WTZAhTV6vU9rH
+2026-12-23 06:46 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-23 06:48 salidas: 9 operaciones re-simuladas con velas de 1 min
+2026-12-23 06:48 ciclo ok: 11 nuevas, 288 abiertas evaluadas, 4694 total
