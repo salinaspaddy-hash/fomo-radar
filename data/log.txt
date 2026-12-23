@@ -1,7 +1,3 @@
-2026-12-22 11:47 error GET https://api.rugcheck.xyz/v1/tokens/J5KM8CH4YM2iXCB8fhDuTfbQhx2ncfYnEk6pMqs6pZso/report: HTTP Error 400: Bad Request
-2026-12-22 11:49 salidas: 11 operaciones re-simuladas con velas de 1 min
-2026-12-22 11:49 ciclo ok: 2 nuevas, 299 abiertas evaluadas, 3936 total
-2026-12-22 12:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/NKEda5nHhNGgjrE9nDdMvaEmkmJ96qqxzBVZEcKmjSg: H
 2026-12-22 12:02 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-22 12:02 error GET https://api.rugcheck.xyz/v1/tokens/EPKWiyMohjzku3PB1q1HzFyvXnmLvrLDa3YNXfouPJF1/report: HTTP Error 400: Bad Request
 2026-12-22 12:02 error GET https://api.rugcheck.xyz/v1/tokens/GGdyZw7ZjBhL15GhAyP8YWLbH1zsNq7uWvzFwaAZYYVK/report: HTTP Error 400: Bad Request
@@ -498,3 +494,7 @@
 2026-12-23 17:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-23 17:34 salidas: 13 operaciones re-simuladas con velas de 1 min
 2026-12-23 17:34 ciclo ok: 10 nuevas, 298 abiertas evaluadas, 5063 total
+2026-12-23 17:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2AodHizq32P7oC17ViBfwidrHorz1SuAMcnPuGs | https://api.dexscreener.com/latest/dex/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CLWT27jMG8swFfzD7KyECfXngreVMpbByhtH
+2026-12-23 17:46 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-23 17:49 salidas: 13 operaciones re-simuladas con velas de 1 min
+2026-12-23 17:49 ciclo ok: 11 nuevas, 298 abiertas evaluadas, 5074 total
