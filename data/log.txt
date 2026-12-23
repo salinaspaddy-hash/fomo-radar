@@ -1,7 +1,3 @@
-2026-12-21 21:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/gwBsw8adumY9RytXDSvGwSDsdahdGfBokzLunwQVCjf: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4Cnk9EPnW5ixfLZatCPJjDB1PUtcRpVVgTQukm9epump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump: 
-2026-12-21 21:02 holders: 60 revisados, 4 con >= 20 holders, 30 pendientes
-2026-12-21 21:04 salidas: 7 operaciones re-simuladas con velas de 1 min
-2026-12-21 21:04 ciclo ok: 15 nuevas, 283 abiertas evaluadas, 3374 total
 2026-12-21 21:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3EWKMRJBayFCgrYsto6i3CbJs191xA85c9V5KuTSpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Hnv13n2QUnaZm4a54o96Nx6e9Ysr2t3qB3CVauD8pump:
 2026-12-21 21:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-21 21:19 salidas: 15 operaciones re-simuladas con velas de 1 min
@@ -498,3 +494,7 @@
 2026-12-23 01:47 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-23 01:50 salidas: 13 operaciones re-simuladas con velas de 1 min
 2026-12-23 01:50 ciclo ok: 7 nuevas, 304 abiertas evaluadas, 4518 total
+2026-12-23 02:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3Zz8wcWE84HvCe3FTRVKJipMeiV6feQfMd6W8BD | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2AodHizq32P7oC17ViBfwidrHorz1SuAMcnPuGs | https://api.dexscreener.com/latest/dex/tokens/98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgq
+2026-12-23 02:02 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-23 02:04 salidas: 10 operaciones re-simuladas con velas de 1 min
+2026-12-23 02:04 ciclo ok: 4 nuevas, 292 abiertas evaluadas, 4522 total
