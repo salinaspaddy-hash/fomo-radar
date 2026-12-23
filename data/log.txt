@@ -1,7 +1,3 @@
-2026-12-22 09:32 holders: 30 revisados, 4 con >= 20 holders, 30 pendientes
-2026-12-22 09:32 error GET https://api.dexscreener.com/latest/dex/search?q=AMASLO: HTTP Error 429: Too Many Requests
-2026-12-22 09:35 salidas: 11 operaciones re-simuladas con velas de 1 min
-2026-12-22 09:35 ciclo ok: 10 nuevas, 306 abiertas evaluadas, 3867 total
 2026-12-22 09:36 radar avisos: https://api.dexscreener.com/latest/dex/tokens/HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6UpQcMAb5xMzxc7ZfPaVMgx3KqsvKZdT5U718BzD5We2: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4SnKwnz6DyagftnFqdxsvWvehrcbEDhxmmXNQk2Jpump: 
 2026-12-22 09:36 holders: 0 revisados, 0 con >= 20 holders, 60 pendientes
 2026-12-22 09:37 salidas: 3 operaciones re-simuladas con velas de 1 min
@@ -498,3 +494,7 @@
 2026-12-23 14:46 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-23 14:48 salidas: 6 operaciones re-simuladas con velas de 1 min
 2026-12-23 14:48 ciclo ok: 11 nuevas, 271 abiertas evaluadas, 4941 total
+2026-12-23 15:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2AodHizq32P7oC17ViBfwidrHorz1SuAMcnPuGs | https://api.dexscreener.com/latest/dex/tokens/SHDWyBxihqiCj6YekG2GUr7wqKLeLAMK1gHZck9pL6y: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH
+2026-12-23 15:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-23 15:03 salidas: 5 operaciones re-simuladas con velas de 1 min
+2026-12-23 15:03 ciclo ok: 4 nuevas, 271 abiertas evaluadas, 4945 total
