@@ -1,15 +1,3 @@
-2026-12-22 12:03 error GET https://api.rugcheck.xyz/v1/tokens/6hfb3RKKzrf2eKESi8VF4nBU5dyVPLNLZ5NGBPwgpump/report: HTTP Error 400: Bad Request
-2026-12-22 12:03 error GET https://api.rugcheck.xyz/v1/tokens/AwUmVHvDcXcGrY23Y9fNBiQkC5KrckUngAeDYbgxLimJ/report: HTTP Error 400: Bad Request
-2026-12-22 12:04 salidas: 9 operaciones re-simuladas con velas de 1 min
-2026-12-22 12:04 ciclo ok: 6 nuevas, 297 abiertas evaluadas, 3942 total
-2026-12-22 12:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Gt1G6V5YEb9GyZzjq3wwxzDGU56BQwiK2eZP9dgFpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump:
-2026-12-22 12:16 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
-2026-12-22 12:17 error GET https://api.rugcheck.xyz/v1/tokens/w2uTYPFmLAtPH4Yi21zdFQvinntoLjZQnA6NYYKu3zp/report: HTTP Error 400: Bad Request
-2026-12-22 12:17 error GET https://api.rugcheck.xyz/v1/tokens/H85FQvk68xshHSJkgupw41kp3Gy85pykFepV8owGec5w/report: HTTP Error 400: Bad Request
-2026-12-22 12:17 error GET https://api.rugcheck.xyz/v1/tokens/FPwwBRP1ZHz5phQ4TxzhHmn2s4NsaNFJn1vLAycPpump/report: HTTP Error 400: Bad Request
-2026-12-22 12:17 error GET https://api.rugcheck.xyz/v1/tokens/E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump/report: HTTP Error 400: Bad Request
-2026-12-22 12:17 salidas: 2 operaciones re-simuladas con velas de 1 min
-2026-12-22 12:17 ciclo ok: 5 nuevas, 298 abiertas evaluadas, 3947 total
 2026-12-22 12:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC:
 2026-12-22 12:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-22 12:33 salidas: 6 operaciones re-simuladas con velas de 1 min
@@ -498,3 +486,15 @@
 2026-12-23 18:02 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
 2026-12-23 18:04 salidas: 10 operaciones re-simuladas con velas de 1 min
 2026-12-23 18:04 ciclo ok: 17 nuevas, 300 abiertas evaluadas, 5091 total
+2026-12-23 18:17 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2AodHizq32P7oC17ViBfwidrHorz1SuAMcnPuGs | https://api.dexscreener.com/latest/dex/tokens/Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJPzLpU9P: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztb
+2026-12-23 18:17 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-23 18:17 error GET https://api.rugcheck.xyz/v1/tokens/BWmE62aj1c5dgZMM1D5zrJgPBbJxicgDVz2DEUTpump/report: HTTP Error 400: Bad Request
+2026-12-23 18:17 error GET https://api.rugcheck.xyz/v1/tokens/BcYqYkrkeviL1bb1iPW1mSCzpceJzQXQ6YpfwtXdgsvo/report: HTTP Error 400: Bad Request
+2026-12-23 18:18 error GET https://api.rugcheck.xyz/v1/tokens/CG19uxgGEG7WLsoXZwQBkvnwFv4YrDa7YsqefwV6XzRU/report: HTTP Error 400: Bad Request
+2026-12-23 18:18 error GET https://api.rugcheck.xyz/v1/tokens/7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump/report: HTTP Error 400: Bad Request
+2026-12-23 18:18 error GET https://api.rugcheck.xyz/v1/tokens/6JU5rucYVHXqr3fpu5Vj9dx6FZ3aYgaXAoG9RZMXpump/report: HTTP Error 400: Bad Request
+2026-12-23 18:19 error GET https://api.rugcheck.xyz/v1/tokens/79NtisDm8SREz9FSy9UqGTcPcZAEKJGmaiWhDKQPpump/report: HTTP Error 400: Bad Request
+2026-12-23 18:19 error GET https://api.rugcheck.xyz/v1/tokens/5uhpgfSqtoCAqEcAp9HGBmni1Cz6cmQXkNDki5A6pump/report: HTTP Error 400: Bad Request
+2026-12-23 18:19 error GET https://api.rugcheck.xyz/v1/tokens/5uzmUmbiFhaehP9kj5r6QJu2R61cea1CbaiqGbnpRAaP/report: HTTP Error 400: Bad Request
+2026-12-23 18:21 salidas: 11 operaciones re-simuladas con velas de 1 min
+2026-12-23 18:21 ciclo ok: 8 nuevas, 295 abiertas evaluadas, 5099 total
