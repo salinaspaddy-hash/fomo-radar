@@ -1,7 +1,3 @@
-2026-12-23 18:18 error GET https://api.rugcheck.xyz/v1/tokens/7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump/report: HTTP Error 400: Bad Request
-2026-12-23 18:18 error GET https://api.rugcheck.xyz/v1/tokens/6JU5rucYVHXqr3fpu5Vj9dx6FZ3aYgaXAoG9RZMXpump/report: HTTP Error 400: Bad Request
-2026-12-23 18:19 error GET https://api.rugcheck.xyz/v1/tokens/79NtisDm8SREz9FSy9UqGTcPcZAEKJGmaiWhDKQPpump/report: HTTP Error 400: Bad Request
-2026-12-23 18:19 error GET https://api.rugcheck.xyz/v1/tokens/5uhpgfSqtoCAqEcAp9HGBmni1Cz6cmQXkNDki5A6pump/report: HTTP Error 400: Bad Request
 2026-12-23 18:19 error GET https://api.rugcheck.xyz/v1/tokens/5uzmUmbiFhaehP9kj5r6QJu2R61cea1CbaiqGbnpRAaP/report: HTTP Error 400: Bad Request
 2026-12-23 18:21 salidas: 11 operaciones re-simuladas con velas de 1 min
 2026-12-23 18:21 ciclo ok: 8 nuevas, 295 abiertas evaluadas, 5099 total
@@ -498,3 +494,7 @@
 2026-12-24 23:17 error GET https://api.dexscreener.com/latest/dex/search?q=Gaidrg: HTTP Error 429: Too Many Requests
 2026-12-24 23:20 salidas: 13 operaciones re-simuladas con velas de 1 min
 2026-12-24 23:20 ciclo ok: 7 nuevas, 289 abiertas evaluadas, 6249 total
+2026-12-24 23:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp: H
+2026-12-24 23:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-24 23:35 salidas: 15 operaciones re-simuladas con velas de 1 min
+2026-12-24 23:35 ciclo ok: 3 nuevas, 283 abiertas evaluadas, 6252 total
