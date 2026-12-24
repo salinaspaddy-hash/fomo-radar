@@ -1,7 +1,3 @@
-2026-12-22 21:18 salidas: 12 operaciones re-simuladas con velas de 1 min
-2026-12-22 21:18 ciclo ok: 14 nuevas, 310 abiertas evaluadas, 4309 total
-2026-12-22 21:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3Zz8wcWE84HvCe3FTRVKJipMeiV6feQfMd6W8BD | https://api.dexscreener.com/latest/dex/tokens/85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwT
-2026-12-22 21:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-22 21:33 error GET https://api.dexscreener.com/latest/dex/search?q=ASTRA: HTTP Error 429: Too Many Requests
 2026-12-22 21:34 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-22 21:34 ciclo ok: 10 nuevas, 309 abiertas evaluadas, 4319 total
@@ -498,3 +494,7 @@
 2026-12-24 02:46 holders: 60 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-24 02:47 salidas: 3 operaciones re-simuladas con velas de 1 min
 2026-12-24 02:47 ciclo ok: 7 nuevas, 316 abiertas evaluadas, 5535 total
+2026-12-24 03:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump:
+2026-12-24 03:02 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
+2026-12-24 03:05 salidas: 12 operaciones re-simuladas con velas de 1 min
+2026-12-24 03:05 ciclo ok: 14 nuevas, 323 abiertas evaluadas, 5549 total
