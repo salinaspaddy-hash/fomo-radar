@@ -1,7 +1,3 @@
-2026-12-24 06:33 error GET https://api.dexscreener.com/latest/dex/search?q=6: HTTP Error 400: Bad Request
-2026-12-24 06:34 salidas: 7 operaciones re-simuladas con velas de 1 min
-2026-12-24 06:34 ciclo ok: 10 nuevas, 329 abiertas evaluadas, 5699 total
-2026-12-24 06:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5FAJ41RupGgUFjybExGXCrFs5Y4wPwCewz2UY33 | https://api.dexscreener.com/latest/dex/tokens/METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3
 2026-12-24 06:46 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-24 06:48 salidas: 6 operaciones re-simuladas con velas de 1 min
 2026-12-24 06:48 ciclo ok: 5 nuevas, 326 abiertas evaluadas, 5704 total
@@ -498,3 +494,7 @@
 2026-12-25 11:32 error GET https://api.dexscreener.com/latest/dex/search?q=SANTA: HTTP Error 429: Too Many Requests
 2026-12-25 11:33 salidas: 3 operaciones re-simuladas con velas de 1 min
 2026-12-25 11:33 ciclo ok: 7 nuevas, 262 abiertas evaluadas, 6636 total
+2026-12-25 11:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/AAR6yj8rCv79Efb5K887EdZGoRD9v8oyfzq9Miq59cZq: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9yZ5Ru8pbmJZ6Q2DKLCGXkaLNwkm83cnJ4QCw4PFpump:
+2026-12-25 11:46 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-25 11:48 salidas: 8 operaciones re-simuladas con velas de 1 min
+2026-12-25 11:48 ciclo ok: 6 nuevas, 263 abiertas evaluadas, 6642 total
