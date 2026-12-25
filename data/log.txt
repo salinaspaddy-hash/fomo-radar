@@ -1,8 +1,3 @@
-2026-12-24 03:47 error GET https://api.dexscreener.com/latest/dex/search?q=L: HTTP Error 400: Bad Request
-2026-12-24 03:47 error GET https://api.dexscreener.com/latest/dex/search?q=L: HTTP Error 400: Bad Request
-2026-12-24 03:48 salidas: 7 operaciones re-simuladas con velas de 1 min
-2026-12-24 03:48 ciclo ok: 13 nuevas, 335 abiertas evaluadas, 5590 total
-2026-12-24 04:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta: 
 2026-12-24 04:02 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-24 04:03 salidas: 5 operaciones re-simuladas con velas de 1 min
 2026-12-24 04:03 ciclo ok: 9 nuevas, 336 abiertas evaluadas, 5599 total
@@ -498,3 +493,8 @@
 2026-12-25 08:46 holders: 0 revisados, 0 con >= 20 holders, 60 pendientes
 2026-12-25 08:47 salidas: 6 operaciones re-simuladas con velas de 1 min
 2026-12-25 08:47 ciclo ok: 3 nuevas, 242 abiertas evaluadas, 6539 total
+2026-12-25 09:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/CGEDT9QZDvvH5GmVkWJH2BXiMJqMJySC9ihWyr7Spump:
+2026-12-25 09:02 holders: 60 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-25 09:02 copia: watchlist 15 traders (3 con backtest positivo)
+2026-12-25 09:05 salidas: 12 operaciones re-simuladas con velas de 1 min
+2026-12-25 09:05 ciclo ok: 11 nuevas, 251 abiertas evaluadas, 6550 total
