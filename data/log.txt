@@ -1,8 +1,3 @@
-2026-12-24 00:04 ciclo ok: 17 nuevas, 322 abiertas evaluadas, 5411 total
-2026-12-24 00:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn: H
-2026-12-24 00:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2026-12-24 00:18 salidas: 9 operaciones re-simuladas con velas de 1 min
-2026-12-24 00:18 ciclo ok: 10 nuevas, 313 abiertas evaluadas, 5421 total
 2026-12-24 00:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/2T7JCN57FrKQK9wjw4ECuDKmDk86tnwxtv4C69dqpump:
 2026-12-24 00:32 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-24 00:34 salidas: 11 operaciones re-simuladas con velas de 1 min
@@ -498,3 +493,8 @@
 2026-12-25 05:16 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-25 05:19 salidas: 11 operaciones re-simuladas con velas de 1 min
 2026-12-25 05:19 ciclo ok: 6 nuevas, 255 abiertas evaluadas, 6434 total
+2026-12-25 05:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6UpQcMAb5xMzxc7ZfPaVMgx3KqsvKZdT5U718BzD5We2: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8weaJZTsf5FnHMjc5Uvg97M3ppg8twhuxu2JWV2Mpump:
+2026-12-25 05:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-25 05:32 error GET https://api.dexscreener.com/latest/dex/search?q=KEKIUS: HTTP Error 429: Too Many Requests
+2026-12-25 05:34 salidas: 8 operaciones re-simuladas con velas de 1 min
+2026-12-25 05:34 ciclo ok: 6 nuevas, 253 abiertas evaluadas, 6440 total
