@@ -1,8 +1,3 @@
-2026-12-24 06:17 salidas: 4 operaciones re-simuladas con velas de 1 min
-2026-12-24 06:17 ciclo ok: 6 nuevas, 329 abiertas evaluadas, 5689 total
-2026-12-24 06:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5FAJ41RupGgUFjybExGXCrFs5Y4wPwCewz2UY33 | https://api.dexscreener.com/latest/dex/tokens/Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9mNjA6BizTwpvd4DS3o7BjwZ6aPM9DC2jLHS7
-2026-12-24 06:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2026-12-24 06:33 error GET https://api.dexscreener.com/latest/dex/search?q=KYVDOV: HTTP Error 429: Too Many Requests
 2026-12-24 06:33 error GET https://api.dexscreener.com/latest/dex/search?q=6: HTTP Error 400: Bad Request
 2026-12-24 06:34 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-24 06:34 ciclo ok: 10 nuevas, 329 abiertas evaluadas, 5699 total
@@ -498,3 +493,8 @@
 2026-12-25 11:17 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
 2026-12-25 11:18 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-25 11:18 ciclo ok: 7 nuevas, 261 abiertas evaluadas, 6629 total
+2026-12-25 11:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ: H
+2026-12-25 11:32 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-25 11:32 error GET https://api.dexscreener.com/latest/dex/search?q=SANTA: HTTP Error 429: Too Many Requests
+2026-12-25 11:33 salidas: 3 operaciones re-simuladas con velas de 1 min
+2026-12-25 11:33 ciclo ok: 7 nuevas, 262 abiertas evaluadas, 6636 total
