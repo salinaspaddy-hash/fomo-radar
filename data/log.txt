@@ -1,7 +1,3 @@
-2026-12-25 03:03 error GET https://api.dexscreener.com/latest/dex/search?q=JESUS: HTTP Error 429: Too Many Requests
-2026-12-25 03:04 salidas: 6 operaciones re-simuladas con velas de 1 min
-2026-12-25 03:04 ciclo ok: 6 nuevas, 271 abiertas evaluadas, 6373 total
-2026-12-25 03:16 radar avisos: https://api.dexscreener.com/latest/dex/tokens/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/EFGcuhMZwedKMphC1GU5Mb7h333NkkX1gkF3CSvFpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/FQgtfugBdpFN7PZ6NdPrZpVLDBrPGxXesi4gVu3vErhY:
 2026-12-25 03:16 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-25 03:19 salidas: 10 operaciones re-simuladas con velas de 1 min
 2026-12-25 03:19 ciclo ok: 11 nuevas, 273 abiertas evaluadas, 6384 total
@@ -498,3 +494,7 @@
 2026-12-26 08:16 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-26 08:18 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-26 08:18 ciclo ok: 9 nuevas, 261 abiertas evaluadas, 7285 total
+2026-12-26 08:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction ryPrHdqJ4g4s1Bf19ymoBzigEvJRw2dnG8NRRDz | https://api.dexscreener.com/latest/dex/tokens/BY9LbL7H8bCF3GJku4
+2026-12-26 08:32 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-26 08:34 salidas: 11 operaciones re-simuladas con velas de 1 min
+2026-12-26 08:34 ciclo ok: 13 nuevas, 268 abiertas evaluadas, 7298 total
