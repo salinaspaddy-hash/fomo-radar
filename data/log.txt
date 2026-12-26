@@ -1,7 +1,3 @@
-2026-12-25 15:46 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
-2026-12-25 15:49 salidas: 12 operaciones re-simuladas con velas de 1 min
-2026-12-25 15:49 ciclo ok: 13 nuevas, 267 abiertas evaluadas, 6768 total
-2026-12-25 16:02 radar avisos: https://api.dexscreener.com/latest/dex/tokens/6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt:
 2026-12-25 16:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-25 16:03 error GET https://api.dexscreener.com/latest/dex/search?q=MASK: HTTP Error 429: Too Many Requests
 2026-12-25 16:03 salidas: 4 operaciones re-simuladas con velas de 1 min
@@ -498,3 +494,7 @@
 2026-12-26 21:03 error GET https://api.dexscreener.com/latest/dex/search?q=HATTIE: HTTP Error 429: Too Many Requests
 2026-12-26 21:04 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-26 21:04 ciclo ok: 12 nuevas, 283 abiertas evaluadas, 7734 total
+2026-12-26 21:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5dQVCtEgTjgworiPymfBf5EKWQpXuqqTYqsrn6j | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
+2026-12-26 21:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-26 21:17 salidas: 3 operaciones re-simuladas con velas de 1 min
+2026-12-26 21:17 ciclo ok: 7 nuevas, 282 abiertas evaluadas, 7741 total
