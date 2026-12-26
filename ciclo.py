@@ -313,6 +313,13 @@ def evaluar(trials):
             q = fnum(liq_d.get("quote"))
             if (qsym in ("SOL", "WSOL") and q < 3) or (qsym in ("USDC", "USDT") and q < 500):
                 liq = 0.0
+        # precio de entrada incoherente (sacado de un pool muerto): x20 arriba o abajo en la primera media hora -> anular
+        if tr.get("precio_entrada") and tr.get("ts_entrada") and t - tr["ts_entrada"] < 2400 and not tr.get("ventas") \
+                and (px > tr["precio_entrada"] * 20 or px < tr["precio_entrada"] / 20):
+            tr["estado"] = "anulada"
+            tr["espejo_abierta"] = False
+            tr["motivo_cierre"] = "precio de entrada incoherente (x20 en la primera media hora)"
+            continue
         # salto imposible (> x20 en un ciclo): no actuar hasta que el siguiente ciclo lo confirme
         prev = tr.get("precio_ultimo") or tr.get("precio_entrada")
         if prev and px > prev * 20 and liq >= dcfg["liquidez_minima_usd"]:
