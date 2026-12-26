@@ -1,7 +1,3 @@
-2026-12-25 08:34 salidas: 9 operaciones re-simuladas con velas de 1 min
-2026-12-25 08:34 ciclo ok: 5 nuevas, 252 abiertas evaluadas, 6531 total
-2026-12-25 08:42 radar avisos: https://api.dexscreener.com/latest/dex/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3: H
-2026-12-25 08:42 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-25 08:42 salidas: 2 operaciones re-simuladas con velas de 1 min
 2026-12-25 08:42 ciclo ok: 5 nuevas, 247 abiertas evaluadas, 6536 total
 2026-12-25 08:46 radar avisos: https://api.dexscreener.com/latest/dex/tokens/73Ku6hbDFRFh7vymND9sXGSNXqtDpCnCqikqbDVRpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump: 
@@ -498,3 +494,7 @@
 2026-12-26 14:03 error GET https://api.dexscreener.com/latest/dex/search?q=%E7%82%AB%E8%88%9E%E9%93%B6: HTTP Error 429: Too Many Requests
 2026-12-26 14:05 salidas: 11 operaciones re-simuladas con velas de 1 min
 2026-12-26 14:05 ciclo ok: 9 nuevas, 264 abiertas evaluadas, 7463 total
+2026-12-26 14:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction ryPrHdqJ4g4s1Bf19ymoBzigEvJRw2dnG8NRRDz | https://api.dexscreener.com/latest/dex/tokens/63jDWWFwp25ChLvsof
+2026-12-26 14:16 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
+2026-12-26 14:18 salidas: 6 operaciones re-simuladas con velas de 1 min
+2026-12-26 14:18 ciclo ok: 9 nuevas, 263 abiertas evaluadas, 7472 total
