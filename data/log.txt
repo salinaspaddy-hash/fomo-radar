@@ -1,6 +1,3 @@
-2026-12-25 21:39 ciclo ok: 5 nuevas, 247 abiertas evaluadas, 6932 total
-2026-12-25 21:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction ryPrHdqJ4g4s1Bf19ymoBzigEvJRw2dnG8NRRDz | https://api.dexscreener.com/latest/dex/tokens/9pxxZhzPLxn8ANm5oY
-2026-12-25 21:46 holders: 30 revisados, 0 con >= 20 holders, 60 pendientes
 2026-12-25 21:47 salidas: 6 operaciones re-simuladas con velas de 1 min
 2026-12-25 21:47 ciclo ok: 5 nuevas, 246 abiertas evaluadas, 6937 total
 2026-12-25 22:02 radar avisos: https://api.geckoterminal.com/api/v2/networks/solana/trending_pools: HTTP 429 | https://api.geckoterminal.com/api/v2/networks/solana/new_pools: HTTP 429 | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForA
@@ -498,3 +495,6 @@
 2026-12-27 02:46 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-27 02:48 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-27 02:48 ciclo ok: 15 nuevas, 300 abiertas evaluadas, 7944 total
+2026-12-27 02:51 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction PiitEwZESSQ8NjDZn5uX21SBbDo9R49ZM2tTvPj | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
+2026-12-27 02:51 holders: 0 revisados, 0 con >= 20 holders, 60 pendientes
+2026-12-27 02:51 ciclo ok: 2 nuevas, 294 abiertas evaluadas, 7946 total

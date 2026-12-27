@@ -1,27 +1,27 @@
 # Prueba en papel del radar
 
-Actualizado: 2026-12-27 02:48 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
+Actualizado: 2026-12-27 02:51 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
 
 Plan simulado: stop −30 %, vender 50 % a 2x, resto cerrado a las 24 h (stop −30 % también para el resto).
 Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.
 
-Operaciones cerradas: **2046** · abiertas: **24**
+Operaciones cerradas: **2047** · abiertas: **23**
 
 | Grupo | N | Ganadoras (pes.) | Acierto necesario | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|---|
-| Todas | 2046 | 12.7 % | 70 % | 14.4 % | -7172.72 $ | -7234.31 $ | -3.536 $ | -60.4 |
-| Alertas de explosión | 1353 | 10.0 % | 73 % | 12.9 % | -5150.68 $ | -5189.41 $ | -3.835 $ | -60.5 |
+| Todas | 2047 | 12.7 % | 70 % | 14.4 % | -7175.11 $ | -7236.79 $ | -3.535 $ | -60.4 |
+| Alertas de explosión | 1354 | 10.0 % | 73 % | 12.9 % | -5153.07 $ | -5191.89 $ | -3.834 $ | -60.6 |
 | Momentum | 665 | 17.0 % | 66 % | 17.7 % | -2006.23 $ | -2028.62 $ | -3.051 $ | -25.4 |
 | Smart money | 28 | 39.3 % | 60 % | 7.1 % | -15.81 $ | -16.28 $ | -0.581 $ | -1.6 |
 | Filtro ENTRAR YA | 131 | 19.1 % | 53 % | 22.1 % | -264.22 $ | -275.87 $ | -2.106 $ | -7.0 |
-| Sin filtro ENTRAR YA | 1915 | 12.2 % | 72 % | 13.9 % | -6908.51 $ | -6958.44 $ | -3.634 $ | -62.2 |
-| Anti-scam (todas) | 723 | 16.0 % | 58 % | 15.8 % | -1804.09 $ | -1853.74 $ | -2.564 $ | -23.3 |
-| **Anti-scam desde 17/12 17:00** | 704 | 15.8 % | 59 % | 15.8 % | -1781.89 $ | -1830.67 $ | -2.600 $ | -23.5 |
+| Sin filtro ENTRAR YA | 1916 | 12.2 % | 72 % | 13.9 % | -6910.89 $ | -6960.92 $ | -3.633 $ | -62.2 |
+| Anti-scam (todas) | 724 | 16.0 % | 58 % | 15.7 % | -1806.48 $ | -1856.22 $ | -2.564 $ | -23.4 |
+| **Anti-scam desde 17/12 17:00** | 705 | 15.7 % | 59 % | 15.7 % | -1784.28 $ | -1833.15 $ | -2.600 $ | -23.6 |
 | Rechazadas por anti-scam | 1323 | 10.8 % | 78 % | 13.7 % | -5368.63 $ | -5380.57 $ | -4.067 $ | -64.4 |
-| **Anti-scam v2 desde 17/12 18:50** | 493 | 15.0 % | 57 % | 14.4 % | -1222.49 $ | -1255.82 $ | -2.547 $ | -18.9 |
+| **Anti-scam v2 desde 17/12 18:50** | 494 | 15.0 % | 57 % | 14.4 % | -1224.88 $ | -1258.30 $ | -2.547 $ | -18.9 |
 | Rechazadas por v2 (desde 17/12 18:50) | 1493 | 11.9 % | 75 % | 14.7 % | -5786.55 $ | -5812.73 $ | -3.893 $ | -62.1 |
 
-Cierres: liquidez desaparecida (rug): 1428, stop -30 %: 451, TP hecho; resto al stop: 86, cierre a las 24h: 81
+Cierres: liquidez desaparecida (rug): 1428, stop -30 %: 452, TP hecho; resto al stop: 86, cierre a las 24h: 81
 
 **Mejores:** LAMPORT (+23.93 $, momentum), TAPP (+20.76 $, momentum), HELP (+17.44 $, momentum), APEWIRE (+12.32 $, new_alerts), CLANKER (+8.74 $, momentum)
 
@@ -46,7 +46,7 @@ Lanzamientos nuevos de Jupiter mirados una vez a los ~10–25 min de vida (el ci
 |---|---|---|---|---|---|---|---|
 | 20 holders · plan | 924 | 18.6 % | 65 % | -2497.23 $ | -2527.51 $ | -2.735 $ | -26.0 |
 | 20 holders + anti-scam v2 · plan | 385 | 15.6 % | 51 % | -826.74 $ | -849.84 $ | -2.207 $ | -13.5 |
-| Control sin filtro · plan | 673 | 0.7 % | 33 % | -2764.46 $ | -2800.43 $ | -4.161 $ | -47.0 |
+| Control sin filtro · plan | 674 | 0.7 % | 33 % | -2769.56 $ | -2805.59 $ | -4.163 $ | -47.0 |
 
 ## Copia de traders de Fomo (desde 17/12/2026)
 
