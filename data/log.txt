@@ -1,8 +1,3 @@
-2026-12-26 08:16 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
-2026-12-26 08:18 salidas: 7 operaciones re-simuladas con velas de 1 min
-2026-12-26 08:18 ciclo ok: 9 nuevas, 261 abiertas evaluadas, 7285 total
-2026-12-26 08:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction ryPrHdqJ4g4s1Bf19ymoBzigEvJRw2dnG8NRRDz | https://api.dexscreener.com/latest/dex/tokens/BY9LbL7H8bCF3GJku4
-2026-12-26 08:32 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-26 08:34 salidas: 11 operaciones re-simuladas con velas de 1 min
 2026-12-26 08:34 ciclo ok: 13 nuevas, 268 abiertas evaluadas, 7298 total
 2026-12-26 08:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction ryPrHdqJ4g4s1Bf19ymoBzigEvJRw2dnG8NRRDz | https://api.dexscreener.com/latest/dex/tokens/FgBMqU5LAftQtih1W4
@@ -498,3 +493,8 @@
 2026-12-27 13:03 error GET https://api.dexscreener.com/latest/dex/search?q=%ED%98%B8%EC%84%AD: HTTP Error 429: Too Many Requests
 2026-12-27 13:04 salidas: 10 operaciones re-simuladas con velas de 1 min
 2026-12-27 13:04 ciclo ok: 4 nuevas, 292 abiertas evaluadas, 8283 total
+2026-12-27 13:17 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction ryPrHdqJ4g4s1Bf19ymoBzigEvJRw2dnG8NRRDz | https://api.dexscreener.com/latest/dex/tokens/DSenzxKkwWvsV1AFCm
+2026-12-27 13:17 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-27 13:17 error GET https://api.dexscreener.com/latest/dex/search?q=%EC%86%94: HTTP Error 400: Bad Request
+2026-12-27 13:18 salidas: 7 operaciones re-simuladas con velas de 1 min
+2026-12-27 13:18 ciclo ok: 6 nuevas, 294 abiertas evaluadas, 8289 total
