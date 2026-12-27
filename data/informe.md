@@ -1,11 +1,11 @@
 # Prueba en papel del radar
 
-Actualizado: 2026-12-27 09:17 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
+Actualizado: 2026-12-27 09:26 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
 
 Plan simulado: stop −30 %, vender 50 % a 2x, resto cerrado a las 24 h (stop −30 % también para el resto).
 Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.
 
-Operaciones cerradas: **2085** · abiertas: **18**
+Operaciones cerradas: **2085** · abiertas: **20**
 
 | Grupo | N | Ganadoras (pes.) | Acierto necesario | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|---|
@@ -46,24 +46,24 @@ Lanzamientos nuevos de Jupiter mirados una vez a los ~10–25 min de vida (el ci
 |---|---|---|---|---|---|---|---|
 | 20 holders · plan | 949 | 18.8 % | 63 % | -2524.36 $ | -2556.03 $ | -2.693 $ | -24.6 |
 | 20 holders + anti-scam v2 · plan | 396 | 15.7 % | 51 % | -844.97 $ | -868.82 $ | -2.194 $ | -13.6 |
-| Control sin filtro · plan | 699 | 0.7 % | 33 % | -2883.35 $ | -2920.55 $ | -4.178 $ | -48.6 |
+| Control sin filtro · plan | 701 | 0.7 % | 33 % | -2893.55 $ | -2930.88 $ | -4.181 $ | -48.7 |
 
 ## Copia de traders de Fomo (desde 17/12/2026)
 
 Entrada al precio de DexScreener cuando se detecta la compra (hasta ~15 min tarde). Plan = stop −30 %, mitad a 2x, cierre 24 h. Espejo = vender cuando el trader vende (máx. 24 h).
 
-Abiertas: copia 33 · confluencia 108
+Abiertas: copia 32 · confluencia 109
 
 | Estrategia | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|
-| Copia top semanal · plan | 195 | 22.1 % | 39 % | -167.93 $ | -181.84 $ | -0.933 $ | -4.3 |
-| Copia top semanal · espejo | 188 | 22.9 % | 39 % | -144.09 $ | -157.55 $ | -0.838 $ | -3.5 |
+| Copia top semanal · plan | 196 | 22.4 % | 39 % | -164.29 $ | -178.38 $ | -0.910 $ | -4.2 |
+| Copia top semanal · espejo | 189 | 23.3 % | 39 % | -142.65 $ | -156.26 $ | -0.827 $ | -3.5 |
 | Copia backtest+ · plan | 19 | 10.5 % | 30 % | -25.10 $ | -26.55 $ | -1.398 $ | -2.2 |
 | Copia backtest+ · espejo | 19 | 15.8 % | 20 % | -4.61 $ | -6.24 $ | -0.328 $ | -0.4 |
-| Copia resto del top · espejo | 169 | 23.7 % | 41 % | -139.48 $ | -151.31 $ | -0.895 $ | -3.6 |
+| Copia resto del top · espejo | 170 | 24.1 % | 42 % | -138.04 $ | -150.02 $ | -0.882 $ | -3.6 |
 | Copia con 2+ traders vigilados · plan | 9 | 33.3 % | 40 % | -3.28 $ | -3.66 $ | -0.407 $ | -0.3 |
-| Copia anti-scam v2 · plan | 171 | 21.6 % | 40 % | -155.82 $ | -167.45 $ | -0.979 $ | -4.7 |
-| Copia anti-scam v2 · espejo | 167 | 22.8 % | 41 % | -138.94 $ | -150.28 $ | -0.900 $ | -4.0 |
+| Copia anti-scam v2 · plan | 172 | 22.1 % | 40 % | -152.18 $ | -163.98 $ | -0.953 $ | -4.6 |
+| Copia anti-scam v2 · espejo | 168 | 23.2 % | 42 % | -137.50 $ | -148.99 $ | -0.887 $ | -4.0 |
 | Confluencia anti-scam v2 · plan | 2590 | 15.3 % | 33 % | -3502.41 $ | -3701.21 $ | -1.429 $ | -17.9 |
 | Confluencia (3+ top) · plan | 3102 | 15.1 % | 34 % | -4408.48 $ | -4644.83 $ | -1.497 $ | -20.9 |
 
