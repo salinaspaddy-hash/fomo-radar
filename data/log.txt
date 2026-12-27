@@ -1,7 +1,3 @@
-2026-12-26 08:47 error GET https://api.dexscreener.com/latest/dex/search?q=%E7%B7%8F: HTTP Error 400: Bad Request
-2026-12-26 08:47 salidas: 4 operaciones re-simuladas con velas de 1 min
-2026-12-26 08:47 ciclo ok: 9 nuevas, 266 abiertas evaluadas, 7307 total
-2026-12-26 09:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction ryPrHdqJ4g4s1Bf19ymoBzigEvJRw2dnG8NRRDz | https://api.dexscreener.com/latest/dex/tokens/4k3Dyjzvzp8eMZWUXb
 2026-12-26 09:02 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-26 09:04 salidas: 10 operaciones re-simuladas con velas de 1 min
 2026-12-26 09:04 ciclo ok: 5 nuevas, 261 abiertas evaluadas, 7312 total
@@ -498,3 +494,7 @@
 2026-12-27 13:32 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-27 13:33 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-27 13:33 ciclo ok: 6 nuevas, 294 abiertas evaluadas, 8295 total
+2026-12-27 13:47 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction ryPrHdqJ4g4s1Bf19ymoBzigEvJRw2dnG8NRRDz | https://api.dexscreener.com/latest/dex/tokens/7JA5eZdCzztSfQbJvS
+2026-12-27 13:47 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-27 13:48 salidas: 6 operaciones re-simuladas con velas de 1 min
+2026-12-27 13:48 ciclo ok: 6 nuevas, 297 abiertas evaluadas, 8301 total
