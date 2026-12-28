@@ -1,7 +1,3 @@
-2026-12-27 10:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2026-12-27 10:02 copia: watchlist 15 traders (0 con backtest positivo)
-2026-12-27 10:03 salidas: 5 operaciones re-simuladas con velas de 1 min
-2026-12-27 10:03 ciclo ok: 7 nuevas, 295 abiertas evaluadas, 8186 total
 2026-12-27 10:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction ryPrHdqJ4g4s1Bf19ymoBzigEvJRw2dnG8NRRDz | https://api.dexscreener.com/latest/dex/tokens/77KPz9WxjZgKhLsaks
 2026-12-27 10:16 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-27 10:17 salidas: 5 operaciones re-simuladas con velas de 1 min
@@ -498,3 +494,7 @@
 2026-12-28 15:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-28 15:04 salidas: 11 operaciones re-simuladas con velas de 1 min
 2026-12-28 15:04 ciclo ok: 9 nuevas, 241 abiertas evaluadas, 9106 total
+2026-12-28 15:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | https://api.dexscreener.com/latest/dex/tokens/Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHac
+2026-12-28 15:16 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-28 15:18 salidas: 8 operaciones re-simuladas con velas de 1 min
+2026-12-28 15:18 ciclo ok: 9 nuevas, 247 abiertas evaluadas, 9115 total
