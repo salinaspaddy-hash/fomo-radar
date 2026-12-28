@@ -1,8 +1,3 @@
-2026-12-27 00:04 salidas: 8 operaciones re-simuladas con velas de 1 min
-2026-12-27 00:04 ciclo ok: 9 nuevas, 286 abiertas evaluadas, 7834 total
-2026-12-27 00:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5dQVCtEgTjgworiPymfBf5EKWQpXuqqTYqsrn6j | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
-2026-12-27 00:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2026-12-27 00:18 salidas: 9 operaciones re-simuladas con velas de 1 min
 2026-12-27 00:18 ciclo ok: 10 nuevas, 291 abiertas evaluadas, 7844 total
 2026-12-27 00:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5dQVCtEgTjgworiPymfBf5EKWQpXuqqTYqsrn6j | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
 2026-12-27 00:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
@@ -498,3 +493,8 @@
 2026-12-28 04:46 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-28 04:48 salidas: 5 operaciones re-simuladas con velas de 1 min
 2026-12-28 04:48 ciclo ok: 9 nuevas, 258 abiertas evaluadas, 8772 total
+2026-12-28 05:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 47DutndaxExxkJTi8KCEK8zEs2rtnPbX5TAcfg2 | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
+2026-12-28 05:02 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
+2026-12-28 05:03 error GET https://api.dexscreener.com/latest/dex/search?q=US.CUBA: HTTP Error 429: Too Many Requests
+2026-12-28 05:04 salidas: 7 operaciones re-simuladas con velas de 1 min
+2026-12-28 05:04 ciclo ok: 11 nuevas, 264 abiertas evaluadas, 8783 total
