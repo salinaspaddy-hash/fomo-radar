@@ -1,7 +1,3 @@
-2026-12-26 21:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5dQVCtEgTjgworiPymfBf5EKWQpXuqqTYqsrn6j | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
-2026-12-26 21:02 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
-2026-12-26 21:03 error GET https://api.dexscreener.com/latest/dex/search?q=HATTIE: HTTP Error 429: Too Many Requests
-2026-12-26 21:04 salidas: 7 operaciones re-simuladas con velas de 1 min
 2026-12-26 21:04 ciclo ok: 12 nuevas, 283 abiertas evaluadas, 7734 total
 2026-12-26 21:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5dQVCtEgTjgworiPymfBf5EKWQpXuqqTYqsrn6j | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
 2026-12-26 21:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
@@ -498,3 +494,7 @@
 2026-12-28 01:17 error GET https://api.dexscreener.com/latest/dex/search?q=Hedwig: HTTP Error 429: Too Many Requests
 2026-12-28 01:19 salidas: 9 operaciones re-simuladas con velas de 1 min
 2026-12-28 01:19 ciclo ok: 11 nuevas, 271 abiertas evaluadas, 8662 total
+2026-12-28 01:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 47DutndaxExxkJTi8KCEK8zEs2rtnPbX5TAcfg2 | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
+2026-12-28 01:32 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-28 01:33 salidas: 5 operaciones re-simuladas con velas de 1 min
+2026-12-28 01:33 ciclo ok: 7 nuevas, 269 abiertas evaluadas, 8669 total
