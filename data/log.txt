@@ -1,7 +1,3 @@
-2026-12-26 22:48 ciclo ok: 8 nuevas, 287 abiertas evaluadas, 7791 total
-2026-12-26 23:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5dQVCtEgTjgworiPymfBf5EKWQpXuqqTYqsrn6j | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
-2026-12-26 23:02 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
-2026-12-26 23:03 error GET https://api.dexscreener.com/latest/dex/search?q=%24250: HTTP Error 429: Too Many Requests
 2026-12-26 23:03 error GET https://api.dexscreener.com/latest/dex/search?q=X: HTTP Error 400: Bad Request
 2026-12-26 23:03 error GET https://api.dexscreener.com/latest/dex/search?q=X: HTTP Error 400: Bad Request
 2026-12-26 23:03 error GET https://api.dexscreener.com/latest/dex/search?q=X: HTTP Error 400: Bad Request
@@ -498,3 +494,7 @@
 2026-12-28 03:03 error GET https://api.dexscreener.com/latest/dex/search?q=%E2%88%85: HTTP Error 400: Bad Request
 2026-12-28 03:05 salidas: 12 operaciones re-simuladas con velas de 1 min
 2026-12-28 03:05 ciclo ok: 9 nuevas, 259 abiertas evaluadas, 8720 total
+2026-12-28 03:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 47DutndaxExxkJTi8KCEK8zEs2rtnPbX5TAcfg2 | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
+2026-12-28 03:16 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
+2026-12-28 03:18 salidas: 13 operaciones re-simuladas con velas de 1 min
+2026-12-28 03:18 ciclo ok: 6 nuevas, 252 abiertas evaluadas, 8726 total
