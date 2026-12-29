@@ -1,11 +1,11 @@
 # Prueba en papel del radar
 
-Actualizado: 2026-12-29 16:48 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
+Actualizado: 2026-12-29 16:50 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
 
 Plan simulado: stop −30 %, vender 50 % a 2x, resto cerrado a las 24 h (stop −30 % también para el resto).
 Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.
 
-Operaciones cerradas: **2444** · abiertas: **14**
+Operaciones cerradas: **2444** · abiertas: **15**
 
 | Grupo | N | Ganadoras (pes.) | Acierto necesario | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|---|
@@ -35,8 +35,8 @@ Anti-scam: rechaza LP sin bloquear, liquidez > MC, holder >= 50 % o insiders >= 
 
 | Grupo | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|
-| Azar · plan | 333 | 11.7 % | 70 % | -1075.98 $ | -1100.39 $ | -3.304 $ | -24.7 |
-| Azar + anti-scam v1 · plan | 307 | 12.7 % | 69 % | -953.37 $ | -976.91 $ | -3.182 $ | -22.5 |
+| Azar · plan | 334 | 11.7 % | 70 % | -1077.68 $ | -1102.20 $ | -3.300 $ | -24.8 |
+| Azar + anti-scam v1 · plan | 308 | 12.7 % | 69 % | -955.07 $ | -978.72 $ | -3.178 $ | -22.6 |
 
 ## 20 holders en el minuto 10 (guía aidesk.trade, desde 18/12/2026)
 
@@ -46,13 +46,13 @@ Lanzamientos nuevos de Jupiter mirados una vez a los ~10–25 min de vida (el ci
 |---|---|---|---|---|---|---|---|
 | 20 holders · plan | 1111 | 19.6 % | 58 % | -2700.51 $ | -2741.30 $ | -2.467 $ | -18.6 |
 | 20 holders + anti-scam v2 · plan | 473 | 16.1 % | 46 % | -930.06 $ | -960.40 $ | -2.030 $ | -12.6 |
-| Control sin filtro · plan | 914 | 0.5 % | 33 % | -3795.21 $ | -3842.28 $ | -4.204 $ | -58.5 |
+| Control sin filtro · plan | 915 | 0.5 % | 33 % | -3800.31 $ | -3847.44 $ | -4.205 $ | -58.6 |
 
 ## Copia de traders de Fomo (desde 17/12/2026)
 
 Entrada al precio de DexScreener cuando se detecta la compra (hasta ~15 min tarde). Plan = stop −30 %, mitad a 2x, cierre 24 h. Espejo = vender cuando el trader vende (máx. 24 h).
 
-Abiertas: copia 13 · confluencia 79
+Abiertas: copia 13 · confluencia 80
 
 | Estrategia | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|
