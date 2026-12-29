@@ -1,7 +1,3 @@
-2026-12-28 01:17 error GET https://api.dexscreener.com/latest/dex/search?q=Hedwig: HTTP Error 429: Too Many Requests
-2026-12-28 01:19 salidas: 9 operaciones re-simuladas con velas de 1 min
-2026-12-28 01:19 ciclo ok: 11 nuevas, 271 abiertas evaluadas, 8662 total
-2026-12-28 01:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4yU6W3yhGJPcvRuGkNRiAXfdxPMGVv6XXv8rUcJ | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 47DutndaxExxkJTi8KCEK8zEs2rtnPbX5TAcfg2 | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
 2026-12-28 01:32 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-28 01:33 salidas: 5 operaciones re-simuladas con velas de 1 min
 2026-12-28 01:33 ciclo ok: 7 nuevas, 269 abiertas evaluadas, 8669 total
@@ -498,3 +494,7 @@
 2026-12-29 07:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-29 07:03 salidas: 5 operaciones re-simuladas con velas de 1 min
 2026-12-29 07:03 ciclo ok: 2 nuevas, 260 abiertas evaluadas, 9640 total
+2026-12-29 07:17 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | https://api.dexscreener.com/latest/dex/tokens/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJ
+2026-12-29 07:17 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
+2026-12-29 07:18 salidas: 6 operaciones re-simuladas con velas de 1 min
+2026-12-29 07:18 ciclo ok: 10 nuevas, 266 abiertas evaluadas, 9650 total
