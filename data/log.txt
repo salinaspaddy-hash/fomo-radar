@@ -1,8 +1,3 @@
-2026-12-29 15:03 ciclo ok: 6 nuevas, 230 abiertas evaluadas, 9866 total
-2026-12-29 15:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3giVRZZZiN3EqR579mEDZyQJiyAhUk9hixRWqmE | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2qpxW84npzQZLmtFBS39w6uLBj7HDzxCYQihm6d | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
-2026-12-29 15:16 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
-2026-12-29 15:18 salidas: 5 operaciones re-simuladas con velas de 1 min
-2026-12-29 15:18 ciclo ok: 11 nuevas, 237 abiertas evaluadas, 9877 total
 2026-12-29 15:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 33X3r7U5hTpQ8iDgmhQFdtCyMT6AAytXfygc7bn | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3giVRZZZiN3EqR579mEDZyQJiyAhUk9hixRWqmE | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2qpxW84npzQZLmtFBS39w6uLBj7HDzxCYQihm6d | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transa
 2026-12-29 15:32 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-29 15:33 salidas: 6 operaciones re-simuladas con velas de 1 min
@@ -498,3 +493,8 @@
 2026-12-30 20:16 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-30 20:18 salidas: 12 operaciones re-simuladas con velas de 1 min
 2026-12-30 20:18 ciclo ok: 7 nuevas, 269 abiertas evaluadas, 10841 total
+2026-12-30 20:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3HVLFXuwhqjnxBA2u1t2sqfZYjw7YqePcUEhtMy | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4XiAfdXsVW6puVpQ2EnxctT89VCms36A3QD93xa | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3qASSLzCRfRwNrK5DsRgvzuFfbm3PhzrdHYGfao | https://api.dexscreener.com/latest/dex/tokens/4CxjZyMNoF1p6eXHXH
+2026-12-30 20:32 holders: 30 revisados, 3 con >= 20 holders, 30 pendientes
+2026-12-30 20:32 error GET https://api.rugcheck.xyz/v1/tokens/7p1c9afYvWJw62Sqp1dbX8KqaZS9fx8DxJVHofW638Qc/report: HTTP Error 400: Bad Request
+2026-12-30 20:34 salidas: 7 operaciones re-simuladas con velas de 1 min
+2026-12-30 20:34 ciclo ok: 8 nuevas, 270 abiertas evaluadas, 10849 total
