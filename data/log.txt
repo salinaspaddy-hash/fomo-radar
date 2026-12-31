@@ -1,7 +1,3 @@
-2026-12-30 18:17 error GET https://api.dexscreener.com/latest/dex/search?q=%E8%B2%93: HTTP Error 400: Bad Request
-2026-12-30 18:17 salidas: 5 operaciones re-simuladas con velas de 1 min
-2026-12-30 18:17 ciclo ok: 5 nuevas, 261 abiertas evaluadas, 10769 total
-2026-12-30 18:32 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3HVLFXuwhqjnxBA2u1t2sqfZYjw7YqePcUEhtMy | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3qASSLzCRfRwNrK5DsRgvzuFfbm3PhzrdHYGfao | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 4XiAfdXsVW6puVpQ2EnxctT89VCms36A3QD93xa | https://api.dexscreener.com/latest/dex/tokens/EKpQGSJtjMFqKZ9KQa
 2026-12-30 18:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-30 18:33 salidas: 5 operaciones re-simuladas con velas de 1 min
 2026-12-30 18:33 ciclo ok: 8 nuevas, 260 abiertas evaluadas, 10777 total
@@ -498,3 +494,7 @@
 2026-12-31 23:16 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2026-12-31 23:18 salidas: 9 operaciones re-simuladas con velas de 1 min
 2026-12-31 23:18 ciclo ok: 11 nuevas, 306 abiertas evaluadas, 11788 total
+2026-12-31 23:32 radar avisos: https://api.dexscreener.com/latest/dex/tokens/5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump: 
+2026-12-31 23:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-31 23:35 salidas: 15 operaciones re-simuladas con velas de 1 min
+2026-12-31 23:35 ciclo ok: 9 nuevas, 308 abiertas evaluadas, 11797 total
