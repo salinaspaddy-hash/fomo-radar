@@ -1,11 +1,11 @@
 # Prueba en papel del radar
 
-Actualizado: 2026-12-31 04:33 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
+Actualizado: 2026-12-31 04:37 (hora de Madrid) · Periodo: 2026-12-16 → 2027-01-16 · Tamaño simulado: 5 $ por alerta
 
 Plan simulado: stop −30 %, vender 50 % a 2x, resto cerrado a las 24 h (stop −30 % también para el resto).
 Comisiones: tramos de Fomo en Solana en cada compra y venta (<5 $: 0,10 $; 5–47,50 $: 2 %; hasta 190 $: 0,95 $). Pesimista: además +1,25 % en tokens de pump.fun.
 
-Operaciones cerradas: **2586** · abiertas: **21**
+Operaciones cerradas: **2586** · abiertas: **24**
 
 | Grupo | N | Ganadoras (pes.) | Acierto necesario | Llegan a 2x | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|---|
@@ -46,13 +46,13 @@ Lanzamientos nuevos de Jupiter mirados una vez a los ~10–25 min de vida (el ci
 |---|---|---|---|---|---|---|---|
 | 20 holders · plan | 1221 | 19.7 % | 58 % | -2933.09 $ | -2979.35 $ | -2.440 $ | -19.8 |
 | 20 holders + anti-scam v2 · plan | 535 | 15.7 % | 46 % | -1047.77 $ | -1082.43 $ | -2.023 $ | -13.6 |
-| Control sin filtro · plan | 1054 | 0.9 % | 33 % | -4314.80 $ | -4369.52 $ | -4.146 $ | -57.4 |
+| Control sin filtro · plan | 1055 | 0.9 % | 33 % | -4319.90 $ | -4374.68 $ | -4.147 $ | -57.5 |
 
 ## Copia de traders de Fomo (desde 17/12/2026)
 
 Entrada al precio de DexScreener cuando se detecta la compra (hasta ~15 min tarde). Plan = stop −30 %, mitad a 2x, cierre 24 h. Espejo = vender cuando el trader vende (máx. 24 h).
 
-Abiertas: copia 18 · confluencia 108
+Abiertas: copia 18 · confluencia 106
 
 | Estrategia | N | Ganadoras (pes.) | Acierto necesario | Total optimista | Total pesimista | Media por operación (pes.) | t |
 |---|---|---|---|---|---|---|---|
@@ -64,8 +64,8 @@ Abiertas: copia 18 · confluencia 108
 | Copia con 2+ traders vigilados · plan | 17 | 29.4 % | 38 % | -7.01 $ | -7.83 $ | -0.460 $ | -0.6 |
 | Copia anti-scam v2 · plan | 247 | 22.3 % | 41 % | -229.80 $ | -246.40 $ | -0.998 $ | -5.6 |
 | Copia anti-scam v2 · espejo | 245 | 23.3 % | 43 % | -234.40 $ | -250.83 $ | -1.024 $ | -4.9 |
-| Confluencia anti-scam v2 · plan | 3548 | 15.1 % | 33 % | -4816.39 $ | -5093.18 $ | -1.436 $ | -21.1 |
-| Confluencia (3+ top) · plan | 4267 | 15.0 % | 34 % | -6112.20 $ | -6441.76 $ | -1.510 $ | -24.9 |
+| Confluencia anti-scam v2 · plan | 3549 | 15.1 % | 33 % | -4818.45 $ | -5095.34 $ | -1.436 $ | -21.2 |
+| Confluencia (3+ top) · plan | 4269 | 14.9 % | 34 % | -6117.20 $ | -6446.95 $ | -1.510 $ | -24.9 |
 
 Coste del retraso: cuando detectamos la compra, el MC ya estaba de mediana un -3 % por encima del precio al que compró el trader (1 casos).
 
