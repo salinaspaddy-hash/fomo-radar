@@ -1,8 +1,3 @@
-2026-12-30 08:48 ciclo ok: 9 nuevas, 265 abiertas evaluadas, 10494 total
-2026-12-30 09:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3qASSLzCRfRwNrK5DsRgvzuFfbm3PhzrdHYGfao | https://api.dexscreener.com/latest/dex/tokens/CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368
-2026-12-30 09:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2026-12-30 09:03 salidas: 5 operaciones re-simuladas con velas de 1 min
-2026-12-30 09:03 ciclo ok: 12 nuevas, 264 abiertas evaluadas, 10506 total
 2026-12-30 09:16 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3qASSLzCRfRwNrK5DsRgvzuFfbm3PhzrdHYGfao | https://api.dexscreener.com/latest/dex/tokens/HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwd
 2026-12-30 09:16 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-30 09:17 salidas: 5 operaciones re-simuladas con velas de 1 min
@@ -498,3 +493,8 @@
 2026-12-31 13:46 holders: 30 revisados, 1 con >= 20 holders, 30 pendientes
 2026-12-31 13:48 salidas: 8 operaciones re-simuladas con velas de 1 min
 2026-12-31 13:48 ciclo ok: 7 nuevas, 281 abiertas evaluadas, 11453 total
+2026-12-31 14:02 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3HVLFXuwhqjnxBA2u1t2sqfZYjw7YqePcUEhtMy | https://api.dexscreener.com/latest/dex/tokens/63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34yms
+2026-12-31 14:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2026-12-31 14:02 error GET https://api.dexscreener.com/latest/dex/search?q=1: HTTP Error 400: Bad Request
+2026-12-31 14:04 salidas: 5 operaciones re-simuladas con velas de 1 min
+2026-12-31 14:04 ciclo ok: 5 nuevas, 278 abiertas evaluadas, 11458 total
