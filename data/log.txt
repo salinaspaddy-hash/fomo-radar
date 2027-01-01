@@ -1,6 +1,3 @@
-2026-12-31 03:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2026-12-31 03:33 salidas: 6 operaciones re-simuladas con velas de 1 min
-2026-12-31 03:33 ciclo ok: 9 nuevas, 267 abiertas evaluadas, 11111 total
 2026-12-31 03:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3HVLFXuwhqjnxBA2u1t2sqfZYjw7YqePcUEhtMy | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3qASSLzCRfRwNrK5DsRgvzuFfbm3PhzrdHYGfao | https://api.dexscreener.com/latest/dex/tokens/9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/DSenzxKkwWvsV1AFCmTuLVs6M5o
 2026-12-31 03:46 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2026-12-31 03:49 salidas: 14 operaciones re-simuladas con velas de 1 min
@@ -498,3 +495,6 @@
 2027-01-01 08:42 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2027-01-01 08:43 salidas: 6 operaciones re-simuladas con velas de 1 min
 2027-01-01 08:43 ciclo ok: 7 nuevas, 303 abiertas evaluadas, 12079 total
+2027-01-01 08:46 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 31U9AhV97Ru4bwoMBsuUi74qcHRGe8d79c63i1j | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction D6sXwzoTh3J41vdU7C4zuhqiySLKmVBpkziL6vk | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5Vv5KzVbNji8DGedBj2mQGWjrX8PWv1Wax15gQH | https://api.dexscreener.com/latest/dex/tokens/Tqj8yFmagrg7oorpQk
+2027-01-01 08:46 holders: 0 revisados, 0 con >= 20 holders, 60 pendientes
+2027-01-01 08:46 ciclo ok: 4 nuevas, 304 abiertas evaluadas, 12083 total
