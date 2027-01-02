@@ -1,7 +1,3 @@
-2027-01-01 07:02 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
-2027-01-01 07:02 error GET https://api.dexscreener.com/latest/dex/search?q=AWARDS: HTTP Error 429: Too Many Requests
-2027-01-01 07:05 salidas: 11 operaciones re-simuladas con velas de 1 min
-2027-01-01 07:05 ciclo ok: 5 nuevas, 303 abiertas evaluadas, 12024 total
 2027-01-01 07:17 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 31U9AhV97Ru4bwoMBsuUi74qcHRGe8d79c63i1j | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction D6sXwzoTh3J41vdU7C4zuhqiySLKmVBpkziL6vk | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 5Vv5KzVbNji8DGedBj2mQGWjrX8PWv1Wax15gQH | https://api.dexscreener.com/latest/dex/tokens/2egvfkeDNvEShcRkRC
 2027-01-01 07:17 holders: 30 revisados, 2 con >= 20 holders, 30 pendientes
 2027-01-01 07:18 salidas: 5 operaciones re-simuladas con velas de 1 min
@@ -498,3 +494,7 @@
 2027-01-02 12:16 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
 2027-01-02 12:17 salidas: 5 operaciones re-simuladas con velas de 1 min
 2027-01-02 12:17 ciclo ok: 4 nuevas, 317 abiertas evaluadas, 13014 total
+2027-01-02 12:31 radar avisos: rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 2sVnTvNcQM8H3udJQBcy8st8h5rfdeusGTr2f3d | rpc getSignaturesForAddress: {'code': -32020, 'message': 'Transaction 3MBtC3ttweZo9J28xvKSzuMoqgqSmdgLUyB5Mhd | https://api.dexscreener.com/latest/dex/tokens/FEC8zVtkKwEfkxEARGnQ41i1i8oQWdH4ishwBfnBpump: HTTP 429 | https://api.dexscreener.com/latest/dex/tokens/Bn9oW3GVKQdgNJG5w5P53dbuZfU
+2027-01-02 12:32 holders: 30 revisados, 0 con >= 20 holders, 30 pendientes
+2027-01-02 12:33 salidas: 10 operaciones re-simuladas con velas de 1 min
+2027-01-02 12:33 ciclo ok: 9 nuevas, 323 abiertas evaluadas, 13023 total
